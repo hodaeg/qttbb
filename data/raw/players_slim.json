@@ -564,7 +564,7 @@
   "team": "CLE"
  },
  "12474": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Woody Marks",
   "pos": "RB",
   "team": "HOU"
@@ -594,7 +594,7 @@
   "team": "HOU"
  },
  "12485": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Tez Johnson",
   "pos": "WR",
   "team": "TB"
@@ -612,7 +612,7 @@
   "team": "DEN"
  },
  "12490": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Bhayshul Tuten",
   "pos": "RB",
   "team": "JAX"
@@ -732,7 +732,7 @@
   "team": "TEN"
  },
  "12526": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Tetairoa McMillan",
   "pos": "WR",
   "team": "CAR"
@@ -858,7 +858,7 @@
   "team": "PIT"
  },
  "13276": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Omar Cooper Jr.",
   "pos": "WR",
   "team": "NYJ"
@@ -964,6 +964,12 @@
   "name": "Zach Ertz",
   "pos": "TE",
   "team": "PHI"
+ },
+ "13394": {
+  "injury_status": null,
+  "name": "Josh Cameron",
+  "pos": "WR",
+  "team": "JAX"
  },
  "13413": {
   "injury_status": null,
@@ -1536,7 +1542,7 @@
   "team": null
  },
  "2505": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Darren Waller",
   "pos": "TE",
   "team": "CAR"
@@ -1626,7 +1632,7 @@
   "team": null
  },
  "3198": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Derrick Henry",
   "pos": "RB",
   "team": "BAL"
@@ -2424,7 +2430,7 @@
   "team": null
  },
  "5001": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Dalton Schultz",
   "pos": "TE",
   "team": "HOU"
@@ -2790,7 +2796,7 @@
   "team": null
  },
  "5849": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Kyler Murray",
   "pos": "QB",
   "team": "MIN"
@@ -2802,19 +2808,19 @@
   "team": "GB"
  },
  "5854": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Drew Lock",
   "pos": "QB",
   "team": "SEA"
  },
  "5857": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Noah Fant",
   "pos": "TE",
   "team": "NO"
  },
  "5859": {
-  "injury_status": "Doubtful",
+  "injury_status": "Out",
   "name": "A.J. Brown",
   "pos": "WR",
   "team": "NE"
@@ -2898,7 +2904,7 @@
   "team": null
  },
  "5947": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Jakobi Meyers",
   "pos": "WR",
   "team": "JAX"
@@ -3258,7 +3264,7 @@
   "team": "MIN"
  },
  "6797": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Justin Herbert",
   "pos": "QB",
   "team": "LAC"
@@ -3270,7 +3276,7 @@
   "team": "MIA"
  },
  "6801": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Tee Higgins",
   "pos": "WR",
   "team": "CIN"
@@ -3510,7 +3516,7 @@
   "team": null
  },
  "7002": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Juwan Johnson",
   "pos": "TE",
   "team": "NO"
@@ -3696,7 +3702,7 @@
   "team": "TB"
  },
  "7568": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Brevin Jordan",
   "pos": "TE",
   "team": "HOU"
@@ -3918,7 +3924,7 @@
   "team": "MIA"
  },
  "8119": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Jahan Dotson",
   "pos": "WR",
   "team": "ATL"
@@ -3966,7 +3972,7 @@
   "team": "ARI"
  },
  "8131": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Isaiah Likely",
   "pos": "TE",
   "team": "NYG"
@@ -3984,7 +3990,7 @@
   "team": "BUF"
  },
  "8135": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Treylon Burks",
   "pos": "WR",
   "team": "WAS"
@@ -4134,7 +4140,7 @@
   "team": "LV"
  },
  "8183": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Brock Purdy",
   "pos": "QB",
   "team": "SF"
@@ -4350,13 +4356,13 @@
   "team": "PHI"
  },
  "9487": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Parker Washington",
   "pos": "WR",
   "team": "JAX"
  },
  "9488": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Jaxon Smith-Njigba",
   "pos": "WR",
   "team": "SEA"
@@ -4398,7 +4404,7 @@
   "team": "HOU"
  },
  "9504": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Kayshon Boutte",
   "pos": "WR",
   "team": "HOU"
@@ -4428,7 +4434,7 @@
   "team": "ATL"
  },
  "9511": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Keaton Mitchell",
   "pos": "RB",
   "team": "LAC"
@@ -4464,7 +4470,7 @@
   "team": "LAC"
  },
  "9756": {
-  "injury_status": "Doubtful",
+  "injury_status": "Out",
   "name": "Jordan Addison",
   "pos": "WR",
   "team": "MIN"
