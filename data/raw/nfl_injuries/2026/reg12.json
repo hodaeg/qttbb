@@ -376,7 +376,7 @@
   "team": "Jets"
  },
  {
-  "game": "Questionable",
+  "game": "Out",
   "injury": "Abdomen",
   "name": "David Onyemata",
   "pos": "DT",
@@ -497,10 +497,26 @@
  },
  {
   "game": "Out",
+  "injury": "Hamstring",
+  "name": "Elijah Campbell",
+  "pos": "S",
+  "practice": "",
+  "team": "Giants"
+ },
+ {
+  "game": "Out",
   "injury": "Illness",
   "name": "Shelby Harris",
   "pos": "DT",
   "practice": "Did Not Participate In Practice",
+  "team": "Giants"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Neck",
+  "name": "Andru Phillips",
+  "pos": "CB",
+  "practice": "Limited Participation in Practice",
   "team": "Giants"
  },
  {
@@ -525,14 +541,6 @@
   "name": "Andrew Ogletree",
   "pos": "TE",
   "practice": "Did Not Participate In Practice",
-  "team": "Colts"
- },
- {
-  "game": "Questionable",
-  "injury": "Groin",
-  "name": "Cam Taylor-Britt",
-  "pos": "CB",
-  "practice": "Full Participation in Practice",
   "team": "Colts"
  },
  {
@@ -1137,10 +1145,98 @@
  },
  {
   "game": "Questionable",
-  "injury": "Hip",
-  "name": "Raheim Sanders",
+  "injury": "Groin",
+  "name": "Jonathon Brooks",
   "pos": "RB",
+  "practice": "Full Participation in Practice",
+  "team": "Panthers"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Wrist",
+  "name": "Feleipe Franks",
+  "pos": "TE",
+  "practice": "Full Participation in Practice",
+  "team": "Panthers"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Calf",
+  "name": "Thomas Incoom",
+  "pos": "LB",
+  "practice": "Full Participation in Practice",
+  "team": "Panthers"
+ },
+ {
+  "game": "Out",
+  "injury": "Ankle",
+  "name": "Patrick Jones II",
+  "pos": "LB",
+  "practice": "Did Not Participate In Practice",
+  "team": "Panthers"
+ },
+ {
+  "game": "Out",
+  "injury": "Foot",
+  "name": "Bobby Okereke",
+  "pos": "LB",
+  "practice": "Did Not Participate In Practice",
+  "team": "Panthers"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Back, Back",
+  "name": "SirVocea Dennis",
+  "pos": "LB",
+  "practice": "Did Not Participate In Practice",
+  "team": "Buccaneers"
+ },
+ {
+  "game": "Out",
+  "injury": "Knee",
+  "name": "Josh Hayes",
+  "pos": "CB",
+  "practice": "Full Participation in Practice",
+  "team": "Buccaneers"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Knee, Calf",
+  "name": "Jalen McMillan",
+  "pos": "WR",
   "practice": "Limited Participation in Practice",
-  "team": "Browns"
+  "team": "Buccaneers"
+ },
+ {
+  "game": "Out",
+  "injury": "Hamstring, Back",
+  "name": "Benjamin Morrison",
+  "pos": "CB",
+  "practice": "Did Not Participate In Practice",
+  "team": "Buccaneers"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Finger",
+  "name": "Christian Rozeboom",
+  "pos": "LB",
+  "practice": "Full Participation in Practice",
+  "team": "Buccaneers"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Concussion",
+  "name": "Elijah Simmons",
+  "pos": "DT",
+  "practice": "Full Participation in Practice",
+  "team": "Buccaneers"
+ },
+ {
+  "game": "Out",
+  "injury": "Ankle",
+  "name": "Antoine Winfield Jr.",
+  "pos": "S",
+  "practice": "Did Not Participate In Practice",
+  "team": "Buccaneers"
  }
 ]

@@ -30,7 +30,7 @@
   "team": "DAL"
  },
  "10226": {
-  "injury_status": "IR",
+  "injury_status": null,
   "name": "Andrei Iosivas",
   "pos": "WR",
   "team": "CIN"
@@ -183,7 +183,7 @@
   "injury_status": null,
   "name": "Jaleel McLaughlin",
   "pos": "RB",
-  "team": "CLE"
+  "team": null
  },
  "1144": {
   "injury_status": null,
@@ -312,7 +312,7 @@
   "team": "ARI"
  },
  "11597": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Theo Johnson",
   "pos": "TE",
   "team": "NYG"
@@ -330,7 +330,7 @@
   "team": "LV"
  },
  "11610": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Malik Washington",
   "pos": "WR",
   "team": "MIA"
@@ -1614,7 +1614,7 @@
   "team": null
  },
  "3161": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Carson Wentz",
   "pos": "QB",
   "team": "MIN"
@@ -2535,7 +2535,7 @@
   "injury_status": null,
   "name": "Marquez Valdes-Scantling",
   "pos": "WR",
-  "team": "PIT"
+  "team": null
  },
  "5089": {
   "injury_status": null,
@@ -2814,13 +2814,13 @@
   "team": "SEA"
  },
  "5857": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Noah Fant",
   "pos": "TE",
   "team": "NO"
  },
  "5859": {
-  "injury_status": "Out",
+  "injury_status": "IR",
   "name": "A.J. Brown",
   "pos": "WR",
   "team": "NE"
@@ -3108,10 +3108,10 @@
   "team": null
  },
  "6268": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Matthew Wright",
   "pos": "K",
-  "team": null
+  "team": "TEN"
  },
  "6271": {
   "injury_status": null,
@@ -3225,7 +3225,7 @@
   "injury_status": null,
   "name": "Tua Tagovailoa",
   "pos": "QB",
-  "team": "ATL"
+  "team": null
  },
  "6770": {
   "injury_status": null,
@@ -3276,7 +3276,7 @@
   "team": "MIA"
  },
  "6801": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Tee Higgins",
   "pos": "WR",
   "team": "CIN"
@@ -3636,7 +3636,7 @@
   "team": "DEN"
  },
  "7538": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Zach Wilson",
   "pos": "QB",
   "team": "NO"
@@ -4170,7 +4170,7 @@
   "team": "WAS"
  },
  "8219": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Jelani Woods",
   "pos": "TE",
   "team": "NYJ"
