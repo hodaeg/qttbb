@@ -19,7 +19,7 @@
   "record": {
    "losses": 90,
    "ties": 0,
-   "wins": 88
+   "wins": 89
   },
   "sackos": 1,
   "scope": "ESPN era + Sleeper era (published through 2025, plus Sleeper since)",
@@ -28,7 +28,7 @@
    15,
    -15
   ],
-  "win_pct": 0.4944
+  "win_pct": 0.4972
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -50,12 +50,12 @@
  "current_team_name": "Amazing Fantasy #15",
  "display_name": "JSusee",
  "efficiency": {
-  "efficiency": 0.9003,
+  "efficiency": 0.8985,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 14503.16,
-  "points": 13057.52,
-  "points_left_on_bench": 1445.64,
-  "weeks": 122
+  "optimal_points": 14702.8,
+  "points": 13210.36,
+  "points_left_on_bench": 1492.44,
+  "weeks": 123
  },
  "faab_and_transactions": {
   "adds": 215,
@@ -89,7 +89,7 @@
   "traded_out": 0,
   "trades": 0,
   "unexplained_difference": 0,
-  "waiver_claims_lost": 73,
+  "waiver_claims_lost": 74,
   "waiver_claims_won": 93
  },
  "faab_efficiency": {
@@ -577,7 +577,7 @@
     "paid_claims": 0,
     "par_per_dollar": null,
     "points_above_replacement": 0,
-    "points_from_free_claims": 111.76,
+    "points_from_free_claims": 168.3,
     "points_from_paid_claims": 0,
     "points_per_dollar": null,
     "worst_par_claim": null
@@ -589,7 +589,7 @@
   "dollars_spent": 445,
   "free_claims": 31,
   "hit_rate": 0.694,
-  "league_points_per_dollar": 2.42,
+  "league_points_per_dollar": 2.43,
   "most_points": {
    "bid": 6,
    "par_per_dollar": 8.61,
@@ -607,7 +607,7 @@
   "par_per_dollar": 0.31,
   "par_rank": 2,
   "points_above_replacement": 139.41,
-  "points_from_free_claims": 729.34,
+  "points_from_free_claims": 785.88,
   "points_from_paid_claims": 1077.98,
   "points_per_dollar": 2.42,
   "rank": 6,
@@ -629,13 +629,13 @@
  "head_to_head": {
   "by_opponent": {
    "383681356686950400": {
-    "games": 13,
+    "games": 14,
     "losses": 5,
-    "points_against": 1325.06,
-    "points_for": 1392.16,
+    "points_against": 1401.68,
+    "points_for": 1545.0,
     "protected_rivalry": null,
     "ties": 0,
-    "wins": 8
+    "wins": 9
    },
    "422102738889867264": {
     "games": 9,
@@ -773,7 +773,7 @@
     "record": {
      "losses": 6,
      "ties": 0,
-     "wins": 5
+     "wins": 6
     },
     "sackos": 0,
     "scoring_bonuses": []
@@ -941,7 +941,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "5-6",
+     "counted_record": "6-6",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -956,10 +956,10 @@
   "snapshot_rank": 3
  },
  "luck": {
-  "expected_wins": 57.47,
-  "luck": -2.47,
+  "expected_wins": 58.38,
+  "luck": -2.38,
   "note": "Regular season. luck = actual wins minus wins expected from your scores vs. everyone each week.",
-  "wins": 55
+  "wins": 56
  },
  "owner_id": "471074114505797632",
  "record": {
@@ -977,35 +977,35 @@
    "wins": 11
   },
   "regular_season": {
-   "avg_points_against": 105.11,
-   "avg_points_for": 106.73,
-   "games": 107,
+   "avg_points_against": 104.84,
+   "avg_points_for": 107.16,
+   "games": 108,
    "losses": 52,
-   "points_against": 11246.44,
-   "points_for": 11420.18,
+   "points_against": 11323.06,
+   "points_for": 11573.02,
    "ties": 0,
-   "win_pct": 0.514,
-   "wins": 55
+   "win_pct": 0.5185,
+   "wins": 56
   },
   "total": {
-   "avg_points_against": 104.68,
-   "avg_points_for": 107.03,
-   "games": 122,
+   "avg_points_against": 104.45,
+   "avg_points_for": 107.4,
+   "games": 123,
    "losses": 56,
-   "points_against": 12770.62,
-   "points_for": 13057.52,
+   "points_against": 12847.24,
+   "points_for": 13210.36,
    "ties": 0,
-   "win_pct": 0.541,
-   "wins": 66
+   "win_pct": 0.5447,
+   "wins": 67
   }
  },
  "scoring": {
   "biggest_win": {
-   "opponent_owner_id": "471359444949659648",
-   "points_against": 74.88,
-   "points_for": 146.8,
-   "season": "2021",
-   "week": 6
+   "opponent_owner_id": "383681356686950400",
+   "points_against": 76.62,
+   "points_for": 152.84,
+   "season": "2026",
+   "week": 12
   },
   "close_games": {
    "definition": "decided by less than 5 points",
@@ -1894,7 +1894,7 @@
   "2026": {
    "complete": false,
    "division": "Hodag\u2019s Harem",
-   "efficiency": 0.861,
+   "efficiency": 0.8487,
    "faab": {
     "adds": 12,
     "budget": 100,
@@ -1909,7 +1909,7 @@
     "traded_out": 0,
     "trades": 0,
     "unexplained_difference": 0,
-    "waiver_claims_lost": 8,
+    "waiver_claims_lost": 9,
     "waiver_claims_won": 4
    },
    "faab_efficiency": {
@@ -1925,19 +1925,19 @@
     "paid_claims": 0,
     "par_per_dollar": null,
     "points_above_replacement": 0,
-    "points_from_free_claims": 111.76,
+    "points_from_free_claims": 168.3,
     "points_from_paid_claims": 0,
     "points_per_dollar": null,
     "worst_par_claim": null
    },
    "final_place": null,
    "luck": {
-    "all_play_record": "64-57",
-    "expected_wins": 5.82,
-    "luck": -0.82,
-    "wins": 5
+    "all_play_record": "74-58",
+    "expected_wins": 6.73,
+    "luck": -0.73,
+    "wins": 6
    },
-   "made_playoffs": false,
+   "made_playoffs": true,
    "playoff_result": null,
    "postseason": {
     "avg_points_against": null,
@@ -1951,21 +1951,21 @@
     "wins": 0
    },
    "regular_season": {
-    "avg_points_against": 106.47,
-    "avg_points_for": 105.44,
-    "games": 11,
+    "avg_points_against": 103.98,
+    "avg_points_for": 109.39,
+    "games": 12,
     "losses": 6,
-    "points_against": 1171.18,
-    "points_for": 1159.84,
+    "points_against": 1247.8,
+    "points_for": 1312.68,
     "ties": 0,
-    "win_pct": 0.4545,
-    "wins": 5
+    "win_pct": 0.5,
+    "wins": 6
    },
-   "regular_season_rank": 7,
+   "regular_season_rank": 6,
    "season": "2026",
    "sleeper_standings_reported": {
-    "points_against": 1171.18,
-    "points_for": 1159.84
+    "points_against": 1247.8,
+    "points_for": 1312.68
    },
    "team_name": "Amazing Fantasy #15"
   }

@@ -17,7 +17,7 @@
    "wins": 6
   },
   "record": {
-   "losses": 101,
+   "losses": 102,
    "ties": 1,
    "wins": 104
   },
@@ -26,7 +26,7 @@
   "scoring_bonuses": [
    -15
   ],
-  "win_pct": 0.5073
+  "win_pct": 0.5048
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -48,15 +48,15 @@
  "current_team_name": "Gotham Rogues",
  "display_name": "MrSeeYou",
  "efficiency": {
-  "efficiency": 0.9027,
+  "efficiency": 0.9029,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 13664.98,
-  "points": 12335.22,
-  "points_left_on_bench": 1329.76,
-  "weeks": 122
+  "optimal_points": 13744.62,
+  "points": 12409.36,
+  "points_left_on_bench": 1335.26,
+  "weeks": 123
  },
  "faab_and_transactions": {
-  "adds": 248,
+  "adds": 249,
   "biggest_bid": {
    "amount": 45,
    "player": "Chuba Hubbard",
@@ -64,7 +64,7 @@
    "week": 3
   },
   "budget_per_season": 100,
-  "drops": 245,
+  "drops": 246,
   "faab_taken_as_penalty": 6,
   "free_agent_adds": 147,
   "most_frequent_trade_partner": {
@@ -91,7 +91,7 @@
   "trades": 3,
   "unexplained_difference": 6,
   "waiver_claims_lost": 74,
-  "waiver_claims_won": 101
+  "waiver_claims_won": 102
  },
  "faab_efficiency": {
   "best_par_claim": {
@@ -645,27 +645,27 @@
    "2026": {
     "best_par_claim": {
      "bid": 6,
-     "par_per_dollar": 1.5,
+     "par_per_dollar": 3.36,
      "player": "T.J. Hockenson",
-     "points_above_replacement": 9.02,
-     "points_per_dollar": 6.52,
-     "points_started": 39.1,
+     "points_above_replacement": 20.15,
+     "points_per_dollar": 9.15,
+     "points_started": 54.9,
      "pos": "TE",
      "season": "2026",
      "week": 4,
-     "weeks_started": 4
+     "weeks_started": 5
     },
     "best_value": {
      "bid": 6,
-     "par_per_dollar": 1.5,
+     "par_per_dollar": 3.36,
      "player": "T.J. Hockenson",
-     "points_above_replacement": 9.02,
-     "points_per_dollar": 6.52,
-     "points_started": 39.1,
+     "points_above_replacement": 20.15,
+     "points_per_dollar": 9.15,
+     "points_started": 54.9,
      "pos": "TE",
      "season": "2026",
      "week": 4,
-     "weeks_started": 4
+     "weeks_started": 5
     },
     "biggest_bust": {
      "bid": 17,
@@ -682,37 +682,37 @@
     "claims_benched_only": 2,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 50,
-    "free_claims": 1,
+    "free_claims": 2,
     "hit_rate": 0.75,
     "most_points": {
      "bid": 6,
-     "par_per_dollar": 1.5,
+     "par_per_dollar": 3.36,
      "player": "T.J. Hockenson",
-     "points_above_replacement": 9.02,
-     "points_per_dollar": 6.52,
-     "points_started": 39.1,
+     "points_above_replacement": 20.15,
+     "points_per_dollar": 9.15,
+     "points_started": 54.9,
      "pos": "TE",
      "season": "2026",
      "week": 4,
-     "weeks_started": 4
+     "weeks_started": 5
     },
     "paid_claims": 8,
-    "par_per_dollar": -0.29,
-    "points_above_replacement": -14.65,
-    "points_from_free_claims": 39.0,
-    "points_from_paid_claims": 80.5,
-    "points_per_dollar": 1.61,
+    "par_per_dollar": -0.23,
+    "points_above_replacement": -11.4,
+    "points_from_free_claims": 47.0,
+    "points_from_paid_claims": 99.1,
+    "points_per_dollar": 1.98,
     "worst_par_claim": {
-     "bid": 1,
-     "par_per_dollar": -7.0,
-     "player": "Nick Folk",
-     "points_above_replacement": -7.0,
-     "points_per_dollar": 1.0,
-     "points_started": 1.0,
-     "pos": "K",
+     "bid": 12,
+     "par_per_dollar": -1.18,
+     "player": "Corey Kiner",
+     "points_above_replacement": -14.1,
+     "points_per_dollar": 0.44,
+     "points_started": 5.3,
+     "pos": "RB",
      "season": "2026",
-     "week": 5,
-     "weeks_started": 1
+     "week": 9,
+     "weeks_started": 2
     }
    }
   },
@@ -720,9 +720,9 @@
   "claims_dropped_before_playing": 10,
   "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
   "dollars_spent": 635,
-  "free_claims": 21,
+  "free_claims": 22,
   "hit_rate": 0.637,
-  "league_points_per_dollar": 2.42,
+  "league_points_per_dollar": 2.43,
   "most_points": {
    "bid": 7,
    "par_per_dollar": 8.37,
@@ -737,12 +737,12 @@
   },
   "name": "Bang for Buck",
   "paid_claims": 80,
-  "par_per_dollar": -0.19,
+  "par_per_dollar": -0.18,
   "par_rank": 12,
-  "points_above_replacement": -120.24,
-  "points_from_free_claims": 448.6,
-  "points_from_paid_claims": 1558.42,
-  "points_per_dollar": 2.45,
+  "points_above_replacement": -116.99,
+  "points_from_free_claims": 456.6,
+  "points_from_paid_claims": 1577.02,
+  "points_per_dollar": 2.48,
   "rank": 5,
   "worst_par_claim": {
    "bid": 4,
@@ -798,10 +798,10 @@
     "wins": 7
    },
    "471345530597797888": {
-    "games": 12,
-    "losses": 6,
-    "points_against": 1126.28,
-    "points_for": 1117.08,
+    "games": 13,
+    "losses": 7,
+    "points_against": 1247.44,
+    "points_for": 1191.22,
     "protected_rivalry": null,
     "ties": 0,
     "wins": 6
@@ -904,7 +904,7 @@
      "wins": 0
     },
     "record": {
-     "losses": 3,
+     "losses": 4,
      "ties": 0,
      "wins": 8
     },
@@ -958,7 +958,7 @@
   "points_to_next_rank_up": {
    "first_name": "Dave",
    "owner_id": "471366618241298432",
-   "points": 60
+   "points": 40
   },
   "published_points": 145,
   "published_rank_change": 0,
@@ -1071,7 +1071,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "8-3",
+     "counted_record": "8-4",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1086,8 +1086,8 @@
   "snapshot_rank": 6
  },
  "luck": {
-  "expected_wins": 48.23,
-  "luck": 0.77,
+  "expected_wins": 48.32,
+  "luck": 0.68,
   "note": "Regular season. luck = actual wins minus wins expected from your scores vs. everyone each week.",
   "wins": 49
  },
@@ -1107,25 +1107,25 @@
    "wins": 7
   },
   "regular_season": {
-   "avg_points_against": 102.98,
-   "avg_points_for": 100.78,
-   "games": 107,
-   "losses": 58,
-   "points_against": 11018.44,
-   "points_for": 10783.94,
+   "avg_points_against": 103.14,
+   "avg_points_for": 100.54,
+   "games": 108,
+   "losses": 59,
+   "points_against": 11139.6,
+   "points_for": 10858.08,
    "ties": 0,
-   "win_pct": 0.4579,
+   "win_pct": 0.4537,
    "wins": 49
   },
   "total": {
-   "avg_points_against": 103.83,
-   "avg_points_for": 101.11,
-   "games": 122,
-   "losses": 66,
-   "points_against": 12667.36,
-   "points_for": 12335.22,
+   "avg_points_against": 103.97,
+   "avg_points_for": 100.89,
+   "games": 123,
+   "losses": 67,
+   "points_against": 12788.52,
+   "points_for": 12409.36,
    "ties": 0,
-   "win_pct": 0.459,
+   "win_pct": 0.4553,
    "wins": 56
   }
  },
@@ -2101,11 +2101,11 @@
   "2026": {
    "complete": false,
    "division": "The Graveyard",
-   "efficiency": 0.9328,
+   "efficiency": 0.9327,
    "faab": {
-    "adds": 20,
+    "adds": 21,
     "budget": 100,
-    "drops": 18,
+    "drops": 19,
     "faab_taken_as_penalty": 0,
     "free_agent_adds": 11,
     "refunded": 0,
@@ -2117,32 +2117,32 @@
     "trades": 0,
     "unexplained_difference": 0,
     "waiver_claims_lost": 4,
-    "waiver_claims_won": 9
+    "waiver_claims_won": 10
    },
    "faab_efficiency": {
     "best_par_claim": {
      "bid": 6,
-     "par_per_dollar": 1.5,
+     "par_per_dollar": 3.36,
      "player": "T.J. Hockenson",
-     "points_above_replacement": 9.02,
-     "points_per_dollar": 6.52,
-     "points_started": 39.1,
+     "points_above_replacement": 20.15,
+     "points_per_dollar": 9.15,
+     "points_started": 54.9,
      "pos": "TE",
      "season": "2026",
      "week": 4,
-     "weeks_started": 4
+     "weeks_started": 5
     },
     "best_value": {
      "bid": 6,
-     "par_per_dollar": 1.5,
+     "par_per_dollar": 3.36,
      "player": "T.J. Hockenson",
-     "points_above_replacement": 9.02,
-     "points_per_dollar": 6.52,
-     "points_started": 39.1,
+     "points_above_replacement": 20.15,
+     "points_per_dollar": 9.15,
+     "points_started": 54.9,
      "pos": "TE",
      "season": "2026",
      "week": 4,
-     "weeks_started": 4
+     "weeks_started": 5
     },
     "biggest_bust": {
      "bid": 17,
@@ -2159,44 +2159,44 @@
     "claims_benched_only": 2,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 50,
-    "free_claims": 1,
+    "free_claims": 2,
     "hit_rate": 0.75,
     "most_points": {
      "bid": 6,
-     "par_per_dollar": 1.5,
+     "par_per_dollar": 3.36,
      "player": "T.J. Hockenson",
-     "points_above_replacement": 9.02,
-     "points_per_dollar": 6.52,
-     "points_started": 39.1,
+     "points_above_replacement": 20.15,
+     "points_per_dollar": 9.15,
+     "points_started": 54.9,
      "pos": "TE",
      "season": "2026",
      "week": 4,
-     "weeks_started": 4
+     "weeks_started": 5
     },
     "paid_claims": 8,
-    "par_per_dollar": -0.29,
-    "points_above_replacement": -14.65,
-    "points_from_free_claims": 39.0,
-    "points_from_paid_claims": 80.5,
-    "points_per_dollar": 1.61,
+    "par_per_dollar": -0.23,
+    "points_above_replacement": -11.4,
+    "points_from_free_claims": 47.0,
+    "points_from_paid_claims": 99.1,
+    "points_per_dollar": 1.98,
     "worst_par_claim": {
-     "bid": 1,
-     "par_per_dollar": -7.0,
-     "player": "Nick Folk",
-     "points_above_replacement": -7.0,
-     "points_per_dollar": 1.0,
-     "points_started": 1.0,
-     "pos": "K",
+     "bid": 12,
+     "par_per_dollar": -1.18,
+     "player": "Corey Kiner",
+     "points_above_replacement": -14.1,
+     "points_per_dollar": 0.44,
+     "points_started": 5.3,
+     "pos": "RB",
      "season": "2026",
-     "week": 5,
-     "weeks_started": 1
+     "week": 9,
+     "weeks_started": 2
     }
    },
    "final_place": null,
    "luck": {
-    "all_play_record": "64-57",
-    "expected_wins": 5.82,
-    "luck": 2.18,
+    "all_play_record": "65-67",
+    "expected_wins": 5.91,
+    "luck": 2.09,
     "wins": 8
    },
    "made_playoffs": true,
@@ -2213,21 +2213,21 @@
     "wins": 0
    },
    "regular_season": {
-    "avg_points_against": 96.95,
-    "avg_points_for": 106.56,
-    "games": 11,
-    "losses": 3,
-    "points_against": 1066.48,
-    "points_for": 1172.18,
+    "avg_points_against": 98.97,
+    "avg_points_for": 103.86,
+    "games": 12,
+    "losses": 4,
+    "points_against": 1187.64,
+    "points_for": 1246.32,
     "ties": 0,
-    "win_pct": 0.7273,
+    "win_pct": 0.6667,
     "wins": 8
    },
    "regular_season_rank": 1,
    "season": "2026",
    "sleeper_standings_reported": {
-    "points_against": 1066.48,
-    "points_for": 1172.18
+    "points_against": 1187.64,
+    "points_for": 1246.32
    },
    "team_name": "Gotham Rogues"
   }

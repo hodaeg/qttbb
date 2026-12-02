@@ -594,7 +594,7 @@
   "team": "HOU"
  },
  "12485": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Tez Johnson",
   "pos": "WR",
   "team": "TB"
@@ -875,6 +875,12 @@
   "pos": "WR",
   "team": "NO"
  },
+ "13285": {
+  "injury_status": null,
+  "name": "Malachi Fields",
+  "pos": "WR",
+  "team": "NYG"
+ },
  "13286": {
   "injury_status": null,
   "name": "Jadarian Price",
@@ -934,6 +940,12 @@
   "name": "Ted Hurst III",
   "pos": "WR",
   "team": "TB"
+ },
+ "13322": {
+  "injury_status": null,
+  "name": "Sam Roush",
+  "pos": "TE",
+  "team": "CHI"
  },
  "13330": {
   "injury_status": null,
@@ -1054,6 +1066,12 @@
   "name": "Tyler Eifert",
   "pos": "TE",
   "team": null
+ },
+ "13968": {
+  "injury_status": null,
+  "name": "Drew Stevens",
+  "pos": "K",
+  "team": "WAS"
  },
  "1408": {
   "injury_status": null,
@@ -3696,7 +3714,7 @@
   "team": null
  },
  "7567": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Kenny Gainwell",
   "pos": "RB",
   "team": "TB"
@@ -4056,7 +4074,7 @@
   "team": "DET"
  },
  "8150": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Kyren Williams",
   "pos": "RB",
   "team": "LAR"

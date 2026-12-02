@@ -18,7 +18,7 @@
   "record": {
    "losses": 94,
    "ties": 0,
-   "wins": 112
+   "wins": 113
   },
   "sackos": 0,
   "scope": "ESPN era + Sleeper era (published through 2025, plus Sleeper since)",
@@ -27,7 +27,7 @@
    15,
    15
   ],
-  "win_pct": 0.5437
+  "win_pct": 0.5459
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -49,15 +49,15 @@
  "current_team_name": "Whiskey Dick & Co",
  "display_name": "WhiskeyDicknCo",
  "efficiency": {
-  "efficiency": 0.897,
+  "efficiency": 0.8982,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 14677.28,
-  "points": 13165.4,
+  "optimal_points": 14844.22,
+  "points": 13332.34,
   "points_left_on_bench": 1511.88,
-  "weeks": 123
+  "weeks": 124
  },
  "faab_and_transactions": {
-  "adds": 359,
+  "adds": 360,
   "biggest_bid": {
    "amount": 48,
    "player": "Devonta Freeman",
@@ -65,7 +65,7 @@
    "week": 2
   },
   "budget_per_season": 100,
-  "drops": 350,
+  "drops": 351,
   "faab_taken_as_penalty": 25,
   "free_agent_adds": 202,
   "most_frequent_trade_partner": {
@@ -91,8 +91,8 @@
   "traded_out": 5,
   "trades": 9,
   "unexplained_difference": 25,
-  "waiver_claims_lost": 158,
-  "waiver_claims_won": 157
+  "waiver_claims_lost": 159,
+  "waiver_claims_won": 158
  },
  "faab_efficiency": {
   "best_par_claim": {
@@ -646,9 +646,9 @@
    "2026": {
     "best_par_claim": {
      "bid": 2,
-     "par_per_dollar": 1.25,
+     "par_per_dollar": 1.18,
      "player": "Cincinnati Bengals",
-     "points_above_replacement": 2.5,
+     "points_above_replacement": 2.36,
      "points_per_dollar": 4.5,
      "points_started": 9.0,
      "pos": "DEF",
@@ -658,9 +658,9 @@
     },
     "best_value": {
      "bid": 7,
-     "par_per_dollar": -0.14,
+     "par_per_dollar": -0.29,
      "player": "Emanuel Wilson",
-     "points_above_replacement": -1.0,
+     "points_above_replacement": -2.0,
      "points_per_dollar": 2.49,
      "points_started": 17.4,
      "pos": "RB",
@@ -683,13 +683,13 @@
     "claims_benched_only": 2,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 15,
-    "free_claims": 6,
+    "free_claims": 7,
     "hit_rate": 0.6,
     "most_points": {
      "bid": 7,
-     "par_per_dollar": -0.14,
+     "par_per_dollar": -0.29,
      "player": "Emanuel Wilson",
-     "points_above_replacement": -1.0,
+     "points_above_replacement": -2.0,
      "points_per_dollar": 2.49,
      "points_started": 17.4,
      "pos": "RB",
@@ -698,16 +698,16 @@
      "weeks_started": 2
     },
     "paid_claims": 5,
-    "par_per_dollar": -0.8,
-    "points_above_replacement": -12.0,
+    "par_per_dollar": -0.89,
+    "points_above_replacement": -13.28,
     "points_from_free_claims": 79.3,
     "points_from_paid_claims": 19.4,
     "points_per_dollar": 1.29,
     "worst_par_claim": {
      "bid": 2,
-     "par_per_dollar": -6.75,
+     "par_per_dollar": -6.82,
      "player": "Green Bay Packers",
-     "points_above_replacement": -13.5,
+     "points_above_replacement": -13.64,
      "points_per_dollar": -3.5,
      "points_started": -7.0,
      "pos": "DEF",
@@ -721,9 +721,9 @@
   "claims_dropped_before_playing": 17,
   "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
   "dollars_spent": 626,
-  "free_claims": 65,
+  "free_claims": 66,
   "hit_rate": 0.598,
-  "league_points_per_dollar": 2.42,
+  "league_points_per_dollar": 2.43,
   "most_points": {
    "bid": 2,
    "par_per_dollar": 6.1,
@@ -740,7 +740,7 @@
   "paid_claims": 92,
   "par_per_dollar": 0.08,
   "par_rank": 8,
-  "points_above_replacement": 52.28,
+  "points_above_replacement": 51.0,
   "points_from_free_claims": 466.3,
   "points_from_paid_claims": 1330.26,
   "points_per_dollar": 2.13,
@@ -835,13 +835,13 @@
     "wins": 9
    },
    "471366618241298432": {
-    "games": 10,
+    "games": 11,
     "losses": 4,
-    "points_against": 1041.28,
-    "points_for": 1058.96,
+    "points_against": 1112.0,
+    "points_for": 1225.9,
     "protected_rivalry": null,
     "ties": 0,
-    "wins": 6
+    "wins": 7
    },
    "471368473092550656": {
     "games": 12,
@@ -907,7 +907,7 @@
     "record": {
      "losses": 5,
      "ties": 0,
-     "wins": 6
+     "wins": 7
     },
     "sackos": 0,
     "scoring_bonuses": []
@@ -1070,7 +1070,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "6-5",
+     "counted_record": "7-5",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1085,10 +1085,10 @@
   "snapshot_rank": 1
  },
  "luck": {
-  "expected_wins": 57.59,
+  "expected_wins": 58.59,
   "luck": -4.59,
   "note": "Regular season. luck = actual wins minus wins expected from your scores vs. everyone each week.",
-  "wins": 53
+  "wins": 54
  },
  "owner_id": "422102738889867264",
  "record": {
@@ -1106,35 +1106,35 @@
    "wins": 12
   },
   "regular_season": {
-   "avg_points_against": 105.08,
-   "avg_points_for": 106.9,
-   "games": 107,
+   "avg_points_against": 104.76,
+   "avg_points_for": 107.46,
+   "games": 108,
    "losses": 54,
-   "points_against": 11243.38,
-   "points_for": 11438.74,
+   "points_against": 11314.1,
+   "points_for": 11605.68,
    "ties": 0,
-   "win_pct": 0.4953,
-   "wins": 53
+   "win_pct": 0.5,
+   "wins": 54
   },
   "total": {
-   "avg_points_against": 104.12,
-   "avg_points_for": 107.04,
-   "games": 123,
+   "avg_points_against": 103.85,
+   "avg_points_for": 107.52,
+   "games": 124,
    "losses": 58,
-   "points_against": 12806.86,
-   "points_for": 13165.4,
+   "points_against": 12877.58,
+   "points_for": 13332.34,
    "ties": 0,
-   "win_pct": 0.5285,
-   "wins": 65
+   "win_pct": 0.5323,
+   "wins": 66
   }
  },
  "scoring": {
   "biggest_win": {
-   "opponent_owner_id": "471345530597797888",
-   "points_against": 52.74,
-   "points_for": 119.9,
-   "season": "2025",
-   "week": 13
+   "opponent_owner_id": "471366618241298432",
+   "points_against": 70.72,
+   "points_for": 166.94,
+   "season": "2026",
+   "week": 12
   },
   "close_games": {
    "definition": "decided by less than 5 points",
@@ -2100,11 +2100,11 @@
   "2026": {
    "complete": false,
    "division": "The Graveyard",
-   "efficiency": 0.8925,
+   "efficiency": 0.9036,
    "faab": {
-    "adds": 32,
+    "adds": 33,
     "budget": 100,
-    "drops": 30,
+    "drops": 31,
     "faab_taken_as_penalty": 0,
     "free_agent_adds": 21,
     "refunded": 0,
@@ -2115,15 +2115,15 @@
     "traded_out": 0,
     "trades": 0,
     "unexplained_difference": 0,
-    "waiver_claims_lost": 6,
-    "waiver_claims_won": 11
+    "waiver_claims_lost": 7,
+    "waiver_claims_won": 12
    },
    "faab_efficiency": {
     "best_par_claim": {
      "bid": 2,
-     "par_per_dollar": 1.25,
+     "par_per_dollar": 1.18,
      "player": "Cincinnati Bengals",
-     "points_above_replacement": 2.5,
+     "points_above_replacement": 2.36,
      "points_per_dollar": 4.5,
      "points_started": 9.0,
      "pos": "DEF",
@@ -2133,9 +2133,9 @@
     },
     "best_value": {
      "bid": 7,
-     "par_per_dollar": -0.14,
+     "par_per_dollar": -0.29,
      "player": "Emanuel Wilson",
-     "points_above_replacement": -1.0,
+     "points_above_replacement": -2.0,
      "points_per_dollar": 2.49,
      "points_started": 17.4,
      "pos": "RB",
@@ -2158,13 +2158,13 @@
     "claims_benched_only": 2,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 15,
-    "free_claims": 6,
+    "free_claims": 7,
     "hit_rate": 0.6,
     "most_points": {
      "bid": 7,
-     "par_per_dollar": -0.14,
+     "par_per_dollar": -0.29,
      "player": "Emanuel Wilson",
-     "points_above_replacement": -1.0,
+     "points_above_replacement": -2.0,
      "points_per_dollar": 2.49,
      "points_started": 17.4,
      "pos": "RB",
@@ -2173,16 +2173,16 @@
      "weeks_started": 2
     },
     "paid_claims": 5,
-    "par_per_dollar": -0.8,
-    "points_above_replacement": -12.0,
+    "par_per_dollar": -0.89,
+    "points_above_replacement": -13.28,
     "points_from_free_claims": 79.3,
     "points_from_paid_claims": 19.4,
     "points_per_dollar": 1.29,
     "worst_par_claim": {
      "bid": 2,
-     "par_per_dollar": -6.75,
+     "par_per_dollar": -6.82,
      "player": "Green Bay Packers",
-     "points_above_replacement": -13.5,
+     "points_above_replacement": -13.64,
      "points_per_dollar": -3.5,
      "points_started": -7.0,
      "pos": "DEF",
@@ -2193,10 +2193,10 @@
    },
    "final_place": null,
    "luck": {
-    "all_play_record": "80-41",
-    "expected_wins": 7.27,
+    "all_play_record": "91-41",
+    "expected_wins": 8.27,
     "luck": -1.27,
-    "wins": 6
+    "wins": 7
    },
    "made_playoffs": true,
    "playoff_result": null,
@@ -2212,21 +2212,21 @@
     "wins": 0
    },
    "regular_season": {
-    "avg_points_against": 107.3,
-    "avg_points_for": 117.87,
-    "games": 11,
+    "avg_points_against": 104.25,
+    "avg_points_for": 121.96,
+    "games": 12,
     "losses": 5,
-    "points_against": 1180.34,
-    "points_for": 1296.62,
+    "points_against": 1251.06,
+    "points_for": 1463.56,
     "ties": 0,
-    "win_pct": 0.5455,
-    "wins": 6
+    "win_pct": 0.5833,
+    "wins": 7
    },
-   "regular_season_rank": 3,
+   "regular_season_rank": 2,
    "season": "2026",
    "sleeper_standings_reported": {
-    "points_against": 1180.34,
-    "points_for": 1296.62
+    "points_against": 1251.06,
+    "points_for": 1463.56
    },
    "team_name": "Whiskey Dick & Co"
   }
