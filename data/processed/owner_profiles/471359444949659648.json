@@ -58,7 +58,7 @@
   "weeks": 123
  },
  "faab_and_transactions": {
-  "adds": 302,
+  "adds": 303,
   "biggest_bid": {
    "amount": 45,
    "player": "Christian Watson",
@@ -66,9 +66,9 @@
    "week": 10
   },
   "budget_per_season": 100,
-  "drops": 301,
+  "drops": 302,
   "faab_taken_as_penalty": 35,
-  "free_agent_adds": 179,
+  "free_agent_adds": 180,
   "most_frequent_trade_partner": {
    "owner_id": "383681356686950400",
    "trades": 1
@@ -2108,11 +2108,11 @@
    "division": "Hodag\u2019s Harem",
    "efficiency": 0.8917,
    "faab": {
-    "adds": 38,
+    "adds": 39,
     "budget": 100,
-    "drops": 38,
+    "drops": 39,
     "faab_taken_as_penalty": 0,
-    "free_agent_adds": 22,
+    "free_agent_adds": 23,
     "refunded": 0,
     "remaining_unexplained": 0,
     "sleeper_reported_used": 87,
