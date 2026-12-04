@@ -216,7 +216,7 @@
   "team": "PHI"
  },
  "11559": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Michael Penix Jr.",
   "pos": "QB",
   "team": "ATL"
@@ -450,7 +450,7 @@
   "team": "LAC"
  },
  "11650": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Luke McCaffrey",
   "pos": "WR",
   "team": "WAS"
@@ -561,7 +561,7 @@
   "injury_status": null,
   "name": "Jaydon Blue",
   "pos": "RB",
-  "team": null
+  "team": "PHI"
  },
  "12469": {
   "injury_status": null,
@@ -642,7 +642,7 @@
   "team": "LAC"
  },
  "12495": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Ollie Gordon II",
   "pos": "RB",
   "team": "MIA"
@@ -780,7 +780,7 @@
   "team": "DET"
  },
  "12540": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Chimere Dike",
   "pos": "WR",
   "team": "TEN"
@@ -888,7 +888,7 @@
   "team": "NYG"
  },
  "13286": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Jadarian Price",
   "pos": "RB",
   "team": "SEA"
@@ -1566,7 +1566,7 @@
   "team": null
  },
  "2505": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Darren Waller",
   "pos": "TE",
   "team": "CAR"
@@ -1974,7 +1974,7 @@
   "team": null
  },
  "4039": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Cooper Kupp",
   "pos": "WR",
   "team": "SEA"
@@ -2058,7 +2058,7 @@
   "team": "ARI"
  },
  "4144": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Jonnu Smith",
   "pos": "TE",
   "team": "GB"
@@ -2160,7 +2160,7 @@
   "team": "MIN"
  },
  "421": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Matthew Stafford",
   "pos": "QB",
   "team": "LAR"
@@ -2184,7 +2184,7 @@
   "team": "WAS"
  },
  "4227": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Harrison Butker",
   "pos": "K",
   "team": "KC"
@@ -2808,7 +2808,7 @@
   "team": "MIN"
  },
  "5846": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "DK Metcalf",
   "pos": "WR",
   "team": "PIT"
@@ -3252,7 +3252,7 @@
   "team": null
  },
  "6770": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Joe Burrow",
   "pos": "QB",
   "team": "CIN"
@@ -3327,7 +3327,7 @@
   "injury_status": null,
   "name": "J.K. Dobbins",
   "pos": "RB",
-  "team": "DEN"
+  "team": null
  },
  "6813": {
   "injury_status": null,
@@ -3342,7 +3342,7 @@
   "team": null
  },
  "6819": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Michael Pittman Jr.",
   "pos": "WR",
   "team": "PIT"
@@ -3367,7 +3367,7 @@
  },
  "6828": {
   "injury_status": null,
-  "name": "AJ Dillon",
+  "name": "A.J. Dillon",
   "pos": "RB",
   "team": "PHI"
  },
@@ -3786,7 +3786,7 @@
   "team": "ARI"
  },
  "7600": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Pat Freiermuth",
   "pos": "TE",
   "team": "PIT"
@@ -3948,7 +3948,7 @@
   "team": "MIA"
  },
  "8119": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Jahan Dotson",
   "pos": "WR",
   "team": "ATL"
@@ -3960,7 +3960,7 @@
   "team": "NE"
  },
  "8122": {
-  "injury_status": "Doubtful",
+  "injury_status": "Out",
   "name": "Zonovan Knight",
   "pos": "RB",
   "team": "ARI"
@@ -4032,7 +4032,7 @@
   "team": "DAL"
  },
  "8138": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "James Cook III",
   "pos": "RB",
   "team": "BUF"

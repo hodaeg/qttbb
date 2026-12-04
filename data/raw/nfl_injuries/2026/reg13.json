@@ -54,5 +54,45 @@
   "pos": "C",
   "practice": "Did Not Participate In Practice",
   "team": "Rams"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Thumb",
+  "name": "Jordan Addison",
+  "pos": "WR",
+  "practice": "Limited Participation in Practice",
+  "team": "Vikings"
+ },
+ {
+  "game": "Out",
+  "injury": "Back",
+  "name": "Blake Cashman",
+  "pos": "LB",
+  "practice": "Did Not Participate In Practice",
+  "team": "Vikings"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Shoulder",
+  "name": "Christian Darrisaw",
+  "pos": "T",
+  "practice": "Did Not Participate In Practice",
+  "team": "Vikings"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Groin",
+  "name": "Myles Price",
+  "pos": "WR",
+  "practice": "Limited Participation in Practice",
+  "team": "Vikings"
+ },
+ {
+  "game": "Out",
+  "injury": "Thigh",
+  "name": "Isaiah Rodgers",
+  "pos": "CB",
+  "practice": "Did Not Participate In Practice",
+  "team": "Vikings"
  }
 ]

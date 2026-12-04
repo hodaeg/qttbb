@@ -58,7 +58,7 @@
   "weeks": 127
  },
  "faab_and_transactions": {
-  "adds": 335,
+  "adds": 336,
   "biggest_bid": {
    "amount": 45,
    "player": "Michael Carter",
@@ -66,7 +66,7 @@
    "week": 7
   },
   "budget_per_season": 100,
-  "drops": 330,
+  "drops": 331,
   "faab_taken_as_penalty": 50,
   "free_agent_adds": 257,
   "most_frequent_trade_partner": {
@@ -93,7 +93,7 @@
   "trades": 5,
   "unexplained_difference": 50,
   "waiver_claims_lost": 43,
-  "waiver_claims_won": 78
+  "waiver_claims_won": 79
  },
  "faab_efficiency": {
   "best_par_claim": {
@@ -618,7 +618,7 @@
     "claims_benched_only": 0,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 30,
-    "free_claims": 4,
+    "free_claims": 5,
     "hit_rate": 1.0,
     "most_points": {
      "bid": 5,
@@ -656,7 +656,7 @@
   "claims_dropped_before_playing": 1,
   "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
   "dollars_spent": 339,
-  "free_claims": 40,
+  "free_claims": 41,
   "hit_rate": 0.632,
   "league_points_per_dollar": 2.43,
   "most_points": {
@@ -1986,9 +1986,9 @@
    "division": "The Graveyard",
    "efficiency": 0.9019,
    "faab": {
-    "adds": 30,
+    "adds": 31,
     "budget": 100,
-    "drops": 29,
+    "drops": 30,
     "faab_taken_as_penalty": 0,
     "free_agent_adds": 21,
     "refunded": 0,
@@ -2000,7 +2000,7 @@
     "trades": 1,
     "unexplained_difference": 0,
     "waiver_claims_lost": 2,
-    "waiver_claims_won": 9
+    "waiver_claims_won": 10
    },
    "faab_efficiency": {
     "best_par_claim": {
@@ -2031,7 +2031,7 @@
     "claims_benched_only": 0,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 30,
-    "free_claims": 4,
+    "free_claims": 5,
     "hit_rate": 1.0,
     "most_points": {
      "bid": 5,
