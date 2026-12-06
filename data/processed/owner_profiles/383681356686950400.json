@@ -58,7 +58,7 @@
   "weeks": 125
  },
  "faab_and_transactions": {
-  "adds": 262,
+  "adds": 263,
   "biggest_bid": {
    "amount": 89,
    "player": "De'Von Achane",
@@ -68,7 +68,7 @@
   "budget_per_season": 100,
   "drops": 275,
   "faab_taken_as_penalty": 0,
-  "free_agent_adds": 170,
+  "free_agent_adds": 171,
   "most_frequent_trade_partner": {
    "owner_id": "422102738889867264",
    "trades": 2
@@ -2064,11 +2064,11 @@
    "division": "Hodag\u2019s Harem",
    "efficiency": 0.9348,
    "faab": {
-    "adds": 17,
+    "adds": 18,
     "budget": 100,
     "drops": 17,
     "faab_taken_as_penalty": 0,
-    "free_agent_adds": 12,
+    "free_agent_adds": 13,
     "refunded": 0,
     "remaining_unexplained": 0,
     "sleeper_reported_used": 91,

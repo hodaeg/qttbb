@@ -72,7 +72,7 @@
   "team": "Lions"
  },
  {
-  "game": "Questionable",
+  "game": "Out",
   "injury": "Back",
   "name": "Isiah Pacheco",
   "pos": "RB",
@@ -304,7 +304,7 @@
   "team": "Bengals"
  },
  {
-  "game": "Questionable",
+  "game": "Out",
   "injury": "Knee",
   "name": "Demetrius Knight Jr.",
   "pos": "LB",
@@ -333,14 +333,6 @@
   "name": "Malachi Corley",
   "pos": "WR",
   "practice": "Did Not Participate In Practice",
-  "team": "Browns"
- },
- {
-  "game": "Questionable",
-  "injury": "Concussion",
-  "name": "Harold Fannin Jr.",
-  "pos": "TE",
-  "practice": "Limited Participation in Practice",
   "team": "Browns"
  },
  {
@@ -1168,14 +1160,6 @@
   "team": "Texans"
  },
  {
-  "game": "Questionable",
-  "injury": "Knee",
-  "name": "Gennings Dunker",
-  "pos": "G",
-  "practice": "Full Participation in Practice",
-  "team": "Steelers"
- },
- {
   "game": "Out",
   "injury": "Quadricep",
   "name": "Brandin Echols",
@@ -1206,5 +1190,93 @@
   "pos": "LB",
   "practice": "Did Not Participate In Practice",
   "team": "Steelers"
+ },
+ {
+  "game": "Out",
+  "injury": "Knee",
+  "name": "TJ Bass",
+  "pos": "G",
+  "practice": "Did Not Participate In Practice",
+  "team": "Cowboys"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Ankle",
+  "name": "Tyler Booker",
+  "pos": "G",
+  "practice": "Limited Participation in Practice",
+  "team": "Cowboys"
+ },
+ {
+  "game": "Out",
+  "injury": "Knee, Ankle",
+  "name": "Jake Ferguson",
+  "pos": "TE",
+  "practice": "Did Not Participate In Practice",
+  "team": "Cowboys"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Ankle",
+  "name": "Malachi Lawrence",
+  "pos": "LB",
+  "practice": "Full Participation in Practice",
+  "team": "Cowboys"
+ },
+ {
+  "game": "Out",
+  "injury": "Ankle",
+  "name": "Jonathan Mingo",
+  "pos": "WR",
+  "practice": "Did Not Participate In Practice",
+  "team": "Cowboys"
+ },
+ {
+  "game": "Out",
+  "injury": "Shoulder",
+  "name": "LT Overton",
+  "pos": "DT",
+  "practice": "Did Not Participate In Practice",
+  "team": "Cowboys"
+ },
+ {
+  "game": "Out",
+  "injury": "Toe",
+  "name": "KaVontae Turpin",
+  "pos": "WR",
+  "practice": "Did Not Participate In Practice",
+  "team": "Cowboys"
+ },
+ {
+  "game": "Out",
+  "injury": "Knee",
+  "name": "Anthony Bradford",
+  "pos": "G",
+  "practice": "Did Not Participate In Practice",
+  "team": "Seahawks"
+ },
+ {
+  "game": "Out",
+  "injury": "Ankle",
+  "name": "Abraham Lucas",
+  "pos": "T",
+  "practice": "Did Not Participate In Practice",
+  "team": "Seahawks"
+ },
+ {
+  "game": "Out",
+  "injury": "Knee",
+  "name": "Jadarian Price",
+  "pos": "RB",
+  "practice": "Did Not Participate In Practice",
+  "team": "Seahawks"
+ },
+ {
+  "game": "Out",
+  "injury": "Toe",
+  "name": "Jarran Reed",
+  "pos": "DT",
+  "practice": "Did Not Participate In Practice",
+  "team": "Seahawks"
  }
 ]
