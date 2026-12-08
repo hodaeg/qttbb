@@ -16,7 +16,7 @@
    "wins": 7
   },
   "record": {
-   "losses": 89,
+   "losses": 90,
    "ties": 0,
    "wins": 120
   },
@@ -25,7 +25,7 @@
   "scoring_bonuses": [
    15
   ],
-  "win_pct": 0.5742
+  "win_pct": 0.5714
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -47,12 +47,12 @@
  "current_team_name": "Always A Bridesmaid",
  "display_name": "DangerDave678",
  "efficiency": {
-  "efficiency": 0.8837,
+  "efficiency": 0.883,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 14657.84,
-  "points": 12953.54,
-  "points_left_on_bench": 1704.3,
-  "weeks": 125
+  "optimal_points": 14782.3,
+  "points": 13052.6,
+  "points_left_on_bench": 1729.7,
+  "weeks": 126
  },
  "faab_and_transactions": {
   "adds": 244,
@@ -632,22 +632,22 @@
    },
    "2026": {
     "best_par_claim": {
-     "bid": 5,
-     "par_per_dollar": 0.47,
-     "player": "Kansas City Chiefs",
-     "points_above_replacement": 2.36,
-     "points_per_dollar": 1.8,
-     "points_started": 9.0,
-     "pos": "DEF",
+     "bid": 1,
+     "par_per_dollar": 10.6,
+     "player": "Tyler Allgeier",
+     "points_above_replacement": 10.6,
+     "points_per_dollar": 20.3,
+     "points_started": 20.3,
+     "pos": "RB",
      "season": "2026",
-     "week": 10,
+     "week": 11,
      "weeks_started": 1
     },
     "best_value": {
      "bid": 5,
-     "par_per_dollar": 0.47,
+     "par_per_dollar": 0.58,
      "player": "Kansas City Chiefs",
-     "points_above_replacement": 2.36,
+     "points_above_replacement": 2.92,
      "points_per_dollar": 1.8,
      "points_started": 9.0,
      "pos": "DEF",
@@ -667,50 +667,50 @@
      "week": 2,
      "weeks_started": 0
     },
-    "claims_benched_only": 3,
+    "claims_benched_only": 2,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 45,
     "free_claims": 0,
-    "hit_rate": 0.727,
+    "hit_rate": 0.818,
     "most_points": {
      "bid": 4,
-     "par_per_dollar": -1.61,
+     "par_per_dollar": -1.16,
      "player": "Chase McLaughlin",
-     "points_above_replacement": -6.45,
-     "points_per_dollar": 8.5,
-     "points_started": 34.0,
+     "points_above_replacement": -4.62,
+     "points_per_dollar": 10.5,
+     "points_started": 42.0,
      "pos": "K",
      "season": "2026",
      "week": 6,
-     "weeks_started": 5
+     "weeks_started": 6
     },
     "paid_claims": 11,
-    "par_per_dollar": -0.73,
-    "points_above_replacement": -32.65,
+    "par_per_dollar": -0.09,
+    "points_above_replacement": -4.09,
     "points_from_free_claims": 0,
-    "points_from_paid_claims": 71.42,
-    "points_per_dollar": 1.59,
+    "points_from_paid_claims": 128.22,
+    "points_per_dollar": 2.85,
     "worst_par_claim": {
-     "bid": 4,
-     "par_per_dollar": -2.91,
-     "player": "Tampa Bay Buccaneers",
-     "points_above_replacement": -11.64,
-     "points_per_dollar": -1.25,
-     "points_started": -5.0,
-     "pos": "DEF",
+     "bid": 9,
+     "par_per_dollar": -0.76,
+     "player": "Romeo Doubs",
+     "points_above_replacement": -6.84,
+     "points_per_dollar": 0.23,
+     "points_started": 2.1,
+     "pos": "WR",
      "season": "2026",
-     "week": 10,
+     "week": 4,
      "weeks_started": 1
     }
    }
   },
-  "claims_benched_only": 22,
+  "claims_benched_only": 21,
   "claims_dropped_before_playing": 5,
   "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
   "dollars_spent": 698,
   "free_claims": 33,
-  "hit_rate": 0.735,
-  "league_points_per_dollar": 2.43,
+  "hit_rate": 0.745,
+  "league_points_per_dollar": 2.45,
   "most_points": {
    "bid": 33,
    "par_per_dollar": 1.72,
@@ -725,12 +725,12 @@
   },
   "name": "Bang for Buck",
   "paid_claims": 102,
-  "par_per_dollar": 0.23,
+  "par_per_dollar": 0.27,
   "par_rank": 3,
-  "points_above_replacement": 160.52,
+  "points_above_replacement": 189.08,
   "points_from_free_claims": 599.4,
-  "points_from_paid_claims": 2442.44,
-  "points_per_dollar": 3.5,
+  "points_from_paid_claims": 2499.24,
+  "points_per_dollar": 3.58,
   "rank": 1,
   "worst_par_claim": {
    "bid": 19,
@@ -786,10 +786,10 @@
     "wins": 6
    },
    "471083964757438464": {
-    "games": 12,
-    "losses": 3,
-    "points_against": 1211.94,
-    "points_for": 1308.92,
+    "games": 13,
+    "losses": 4,
+    "points_against": 1330.6,
+    "points_for": 1407.98,
     "protected_rivalry": null,
     "ties": 0,
     "wins": 9
@@ -892,7 +892,7 @@
      "wins": 0
     },
     "record": {
-     "losses": 7,
+     "losses": 8,
      "ties": 0,
      "wins": 5
     },
@@ -1059,7 +1059,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "5-7",
+     "counted_record": "5-8",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1074,8 +1074,8 @@
   "snapshot_rank": 5
  },
  "luck": {
-  "expected_wins": 53.72,
-  "luck": 6.28,
+  "expected_wins": 54.45,
+  "luck": 5.55,
   "note": "Regular season. luck = actual wins minus wins expected from your scores vs. everyone each week.",
   "wins": 60
  },
@@ -1095,25 +1095,25 @@
    "wins": 8
   },
   "regular_season": {
-   "avg_points_against": 102.33,
-   "avg_points_for": 103.05,
-   "games": 108,
-   "losses": 48,
-   "points_against": 11051.96,
-   "points_for": 11129.36,
+   "avg_points_against": 102.48,
+   "avg_points_for": 103.01,
+   "games": 109,
+   "losses": 49,
+   "points_against": 11170.62,
+   "points_for": 11228.42,
    "ties": 0,
-   "win_pct": 0.5556,
+   "win_pct": 0.5505,
    "wins": 60
   },
   "total": {
-   "avg_points_against": 103.05,
-   "avg_points_for": 103.63,
-   "games": 125,
-   "losses": 57,
-   "points_against": 12881.6,
-   "points_for": 12953.54,
+   "avg_points_against": 103.18,
+   "avg_points_for": 103.59,
+   "games": 126,
+   "losses": 58,
+   "points_against": 13000.26,
+   "points_for": 13052.6,
    "ties": 0,
-   "win_pct": 0.544,
+   "win_pct": 0.5397,
    "wins": 68
   }
  },
@@ -2078,7 +2078,7 @@
   "2026": {
    "complete": false,
    "division": "The Graveyard",
-   "efficiency": 0.8352,
+   "efficiency": 0.8319,
    "faab": {
     "adds": 17,
     "budget": 100,
@@ -2098,22 +2098,22 @@
    },
    "faab_efficiency": {
     "best_par_claim": {
-     "bid": 5,
-     "par_per_dollar": 0.47,
-     "player": "Kansas City Chiefs",
-     "points_above_replacement": 2.36,
-     "points_per_dollar": 1.8,
-     "points_started": 9.0,
-     "pos": "DEF",
+     "bid": 1,
+     "par_per_dollar": 10.6,
+     "player": "Tyler Allgeier",
+     "points_above_replacement": 10.6,
+     "points_per_dollar": 20.3,
+     "points_started": 20.3,
+     "pos": "RB",
      "season": "2026",
-     "week": 10,
+     "week": 11,
      "weeks_started": 1
     },
     "best_value": {
      "bid": 5,
-     "par_per_dollar": 0.47,
+     "par_per_dollar": 0.58,
      "player": "Kansas City Chiefs",
-     "points_above_replacement": 2.36,
+     "points_above_replacement": 2.92,
      "points_per_dollar": 1.8,
      "points_started": 9.0,
      "pos": "DEF",
@@ -2133,47 +2133,47 @@
      "week": 2,
      "weeks_started": 0
     },
-    "claims_benched_only": 3,
+    "claims_benched_only": 2,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 45,
     "free_claims": 0,
-    "hit_rate": 0.727,
+    "hit_rate": 0.818,
     "most_points": {
      "bid": 4,
-     "par_per_dollar": -1.61,
+     "par_per_dollar": -1.16,
      "player": "Chase McLaughlin",
-     "points_above_replacement": -6.45,
-     "points_per_dollar": 8.5,
-     "points_started": 34.0,
+     "points_above_replacement": -4.62,
+     "points_per_dollar": 10.5,
+     "points_started": 42.0,
      "pos": "K",
      "season": "2026",
      "week": 6,
-     "weeks_started": 5
+     "weeks_started": 6
     },
     "paid_claims": 11,
-    "par_per_dollar": -0.73,
-    "points_above_replacement": -32.65,
+    "par_per_dollar": -0.09,
+    "points_above_replacement": -4.09,
     "points_from_free_claims": 0,
-    "points_from_paid_claims": 71.42,
-    "points_per_dollar": 1.59,
+    "points_from_paid_claims": 128.22,
+    "points_per_dollar": 2.85,
     "worst_par_claim": {
-     "bid": 4,
-     "par_per_dollar": -2.91,
-     "player": "Tampa Bay Buccaneers",
-     "points_above_replacement": -11.64,
-     "points_per_dollar": -1.25,
-     "points_started": -5.0,
-     "pos": "DEF",
+     "bid": 9,
+     "par_per_dollar": -0.76,
+     "player": "Romeo Doubs",
+     "points_above_replacement": -6.84,
+     "points_per_dollar": 0.23,
+     "points_started": 2.1,
+     "pos": "WR",
      "season": "2026",
-     "week": 10,
+     "week": 4,
      "weeks_started": 1
     }
    },
    "final_place": null,
    "luck": {
-    "all_play_record": "45-87",
-    "expected_wins": 4.09,
-    "luck": 0.91,
+    "all_play_record": "53-90",
+    "expected_wins": 4.82,
+    "luck": 0.18,
     "wins": 5
    },
    "made_playoffs": false,
@@ -2190,21 +2190,21 @@
     "wins": 0
    },
    "regular_season": {
-    "avg_points_against": 99.17,
-    "avg_points_for": 93.7,
-    "games": 12,
-    "losses": 7,
-    "points_against": 1190.02,
-    "points_for": 1124.44,
+    "avg_points_against": 100.67,
+    "avg_points_for": 94.12,
+    "games": 13,
+    "losses": 8,
+    "points_against": 1308.68,
+    "points_for": 1223.5,
     "ties": 0,
-    "win_pct": 0.4167,
+    "win_pct": 0.3846,
     "wins": 5
    },
    "regular_season_rank": 11,
    "season": "2026",
    "sleeper_standings_reported": {
-    "points_against": 1190.02,
-    "points_for": 1124.44
+    "points_against": 1308.68,
+    "points_for": 1223.5
    },
    "team_name": "Always A Bridesmaid"
   }

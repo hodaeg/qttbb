@@ -16,7 +16,7 @@
    "wins": 10
   },
   "record": {
-   "losses": 101,
+   "losses": 102,
    "ties": 0,
    "wins": 110
   },
@@ -28,7 +28,7 @@
    15,
    15
   ],
-  "win_pct": 0.5213
+  "win_pct": 0.5189
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -50,12 +50,12 @@
  "current_team_name": "Grin & Bear It",
  "display_name": "ToadLicker",
  "efficiency": {
-  "efficiency": 0.8999,
+  "efficiency": 0.8996,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 14924.72,
-  "points": 13431.24,
-  "points_left_on_bench": 1493.48,
-  "weeks": 123
+  "optimal_points": 15025.54,
+  "points": 13517.66,
+  "points_left_on_bench": 1507.88,
+  "weeks": 124
  },
  "faab_and_transactions": {
   "adds": 303,
@@ -699,22 +699,22 @@
      "weeks_started": 6
     },
     "paid_claims": 14,
-    "par_per_dollar": -0.34,
-    "points_above_replacement": -29.45,
+    "par_per_dollar": -0.35,
+    "points_above_replacement": -30.16,
     "points_from_free_claims": -1.0,
-    "points_from_paid_claims": 140.66,
-    "points_per_dollar": 1.62,
+    "points_from_paid_claims": 146.96,
+    "points_per_dollar": 1.69,
     "worst_par_claim": {
-     "bid": 3,
-     "par_per_dollar": -3.81,
-     "player": "Geno Smith",
-     "points_above_replacement": -11.43,
-     "points_per_dollar": 1.97,
-     "points_started": 5.92,
-     "pos": "QB",
+     "bid": 4,
+     "par_per_dollar": -2.83,
+     "player": "Kyle Monangai",
+     "points_above_replacement": -11.3,
+     "points_per_dollar": 2.02,
+     "points_started": 8.1,
+     "pos": "RB",
      "season": "2026",
-     "week": 9,
-     "weeks_started": 1
+     "week": 8,
+     "weeks_started": 2
     }
    }
   },
@@ -724,7 +724,7 @@
   "dollars_spent": 695,
   "free_claims": 28,
   "hit_rate": 0.726,
-  "league_points_per_dollar": 2.43,
+  "league_points_per_dollar": 2.45,
   "most_points": {
    "bid": 7,
    "par_per_dollar": 5.33,
@@ -740,11 +740,11 @@
   "name": "Bang for Buck",
   "paid_claims": 95,
   "par_per_dollar": 0.16,
-  "par_rank": 5,
-  "points_above_replacement": 110.15,
+  "par_rank": 6,
+  "points_above_replacement": 109.44,
   "points_from_free_claims": 302.82,
-  "points_from_paid_claims": 1936.46,
-  "points_per_dollar": 2.79,
+  "points_from_paid_claims": 1942.76,
+  "points_per_dollar": 2.8,
   "rank": 4,
   "worst_par_claim": {
    "bid": 5,
@@ -764,10 +764,10 @@
  "head_to_head": {
   "by_opponent": {
    "383681356686950400": {
-    "games": 10,
-    "losses": 5,
-    "points_against": 1115.6,
-    "points_for": 1148.9,
+    "games": 11,
+    "losses": 6,
+    "points_against": 1203.76,
+    "points_for": 1235.32,
     "protected_rivalry": null,
     "ties": 0,
     "wins": 5
@@ -906,7 +906,7 @@
      "wins": 0
     },
     "record": {
-     "losses": 6,
+     "losses": 7,
      "ties": 0,
      "wins": 6
     },
@@ -1076,7 +1076,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "6-6",
+     "counted_record": "6-7",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1091,8 +1091,8 @@
   "snapshot_rank": 2
  },
  "luck": {
-  "expected_wins": 63.74,
-  "luck": 0.26,
+  "expected_wins": 64.11,
+  "luck": -0.11,
   "note": "Regular season. luck = actual wins minus wins expected from your scores vs. everyone each week.",
   "wins": 64
  },
@@ -1112,25 +1112,25 @@
    "wins": 5
   },
   "regular_season": {
-   "avg_points_against": 103.65,
-   "avg_points_for": 109.27,
-   "games": 108,
-   "losses": 44,
-   "points_against": 11194.44,
-   "points_for": 11801.48,
+   "avg_points_against": 103.51,
+   "avg_points_for": 109.06,
+   "games": 109,
+   "losses": 45,
+   "points_against": 11282.6,
+   "points_for": 11887.9,
    "ties": 0,
-   "win_pct": 0.5926,
+   "win_pct": 0.5872,
    "wins": 64
   },
   "total": {
-   "avg_points_against": 104.8,
-   "avg_points_for": 109.2,
-   "games": 123,
-   "losses": 54,
-   "points_against": 12889.92,
-   "points_for": 13431.24,
+   "avg_points_against": 104.66,
+   "avg_points_for": 109.01,
+   "games": 124,
+   "losses": 55,
+   "points_against": 12978.08,
+   "points_for": 13517.66,
    "ties": 0,
-   "win_pct": 0.561,
+   "win_pct": 0.5565,
    "wins": 69
   }
  },
@@ -1144,7 +1144,7 @@
   },
   "close_games": {
    "definition": "decided by less than 5 points",
-   "losses": 7,
+   "losses": 8,
    "wins": 5
   },
   "highest_score": {
@@ -2106,7 +2106,7 @@
   "2026": {
    "complete": false,
    "division": "Hodag\u2019s Harem",
-   "efficiency": 0.8917,
+   "efficiency": 0.8892,
    "faab": {
     "adds": 39,
     "budget": 100,
@@ -2179,29 +2179,29 @@
      "weeks_started": 6
     },
     "paid_claims": 14,
-    "par_per_dollar": -0.34,
-    "points_above_replacement": -29.45,
+    "par_per_dollar": -0.35,
+    "points_above_replacement": -30.16,
     "points_from_free_claims": -1.0,
-    "points_from_paid_claims": 140.66,
-    "points_per_dollar": 1.62,
+    "points_from_paid_claims": 146.96,
+    "points_per_dollar": 1.69,
     "worst_par_claim": {
-     "bid": 3,
-     "par_per_dollar": -3.81,
-     "player": "Geno Smith",
-     "points_above_replacement": -11.43,
-     "points_per_dollar": 1.97,
-     "points_started": 5.92,
-     "pos": "QB",
+     "bid": 4,
+     "par_per_dollar": -2.83,
+     "player": "Kyle Monangai",
+     "points_above_replacement": -11.3,
+     "points_per_dollar": 2.02,
+     "points_started": 8.1,
+     "pos": "RB",
      "season": "2026",
-     "week": 9,
-     "weeks_started": 1
+     "week": 8,
+     "weeks_started": 2
     }
    },
    "final_place": null,
    "luck": {
-    "all_play_record": "60-72",
-    "expected_wins": 5.45,
-    "luck": 0.55,
+    "all_play_record": "64-79",
+    "expected_wins": 5.82,
+    "luck": 0.18,
     "wins": 6
    },
    "made_playoffs": false,
@@ -2218,21 +2218,21 @@
     "wins": 0
    },
    "regular_season": {
-    "avg_points_against": 102.24,
-    "avg_points_for": 96.65,
-    "games": 12,
-    "losses": 6,
-    "points_against": 1226.9,
-    "points_for": 1159.84,
+    "avg_points_against": 101.16,
+    "avg_points_for": 95.87,
+    "games": 13,
+    "losses": 7,
+    "points_against": 1315.06,
+    "points_for": 1246.26,
     "ties": 0,
-    "win_pct": 0.5,
+    "win_pct": 0.4615,
     "wins": 6
    },
    "regular_season_rank": 9,
    "season": "2026",
    "sleeper_standings_reported": {
-    "points_against": 1226.9,
-    "points_for": 1159.84
+    "points_against": 1315.06,
+    "points_for": 1246.26
    },
    "team_name": "Grin & Bear It"
   }

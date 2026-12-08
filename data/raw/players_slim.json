@@ -288,10 +288,10 @@
   "team": "GB"
  },
  "11582": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Carson Steele",
   "pos": "RB",
-  "team": null
+  "team": "PHI"
  },
  "11583": {
   "injury_status": null,
@@ -561,7 +561,7 @@
   "injury_status": null,
   "name": "Jaydon Blue",
   "pos": "RB",
-  "team": "PHI"
+  "team": null
  },
  "12469": {
   "injury_status": null,
@@ -1920,7 +1920,7 @@
   "team": "CLE"
  },
  "4018": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Joe Mixon",
   "pos": "RB",
   "team": null
@@ -2256,7 +2256,7 @@
   "team": null
  },
  "4464": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Nick Mullens",
   "pos": "QB",
   "team": "SEA"
@@ -3327,7 +3327,7 @@
   "injury_status": null,
   "name": "J.K. Dobbins",
   "pos": "RB",
-  "team": null
+  "team": "JAX"
  },
  "6813": {
   "injury_status": null,
@@ -3387,7 +3387,7 @@
   "injury_status": null,
   "name": "Devin Duvernay",
   "pos": "WR",
-  "team": null
+  "team": "BAL"
  },
  "6849": {
   "injury_status": null,
@@ -3546,7 +3546,7 @@
   "team": "NO"
  },
  "7021": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Rico Dowdle",
   "pos": "RB",
   "team": "PIT"
@@ -3783,7 +3783,7 @@
   "injury_status": null,
   "name": "Jermar Jefferson",
   "pos": "RB",
-  "team": "ARI"
+  "team": null
  },
  "7600": {
   "injury_status": null,
@@ -4080,7 +4080,7 @@
   "team": "DET"
  },
  "8150": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Kyren Williams",
   "pos": "RB",
   "team": "LAR"
@@ -4416,13 +4416,13 @@
   "team": "KC"
  },
  "9501": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "DeMario Douglas",
   "pos": "WR",
   "team": "NE"
  },
  "9502": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Tank Dell",
   "pos": "WR",
   "team": "HOU"
@@ -4494,7 +4494,7 @@
   "team": "LAC"
  },
  "9756": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Jordan Addison",
   "pos": "WR",
   "team": "MIN"

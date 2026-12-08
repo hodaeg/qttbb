@@ -19,7 +19,7 @@
   "record": {
    "losses": 113,
    "ties": 1,
-   "wins": 95
+   "wins": 96
   },
   "sackos": 3,
   "scope": "ESPN era + Sleeper era (published through 2025, plus Sleeper since)",
@@ -28,7 +28,7 @@
    -15,
    -15
   ],
-  "win_pct": 0.4569
+  "win_pct": 0.4595
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -50,12 +50,12 @@
  "current_team_name": "Lil Kings",
  "display_name": "TheBoarHouse",
  "efficiency": {
-  "efficiency": 0.8924,
+  "efficiency": 0.8923,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 14340.0,
-  "points": 12797.1,
-  "points_left_on_bench": 1542.9,
-  "weeks": 127
+  "optimal_points": 14432.14,
+  "points": 12877.84,
+  "points_left_on_bench": 1554.3,
+  "weeks": 128
  },
  "faab_and_transactions": {
   "adds": 337,
@@ -110,9 +110,9 @@
   },
   "best_value": {
    "bid": 5,
-   "par_per_dollar": 1.47,
+   "par_per_dollar": 1.58,
    "player": "New York Jets",
-   "points_above_replacement": 7.36,
+   "points_above_replacement": 7.92,
    "points_per_dollar": 2.8,
    "points_started": 14.0,
    "pos": "DEF",
@@ -592,9 +592,9 @@
    "2026": {
     "best_par_claim": {
      "bid": 5,
-     "par_per_dollar": 1.47,
+     "par_per_dollar": 1.58,
      "player": "New York Jets",
-     "points_above_replacement": 7.36,
+     "points_above_replacement": 7.92,
      "points_per_dollar": 2.8,
      "points_started": 14.0,
      "pos": "DEF",
@@ -604,9 +604,9 @@
     },
     "best_value": {
      "bid": 5,
-     "par_per_dollar": 1.47,
+     "par_per_dollar": 1.58,
      "player": "New York Jets",
-     "points_above_replacement": 7.36,
+     "points_above_replacement": 7.92,
      "points_per_dollar": 2.8,
      "points_started": 14.0,
      "pos": "DEF",
@@ -622,9 +622,9 @@
     "hit_rate": 1.0,
     "most_points": {
      "bid": 5,
-     "par_per_dollar": 1.47,
+     "par_per_dollar": 1.58,
      "player": "New York Jets",
-     "points_above_replacement": 7.36,
+     "points_above_replacement": 7.92,
      "points_per_dollar": 2.8,
      "points_started": 14.0,
      "pos": "DEF",
@@ -633,16 +633,16 @@
      "weeks_started": 1
     },
     "paid_claims": 5,
-    "par_per_dollar": -0.46,
-    "points_above_replacement": -13.84,
-    "points_from_free_claims": 92.12,
+    "par_per_dollar": -0.35,
+    "points_above_replacement": -10.48,
+    "points_from_free_claims": 101.12,
     "points_from_paid_claims": 26.0,
     "points_per_dollar": 0.87,
     "worst_par_claim": {
      "bid": 8,
-     "par_per_dollar": -1.41,
+     "par_per_dollar": -1.27,
      "player": "Jacksonville Jaguars",
-     "points_above_replacement": -11.28,
+     "points_above_replacement": -10.16,
      "points_per_dollar": 0.25,
      "points_started": 2.0,
      "pos": "DEF",
@@ -658,7 +658,7 @@
   "dollars_spent": 339,
   "free_claims": 41,
   "hit_rate": 0.632,
-  "league_points_per_dollar": 2.43,
+  "league_points_per_dollar": 2.45,
   "most_points": {
    "bid": 26,
    "par_per_dollar": 0.56,
@@ -673,10 +673,10 @@
   },
   "name": "Bang for Buck",
   "paid_claims": 38,
-  "par_per_dollar": 0.16,
-  "par_rank": 6,
-  "points_above_replacement": 54.22,
-  "points_from_free_claims": 488.92,
+  "par_per_dollar": 0.17,
+  "par_rank": 4,
+  "points_above_replacement": 57.58,
+  "points_from_free_claims": 497.92,
   "points_from_paid_claims": 398.98,
   "points_per_dollar": 1.18,
   "rank": 12,
@@ -779,13 +779,13 @@
     "wins": 6
    },
    "471368473092550656": {
-    "games": 12,
+    "games": 13,
     "losses": 6,
-    "points_against": 1217.74,
-    "points_for": 1264.76,
+    "points_against": 1284.64,
+    "points_for": 1345.5,
     "protected_rivalry": null,
     "ties": 0,
-    "wins": 6
+    "wins": 7
    },
    "79761560662589440": {
     "games": 13,
@@ -842,7 +842,7 @@
     "record": {
      "losses": 6,
      "ties": 0,
-     "wins": 6
+     "wins": 7
     },
     "sackos": 0,
     "scoring_bonuses": []
@@ -1009,7 +1009,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "6-6",
+     "counted_record": "7-6",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1024,10 +1024,10 @@
   "snapshot_rank": 11
  },
  "luck": {
-  "expected_wins": 49.16,
-  "luck": 1.84,
+  "expected_wins": 49.35,
+  "luck": 2.65,
   "note": "Regular season. luck = actual wins minus wins expected from your scores vs. everyone each week.",
-  "wins": 51
+  "wins": 52
  },
  "owner_id": "471359672478068736",
  "record": {
@@ -1045,26 +1045,26 @@
    "wins": 6
   },
   "regular_season": {
-   "avg_points_against": 103.23,
-   "avg_points_for": 100.46,
-   "games": 108,
+   "avg_points_against": 102.9,
+   "avg_points_for": 100.28,
+   "games": 109,
    "losses": 57,
-   "points_against": 11148.76,
-   "points_for": 10849.9,
+   "points_against": 11215.66,
+   "points_for": 10930.64,
    "ties": 0,
-   "win_pct": 0.4722,
-   "wins": 51
+   "win_pct": 0.4771,
+   "wins": 52
   },
   "total": {
-   "avg_points_against": 103.7,
-   "avg_points_for": 100.63,
-   "games": 127,
+   "avg_points_against": 103.41,
+   "avg_points_for": 100.48,
+   "games": 128,
    "losses": 70,
-   "points_against": 13169.72,
-   "points_for": 12780.5,
+   "points_against": 13236.62,
+   "points_for": 12861.24,
    "ties": 0,
-   "win_pct": 0.4488,
-   "wins": 57
+   "win_pct": 0.4531,
+   "wins": 58
   }
  },
  "scoring": {
@@ -1984,7 +1984,7 @@
   "2026": {
    "complete": false,
    "division": "The Graveyard",
-   "efficiency": 0.9019,
+   "efficiency": 0.9003,
    "faab": {
     "adds": 32,
     "budget": 100,
@@ -2005,9 +2005,9 @@
    "faab_efficiency": {
     "best_par_claim": {
      "bid": 5,
-     "par_per_dollar": 1.47,
+     "par_per_dollar": 1.58,
      "player": "New York Jets",
-     "points_above_replacement": 7.36,
+     "points_above_replacement": 7.92,
      "points_per_dollar": 2.8,
      "points_started": 14.0,
      "pos": "DEF",
@@ -2017,9 +2017,9 @@
     },
     "best_value": {
      "bid": 5,
-     "par_per_dollar": 1.47,
+     "par_per_dollar": 1.58,
      "player": "New York Jets",
-     "points_above_replacement": 7.36,
+     "points_above_replacement": 7.92,
      "points_per_dollar": 2.8,
      "points_started": 14.0,
      "pos": "DEF",
@@ -2035,9 +2035,9 @@
     "hit_rate": 1.0,
     "most_points": {
      "bid": 5,
-     "par_per_dollar": 1.47,
+     "par_per_dollar": 1.58,
      "player": "New York Jets",
-     "points_above_replacement": 7.36,
+     "points_above_replacement": 7.92,
      "points_per_dollar": 2.8,
      "points_started": 14.0,
      "pos": "DEF",
@@ -2046,16 +2046,16 @@
      "weeks_started": 1
     },
     "paid_claims": 5,
-    "par_per_dollar": -0.46,
-    "points_above_replacement": -13.84,
-    "points_from_free_claims": 92.12,
+    "par_per_dollar": -0.35,
+    "points_above_replacement": -10.48,
+    "points_from_free_claims": 101.12,
     "points_from_paid_claims": 26.0,
     "points_per_dollar": 0.87,
     "worst_par_claim": {
      "bid": 8,
-     "par_per_dollar": -1.41,
+     "par_per_dollar": -1.27,
      "player": "Jacksonville Jaguars",
-     "points_above_replacement": -11.28,
+     "points_above_replacement": -10.16,
      "points_per_dollar": 0.25,
      "points_started": 2.0,
      "pos": "DEF",
@@ -2066,12 +2066,12 @@
    },
    "final_place": null,
    "luck": {
-    "all_play_record": "71-61",
-    "expected_wins": 6.45,
-    "luck": -0.45,
-    "wins": 6
+    "all_play_record": "73-70",
+    "expected_wins": 6.64,
+    "luck": 0.36,
+    "wins": 7
    },
-   "made_playoffs": false,
+   "made_playoffs": true,
    "playoff_result": null,
    "postseason": {
     "avg_points_against": null,
@@ -2085,21 +2085,21 @@
     "wins": 0
    },
    "regular_season": {
-    "avg_points_against": 111.08,
-    "avg_points_for": 105.17,
-    "games": 12,
+    "avg_points_against": 107.68,
+    "avg_points_for": 103.3,
+    "games": 13,
     "losses": 6,
-    "points_against": 1332.98,
-    "points_for": 1262.1,
+    "points_against": 1399.88,
+    "points_for": 1342.84,
     "ties": 0,
-    "win_pct": 0.5,
-    "wins": 6
+    "win_pct": 0.5385,
+    "wins": 7
    },
-   "regular_season_rank": 7,
+   "regular_season_rank": 5,
    "season": "2026",
    "sleeper_standings_reported": {
-    "points_against": 1332.98,
-    "points_for": 1262.1
+    "points_against": 1399.88,
+    "points_for": 1342.84
    },
    "team_name": "Lil Kings"
   }

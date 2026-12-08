@@ -16,7 +16,7 @@
    "wins": 10
   },
   "record": {
-   "losses": 94,
+   "losses": 95,
    "ties": 0,
    "wins": 113
   },
@@ -27,7 +27,7 @@
    15,
    15
   ],
-  "win_pct": 0.5459
+  "win_pct": 0.5433
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -49,12 +49,12 @@
  "current_team_name": "Whiskey Dick & Co",
  "display_name": "WhiskeyDicknCo",
  "efficiency": {
-  "efficiency": 0.8982,
+  "efficiency": 0.898,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 14844.22,
-  "points": 13332.34,
-  "points_left_on_bench": 1511.88,
-  "weeks": 124
+  "optimal_points": 14940.34,
+  "points": 13416.26,
+  "points_left_on_bench": 1524.08,
+  "weeks": 125
  },
  "faab_and_transactions": {
   "adds": 360,
@@ -646,9 +646,9 @@
    "2026": {
     "best_par_claim": {
      "bid": 2,
-     "par_per_dollar": 1.18,
+     "par_per_dollar": 1.46,
      "player": "Cincinnati Bengals",
-     "points_above_replacement": 2.36,
+     "points_above_replacement": 2.92,
      "points_per_dollar": 4.5,
      "points_started": 9.0,
      "pos": "DEF",
@@ -698,16 +698,16 @@
      "weeks_started": 2
     },
     "paid_claims": 5,
-    "par_per_dollar": -0.89,
-    "points_above_replacement": -13.28,
+    "par_per_dollar": -0.81,
+    "points_above_replacement": -12.16,
     "points_from_free_claims": 79.3,
     "points_from_paid_claims": 19.4,
     "points_per_dollar": 1.29,
     "worst_par_claim": {
      "bid": 2,
-     "par_per_dollar": -6.82,
+     "par_per_dollar": -6.54,
      "player": "Green Bay Packers",
-     "points_above_replacement": -13.64,
+     "points_above_replacement": -13.08,
      "points_per_dollar": -3.5,
      "points_started": -7.0,
      "pos": "DEF",
@@ -723,7 +723,7 @@
   "dollars_spent": 626,
   "free_claims": 66,
   "hit_rate": 0.598,
-  "league_points_per_dollar": 2.43,
+  "league_points_per_dollar": 2.45,
   "most_points": {
    "bid": 2,
    "par_per_dollar": 6.1,
@@ -740,7 +740,7 @@
   "paid_claims": 92,
   "par_per_dollar": 0.08,
   "par_rank": 8,
-  "points_above_replacement": 51.0,
+  "points_above_replacement": 52.12,
   "points_from_free_claims": 466.3,
   "points_from_paid_claims": 1330.26,
   "points_per_dollar": 2.13,
@@ -799,10 +799,10 @@
     "wins": 6
    },
    "471345530597797888": {
-    "games": 11,
-    "losses": 3,
-    "points_against": 996.84,
-    "points_for": 1170.34,
+    "games": 12,
+    "losses": 4,
+    "points_against": 1090.54,
+    "points_for": 1254.26,
     "protected_rivalry": null,
     "ties": 0,
     "wins": 8
@@ -905,7 +905,7 @@
      "wins": 0
     },
     "record": {
-     "losses": 5,
+     "losses": 6,
      "ties": 0,
      "wins": 7
     },
@@ -1070,7 +1070,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "7-5",
+     "counted_record": "7-6",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1085,8 +1085,8 @@
   "snapshot_rank": 1
  },
  "luck": {
-  "expected_wins": 58.59,
-  "luck": -4.59,
+  "expected_wins": 58.87,
+  "luck": -4.87,
   "note": "Regular season. luck = actual wins minus wins expected from your scores vs. everyone each week.",
   "wins": 54
  },
@@ -1106,25 +1106,25 @@
    "wins": 12
   },
   "regular_season": {
-   "avg_points_against": 104.76,
-   "avg_points_for": 107.46,
-   "games": 108,
-   "losses": 54,
-   "points_against": 11314.1,
-   "points_for": 11605.68,
+   "avg_points_against": 104.66,
+   "avg_points_for": 107.24,
+   "games": 109,
+   "losses": 55,
+   "points_against": 11407.8,
+   "points_for": 11689.6,
    "ties": 0,
-   "win_pct": 0.5,
+   "win_pct": 0.4954,
    "wins": 54
   },
   "total": {
-   "avg_points_against": 103.85,
-   "avg_points_for": 107.52,
-   "games": 124,
-   "losses": 58,
-   "points_against": 12877.58,
-   "points_for": 13332.34,
+   "avg_points_against": 103.77,
+   "avg_points_for": 107.33,
+   "games": 125,
+   "losses": 59,
+   "points_against": 12971.28,
+   "points_for": 13416.26,
    "ties": 0,
-   "win_pct": 0.5323,
+   "win_pct": 0.528,
    "wins": 66
   }
  },
@@ -2100,7 +2100,7 @@
   "2026": {
    "complete": false,
    "division": "The Graveyard",
-   "efficiency": 0.9036,
+   "efficiency": 0.9019,
    "faab": {
     "adds": 33,
     "budget": 100,
@@ -2121,9 +2121,9 @@
    "faab_efficiency": {
     "best_par_claim": {
      "bid": 2,
-     "par_per_dollar": 1.18,
+     "par_per_dollar": 1.46,
      "player": "Cincinnati Bengals",
-     "points_above_replacement": 2.36,
+     "points_above_replacement": 2.92,
      "points_per_dollar": 4.5,
      "points_started": 9.0,
      "pos": "DEF",
@@ -2173,16 +2173,16 @@
      "weeks_started": 2
     },
     "paid_claims": 5,
-    "par_per_dollar": -0.89,
-    "points_above_replacement": -13.28,
+    "par_per_dollar": -0.81,
+    "points_above_replacement": -12.16,
     "points_from_free_claims": 79.3,
     "points_from_paid_claims": 19.4,
     "points_per_dollar": 1.29,
     "worst_par_claim": {
      "bid": 2,
-     "par_per_dollar": -6.82,
+     "par_per_dollar": -6.54,
      "player": "Green Bay Packers",
-     "points_above_replacement": -13.64,
+     "points_above_replacement": -13.08,
      "points_per_dollar": -3.5,
      "points_started": -7.0,
      "pos": "DEF",
@@ -2193,9 +2193,9 @@
    },
    "final_place": null,
    "luck": {
-    "all_play_record": "91-41",
-    "expected_wins": 8.27,
-    "luck": -1.27,
+    "all_play_record": "94-49",
+    "expected_wins": 8.55,
+    "luck": -1.55,
     "wins": 7
    },
    "made_playoffs": true,
@@ -2212,21 +2212,21 @@
     "wins": 0
    },
    "regular_season": {
-    "avg_points_against": 104.25,
-    "avg_points_for": 121.96,
-    "games": 12,
-    "losses": 5,
-    "points_against": 1251.06,
-    "points_for": 1463.56,
+    "avg_points_against": 103.44,
+    "avg_points_for": 119.04,
+    "games": 13,
+    "losses": 6,
+    "points_against": 1344.76,
+    "points_for": 1547.48,
     "ties": 0,
-    "win_pct": 0.5833,
+    "win_pct": 0.5385,
     "wins": 7
    },
-   "regular_season_rank": 2,
+   "regular_season_rank": 3,
    "season": "2026",
    "sleeper_standings_reported": {
-    "points_against": 1251.06,
-    "points_for": 1463.56
+    "points_against": 1344.76,
+    "points_for": 1547.48
    },
    "team_name": "Whiskey Dick & Co"
   }

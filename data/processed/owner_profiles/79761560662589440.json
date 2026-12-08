@@ -17,7 +17,7 @@
    "wins": 3
   },
   "record": {
-   "losses": 75,
+   "losses": 76,
    "ties": 0,
    "wins": 78
   },
@@ -26,7 +26,7 @@
   "scoring_bonuses": [
    15
   ],
-  "win_pct": 0.5098
+  "win_pct": 0.5065
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -48,12 +48,12 @@
  "current_team_name": "G H O S T\u2122",
  "display_name": "gabroni",
  "efficiency": {
-  "efficiency": 0.8928,
+  "efficiency": 0.8925,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 14924.22,
-  "points": 13324.1,
-  "points_left_on_bench": 1600.12,
-  "weeks": 124
+  "optimal_points": 15030.72,
+  "points": 13415.1,
+  "points_left_on_bench": 1615.62,
+  "weeks": 125
  },
  "faab_and_transactions": {
   "adds": 301,
@@ -634,9 +634,9 @@
    "2026": {
     "best_par_claim": {
      "bid": 12,
-     "par_per_dollar": 1.31,
+     "par_per_dollar": 1.38,
      "player": "Jared Goff",
-     "points_above_replacement": 15.73,
+     "points_above_replacement": 16.54,
      "points_per_dollar": 5.65,
      "points_started": 67.78,
      "pos": "QB",
@@ -646,9 +646,9 @@
     },
     "best_value": {
      "bid": 5,
-     "par_per_dollar": 1.96,
+     "par_per_dollar": 2.52,
      "player": "Jacksonville Jaguars",
-     "points_above_replacement": 9.8,
+     "points_above_replacement": 12.6,
      "points_per_dollar": 8.6,
      "points_started": 43.0,
      "pos": "DEF",
@@ -659,25 +659,25 @@
     "biggest_bust": {
      "bid": 7,
      "par_per_dollar": 0.0,
-     "player": "Malachi Fields",
+     "player": "Will Shipley",
      "points_above_replacement": 0.0,
      "points_per_dollar": 0.0,
      "points_started": 0.0,
-     "pos": "WR",
+     "pos": "RB",
      "season": "2026",
-     "week": 12,
+     "week": 4,
      "weeks_started": 0
     },
-    "claims_benched_only": 3,
+    "claims_benched_only": 1,
     "claims_dropped_before_playing": 1,
     "dollars_spent": 72,
     "free_claims": 1,
-    "hit_rate": 0.692,
+    "hit_rate": 0.846,
     "most_points": {
      "bid": 12,
-     "par_per_dollar": 1.31,
+     "par_per_dollar": 1.38,
      "player": "Jared Goff",
-     "points_above_replacement": 15.73,
+     "points_above_replacement": 16.54,
      "points_per_dollar": 5.65,
      "points_started": 67.78,
      "pos": "QB",
@@ -686,16 +686,16 @@
      "weeks_started": 3
     },
     "paid_claims": 13,
-    "par_per_dollar": 0.38,
-    "points_above_replacement": 27.5,
+    "par_per_dollar": 0.54,
+    "points_above_replacement": 38.73,
     "points_from_free_claims": 0.0,
-    "points_from_paid_claims": 218.9,
-    "points_per_dollar": 3.04,
+    "points_from_paid_claims": 262.4,
+    "points_per_dollar": 3.64,
     "worst_par_claim": {
      "bid": 9,
-     "par_per_dollar": -0.95,
+     "par_per_dollar": -0.91,
      "player": "Germie Bernard",
-     "points_above_replacement": -8.56,
+     "points_above_replacement": -8.18,
      "points_per_dollar": 1.08,
      "points_started": 9.7,
      "pos": "WR",
@@ -705,13 +705,13 @@
     }
    }
   },
-  "claims_benched_only": 19,
+  "claims_benched_only": 17,
   "claims_dropped_before_playing": 3,
   "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
   "dollars_spent": 667,
   "free_claims": 8,
-  "hit_rate": 0.766,
-  "league_points_per_dollar": 2.43,
+  "hit_rate": 0.787,
+  "league_points_per_dollar": 2.45,
   "most_points": {
    "bid": 12,
    "par_per_dollar": 1.48,
@@ -726,12 +726,12 @@
   },
   "name": "Bang for Buck",
   "paid_claims": 94,
-  "par_per_dollar": 0.49,
+  "par_per_dollar": 0.51,
   "par_rank": 1,
-  "points_above_replacement": 326.64,
+  "points_above_replacement": 337.87,
   "points_from_free_claims": 50.1,
-  "points_from_paid_claims": 2092.12,
-  "points_per_dollar": 3.14,
+  "points_from_paid_claims": 2135.62,
+  "points_per_dollar": 3.2,
   "rank": 3,
   "worst_par_claim": {
    "bid": 6,
@@ -769,10 +769,10 @@
     "wins": 7
    },
    "423560331814510592": {
-    "games": 11,
-    "losses": 3,
-    "points_against": 1056.4,
-    "points_for": 1168.88,
+    "games": 12,
+    "losses": 4,
+    "points_against": 1175.28,
+    "points_for": 1259.88,
     "protected_rivalry": null,
     "ties": 0,
     "wins": 8
@@ -893,7 +893,7 @@
      "wins": 0
     },
     "record": {
-     "losses": 6,
+     "losses": 7,
      "ties": 0,
      "wins": 6
     },
@@ -1062,7 +1062,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "6-6",
+     "counted_record": "6-7",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1077,8 +1077,8 @@
   "snapshot_rank": 8
  },
  "luck": {
-  "expected_wins": 58.55,
-  "luck": -4.55,
+  "expected_wins": 59.1,
+  "luck": -5.1,
   "note": "Regular season. luck = actual wins minus wins expected from your scores vs. everyone each week.",
   "wins": 54
  },
@@ -1098,25 +1098,25 @@
    "wins": 9
   },
   "regular_season": {
-   "avg_points_against": 105.12,
-   "avg_points_for": 106.96,
-   "games": 108,
-   "losses": 54,
-   "points_against": 11352.52,
-   "points_for": 11551.82,
+   "avg_points_against": 105.24,
+   "avg_points_for": 106.81,
+   "games": 109,
+   "losses": 55,
+   "points_against": 11471.4,
+   "points_for": 11642.82,
    "ties": 0,
-   "win_pct": 0.5,
+   "win_pct": 0.4954,
    "wins": 54
   },
   "total": {
-   "avg_points_against": 104.86,
-   "avg_points_for": 107.45,
-   "games": 124,
-   "losses": 61,
-   "points_against": 13002.54,
-   "points_for": 13324.1,
+   "avg_points_against": 104.97,
+   "avg_points_for": 107.32,
+   "games": 125,
+   "losses": 62,
+   "points_against": 13121.42,
+   "points_for": 13415.1,
    "ties": 0,
-   "win_pct": 0.5081,
+   "win_pct": 0.504,
    "wins": 63
   }
  },
@@ -2081,7 +2081,7 @@
   "2026": {
    "complete": false,
    "division": "The Graveyard",
-   "efficiency": 0.9153,
+   "efficiency": 0.9111,
    "faab": {
     "adds": 36,
     "budget": 100,
@@ -2102,9 +2102,9 @@
    "faab_efficiency": {
     "best_par_claim": {
      "bid": 12,
-     "par_per_dollar": 1.31,
+     "par_per_dollar": 1.38,
      "player": "Jared Goff",
-     "points_above_replacement": 15.73,
+     "points_above_replacement": 16.54,
      "points_per_dollar": 5.65,
      "points_started": 67.78,
      "pos": "QB",
@@ -2114,9 +2114,9 @@
     },
     "best_value": {
      "bid": 5,
-     "par_per_dollar": 1.96,
+     "par_per_dollar": 2.52,
      "player": "Jacksonville Jaguars",
-     "points_above_replacement": 9.8,
+     "points_above_replacement": 12.6,
      "points_per_dollar": 8.6,
      "points_started": 43.0,
      "pos": "DEF",
@@ -2127,25 +2127,25 @@
     "biggest_bust": {
      "bid": 7,
      "par_per_dollar": 0.0,
-     "player": "Malachi Fields",
+     "player": "Will Shipley",
      "points_above_replacement": 0.0,
      "points_per_dollar": 0.0,
      "points_started": 0.0,
-     "pos": "WR",
+     "pos": "RB",
      "season": "2026",
-     "week": 12,
+     "week": 4,
      "weeks_started": 0
     },
-    "claims_benched_only": 3,
+    "claims_benched_only": 1,
     "claims_dropped_before_playing": 1,
     "dollars_spent": 72,
     "free_claims": 1,
-    "hit_rate": 0.692,
+    "hit_rate": 0.846,
     "most_points": {
      "bid": 12,
-     "par_per_dollar": 1.31,
+     "par_per_dollar": 1.38,
      "player": "Jared Goff",
-     "points_above_replacement": 15.73,
+     "points_above_replacement": 16.54,
      "points_per_dollar": 5.65,
      "points_started": 67.78,
      "pos": "QB",
@@ -2154,16 +2154,16 @@
      "weeks_started": 3
     },
     "paid_claims": 13,
-    "par_per_dollar": 0.38,
-    "points_above_replacement": 27.5,
+    "par_per_dollar": 0.54,
+    "points_above_replacement": 38.73,
     "points_from_free_claims": 0.0,
-    "points_from_paid_claims": 218.9,
-    "points_per_dollar": 3.04,
+    "points_from_paid_claims": 262.4,
+    "points_per_dollar": 3.64,
     "worst_par_claim": {
      "bid": 9,
-     "par_per_dollar": -0.95,
+     "par_per_dollar": -0.91,
      "player": "Germie Bernard",
-     "points_above_replacement": -8.56,
+     "points_above_replacement": -8.18,
      "points_per_dollar": 1.08,
      "points_started": 9.7,
      "pos": "WR",
@@ -2174,9 +2174,9 @@
    },
    "final_place": null,
    "luck": {
-    "all_play_record": "79-53",
-    "expected_wins": 7.18,
-    "luck": -1.18,
+    "all_play_record": "85-58",
+    "expected_wins": 7.73,
+    "luck": -1.73,
     "wins": 6
    },
    "made_playoffs": true,
@@ -2193,21 +2193,21 @@
     "wins": 0
    },
    "regular_season": {
-    "avg_points_against": 104.0,
-    "avg_points_for": 111.26,
-    "games": 12,
-    "losses": 6,
-    "points_against": 1248.02,
-    "points_for": 1335.14,
+    "avg_points_against": 105.15,
+    "avg_points_for": 109.7,
+    "games": 13,
+    "losses": 7,
+    "points_against": 1366.9,
+    "points_for": 1426.14,
     "ties": 0,
-    "win_pct": 0.5,
+    "win_pct": 0.4615,
     "wins": 6
    },
-   "regular_season_rank": 5,
+   "regular_season_rank": 6,
    "season": "2026",
    "sleeper_standings_reported": {
-    "points_against": 1248.02,
-    "points_for": 1335.14
+    "points_against": 1366.9,
+    "points_for": 1426.14
    },
    "team_name": "G H O S T\u2122"
   }

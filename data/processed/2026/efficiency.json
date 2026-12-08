@@ -1,98 +1,98 @@
 [
  {
-  "efficiency": 0.9348,
-  "optimal_points": 1362.86,
-  "owner_id": "383681356686950400",
-  "points": 1274.0,
-  "roster_id": 1,
-  "weeks": 12
- },
- {
-  "efficiency": 0.9327,
-  "optimal_points": 1336.22,
+  "efficiency": 0.9337,
+  "optimal_points": 1462.1,
   "owner_id": "423560331814510592",
-  "points": 1246.32,
+  "points": 1365.2,
   "roster_id": 2,
-  "weeks": 12
+  "weeks": 13
  },
  {
-  "efficiency": 0.9283,
-  "optimal_points": 1454.84,
+  "efficiency": 0.9331,
+  "optimal_points": 1459.82,
+  "owner_id": "383681356686950400",
+  "points": 1362.16,
+  "roster_id": 1,
+  "weeks": 13
+ },
+ {
+  "efficiency": 0.9252,
+  "optimal_points": 1561.04,
   "owner_id": "471345530597797888",
-  "points": 1350.58,
+  "points": 1444.28,
   "roster_id": 6,
-  "weeks": 12
+  "weeks": 13
  },
  {
-  "efficiency": 0.9204,
-  "optimal_points": 1312.2,
+  "efficiency": 0.9222,
+  "optimal_points": 1382.1,
   "owner_id": "471368473092550656",
-  "points": 1207.7,
+  "points": 1274.6,
   "roster_id": 12,
-  "weeks": 12
+  "weeks": 13
  },
  {
-  "efficiency": 0.9153,
-  "optimal_points": 1458.74,
-  "owner_id": "79761560662589440",
-  "points": 1335.14,
-  "roster_id": 4,
-  "weeks": 12
- },
- {
-  "efficiency": 0.9101,
-  "optimal_points": 1131.26,
+  "efficiency": 0.9115,
+  "optimal_points": 1259.72,
   "owner_id": "471083964757438464",
-  "points": 1029.56,
+  "points": 1148.22,
   "roster_id": 5,
-  "weeks": 12
+  "weeks": 13
  },
  {
-  "efficiency": 0.9036,
-  "optimal_points": 1619.76,
-  "owner_id": "422102738889867264",
-  "points": 1463.56,
-  "roster_id": 7,
-  "weeks": 12
+  "efficiency": 0.9111,
+  "optimal_points": 1565.24,
+  "owner_id": "79761560662589440",
+  "points": 1426.14,
+  "roster_id": 4,
+  "weeks": 13
  },
  {
   "efficiency": 0.9019,
-  "optimal_points": 1399.4,
+  "optimal_points": 1715.88,
+  "owner_id": "422102738889867264",
+  "points": 1547.48,
+  "roster_id": 7,
+  "weeks": 13
+ },
+ {
+  "efficiency": 0.9003,
+  "optimal_points": 1491.54,
   "owner_id": "471359672478068736",
-  "points": 1262.1,
+  "points": 1342.84,
   "roster_id": 8,
-  "weeks": 12
+  "weeks": 13
  },
  {
-  "efficiency": 0.8917,
-  "optimal_points": 1300.72,
+  "efficiency": 0.8892,
+  "optimal_points": 1401.54,
   "owner_id": "471359444949659648",
-  "points": 1159.84,
+  "points": 1246.26,
   "roster_id": 10,
-  "weeks": 12
+  "weeks": 13
  },
  {
-  "efficiency": 0.8544,
-  "optimal_points": 1327.5,
+  "efficiency": 0.8575,
+  "optimal_points": 1439.68,
   "owner_id": "471360899853053952",
-  "points": 1134.16,
+  "points": 1234.46,
   "roster_id": 9,
-  "weeks": 12
+  "weeks": 13
  },
  {
-  "efficiency": 0.8487,
-  "optimal_points": 1546.66,
+  "efficiency": 0.8408,
+  "optimal_points": 1641.78,
   "owner_id": "471074114505797632",
-  "points": 1312.68,
+  "points": 1380.4,
   "roster_id": 3,
-  "weeks": 12
+  "weeks": 13
  },
  {
-  "efficiency": 0.8352,
-  "optimal_points": 1346.26,
+  "efficiency": 0.8319,
+  "optimal_points": 1470.72,
   "owner_id": "471366618241298432",
-  "points": 1124.44,
+  "points": 1223.5,
   "roster_id": 11,
-  "weeks": 12
+  "weeks": 13
  }
 ]

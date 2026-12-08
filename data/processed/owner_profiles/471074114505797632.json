@@ -17,7 +17,7 @@
    "wins": 6
   },
   "record": {
-   "losses": 90,
+   "losses": 91,
    "ties": 0,
    "wins": 89
   },
@@ -28,7 +28,7 @@
    15,
    -15
   ],
-  "win_pct": 0.4972
+  "win_pct": 0.4944
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -50,12 +50,12 @@
  "current_team_name": "Amazing Fantasy #15",
  "display_name": "JSusee",
  "efficiency": {
-  "efficiency": 0.8985,
+  "efficiency": 0.8973,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 14702.8,
-  "points": 13210.36,
-  "points_left_on_bench": 1492.44,
-  "weeks": 123
+  "optimal_points": 14797.92,
+  "points": 13278.08,
+  "points_left_on_bench": 1519.84,
+  "weeks": 124
  },
  "faab_and_transactions": {
   "adds": 215,
@@ -577,7 +577,7 @@
     "paid_claims": 0,
     "par_per_dollar": null,
     "points_above_replacement": 0,
-    "points_from_free_claims": 168.3,
+    "points_from_free_claims": 170.3,
     "points_from_paid_claims": 0,
     "points_per_dollar": null,
     "worst_par_claim": null
@@ -589,7 +589,7 @@
   "dollars_spent": 445,
   "free_claims": 31,
   "hit_rate": 0.694,
-  "league_points_per_dollar": 2.43,
+  "league_points_per_dollar": 2.45,
   "most_points": {
    "bid": 6,
    "par_per_dollar": 8.61,
@@ -607,7 +607,7 @@
   "par_per_dollar": 0.31,
   "par_rank": 2,
   "points_above_replacement": 139.41,
-  "points_from_free_claims": 785.88,
+  "points_from_free_claims": 787.88,
   "points_from_paid_claims": 1077.98,
   "points_per_dollar": 2.42,
   "rank": 6,
@@ -692,10 +692,10 @@
     "wins": 7
    },
    "471360899853053952": {
-    "games": 12,
-    "losses": 5,
-    "points_against": 1180.1,
-    "points_for": 1259.22,
+    "games": 13,
+    "losses": 6,
+    "points_against": 1280.4,
+    "points_for": 1326.94,
     "protected_rivalry": null,
     "ties": 0,
     "wins": 7
@@ -771,7 +771,7 @@
      "wins": 0
     },
     "record": {
-     "losses": 6,
+     "losses": 7,
      "ties": 0,
      "wins": 6
     },
@@ -941,7 +941,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "6-6",
+     "counted_record": "6-7",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -956,8 +956,8 @@
   "snapshot_rank": 3
  },
  "luck": {
-  "expected_wins": 58.38,
-  "luck": -2.38,
+  "expected_wins": 58.47,
+  "luck": -2.47,
   "note": "Regular season. luck = actual wins minus wins expected from your scores vs. everyone each week.",
   "wins": 56
  },
@@ -977,25 +977,25 @@
    "wins": 11
   },
   "regular_season": {
-   "avg_points_against": 104.84,
-   "avg_points_for": 107.16,
-   "games": 108,
-   "losses": 52,
-   "points_against": 11323.06,
-   "points_for": 11573.02,
+   "avg_points_against": 104.8,
+   "avg_points_for": 106.8,
+   "games": 109,
+   "losses": 53,
+   "points_against": 11423.36,
+   "points_for": 11640.74,
    "ties": 0,
-   "win_pct": 0.5185,
+   "win_pct": 0.5138,
    "wins": 56
   },
   "total": {
-   "avg_points_against": 104.45,
-   "avg_points_for": 107.4,
-   "games": 123,
-   "losses": 56,
-   "points_against": 12847.24,
-   "points_for": 13210.36,
+   "avg_points_against": 104.42,
+   "avg_points_for": 107.08,
+   "games": 124,
+   "losses": 57,
+   "points_against": 12947.54,
+   "points_for": 13278.08,
    "ties": 0,
-   "win_pct": 0.5447,
+   "win_pct": 0.5403,
    "wins": 67
   }
  },
@@ -1894,7 +1894,7 @@
   "2026": {
    "complete": false,
    "division": "Hodag\u2019s Harem",
-   "efficiency": 0.8487,
+   "efficiency": 0.8408,
    "faab": {
     "adds": 12,
     "budget": 100,
@@ -1925,19 +1925,19 @@
     "paid_claims": 0,
     "par_per_dollar": null,
     "points_above_replacement": 0,
-    "points_from_free_claims": 168.3,
+    "points_from_free_claims": 170.3,
     "points_from_paid_claims": 0,
     "points_per_dollar": null,
     "worst_par_claim": null
    },
    "final_place": null,
    "luck": {
-    "all_play_record": "74-58",
-    "expected_wins": 6.73,
-    "luck": -0.73,
+    "all_play_record": "75-68",
+    "expected_wins": 6.82,
+    "luck": -0.82,
     "wins": 6
    },
-   "made_playoffs": true,
+   "made_playoffs": false,
    "playoff_result": null,
    "postseason": {
     "avg_points_against": null,
@@ -1951,21 +1951,21 @@
     "wins": 0
    },
    "regular_season": {
-    "avg_points_against": 103.98,
-    "avg_points_for": 109.39,
-    "games": 12,
-    "losses": 6,
-    "points_against": 1247.8,
-    "points_for": 1312.68,
+    "avg_points_against": 103.7,
+    "avg_points_for": 106.18,
+    "games": 13,
+    "losses": 7,
+    "points_against": 1348.1,
+    "points_for": 1380.4,
     "ties": 0,
-    "win_pct": 0.5,
+    "win_pct": 0.4615,
     "wins": 6
    },
-   "regular_season_rank": 6,
+   "regular_season_rank": 7,
    "season": "2026",
    "sleeper_standings_reported": {
-    "points_against": 1247.8,
-    "points_for": 1312.68
+    "points_against": 1348.1,
+    "points_for": 1380.4
    },
    "team_name": "Amazing Fantasy #15"
   }

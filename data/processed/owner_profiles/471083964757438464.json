@@ -19,14 +19,14 @@
   "record": {
    "losses": 102,
    "ties": 0,
-   "wins": 85
+   "wins": 86
   },
   "sackos": 2,
   "scope": "ESPN era + Sleeper era (published through 2025, plus Sleeper since)",
   "scoring_bonuses": [
    -15
   ],
-  "win_pct": 0.4545
+  "win_pct": 0.4574
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -48,12 +48,12 @@
  "current_team_name": "Big Dog\u2019s Revenge",
  "display_name": "BigDogsRevenge",
  "efficiency": {
-  "efficiency": 0.8998,
+  "efficiency": 0.9,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 14208.86,
-  "points": 12784.52,
-  "points_left_on_bench": 1424.34,
-  "weeks": 125
+  "optimal_points": 14337.32,
+  "points": 12903.18,
+  "points_left_on_bench": 1434.14,
+  "weeks": 126
  },
  "faab_and_transactions": {
   "adds": 148,
@@ -624,9 +624,9 @@
     },
     "best_value": {
      "bid": 6,
-     "par_per_dollar": -0.83,
+     "par_per_dollar": -0.76,
      "player": "Germie Bernard",
-     "points_above_replacement": -4.96,
+     "points_above_replacement": -4.58,
      "points_per_dollar": 2.22,
      "points_started": 13.3,
      "pos": "WR",
@@ -653,9 +653,9 @@
     "hit_rate": 0.667,
     "most_points": {
      "bid": 6,
-     "par_per_dollar": -0.83,
+     "par_per_dollar": -0.76,
      "player": "Germie Bernard",
-     "points_above_replacement": -4.96,
+     "points_above_replacement": -4.58,
      "points_per_dollar": 2.22,
      "points_started": 13.3,
      "pos": "WR",
@@ -665,15 +665,15 @@
     },
     "paid_claims": 3,
     "par_per_dollar": -0.25,
-    "points_above_replacement": -16.06,
-    "points_from_free_claims": 41.0,
+    "points_above_replacement": -16.04,
+    "points_from_free_claims": 48.0,
     "points_from_paid_claims": 16.1,
     "points_per_dollar": 0.26,
     "worst_par_claim": {
      "bid": 15,
-     "par_per_dollar": -0.74,
+     "par_per_dollar": -0.76,
      "player": "Kenyon Sadiq",
-     "points_above_replacement": -11.1,
+     "points_above_replacement": -11.46,
      "points_per_dollar": 0.19,
      "points_started": 2.8,
      "pos": "TE",
@@ -689,7 +689,7 @@
   "dollars_spent": 472,
   "free_claims": 13,
   "hit_rate": 0.86,
-  "league_points_per_dollar": 2.43,
+  "league_points_per_dollar": 2.45,
   "most_points": {
    "bid": 12,
    "par_per_dollar": 3.68,
@@ -706,8 +706,8 @@
   "paid_claims": 43,
   "par_per_dollar": 0.16,
   "par_rank": 7,
-  "points_above_replacement": 73.97,
-  "points_from_free_claims": 373.44,
+  "points_above_replacement": 73.99,
+  "points_from_free_claims": 380.44,
   "points_from_paid_claims": 1024.26,
   "points_per_dollar": 2.17,
   "rank": 7,
@@ -801,13 +801,13 @@
     "wins": 8
    },
    "471366618241298432": {
-    "games": 12,
+    "games": 13,
     "losses": 9,
-    "points_against": 1308.92,
-    "points_for": 1211.94,
+    "points_against": 1407.98,
+    "points_for": 1330.6,
     "protected_rivalry": null,
     "ties": 0,
-    "wins": 3
+    "wins": 4
    },
    "471368473092550656": {
     "games": 12,
@@ -829,7 +829,7 @@
    }
   },
   "favorite_victim_owner_id": "471368473092550656",
-  "nemesis_owner_id": "471366618241298432"
+  "nemesis_owner_id": "471074114505797632"
  },
  "in_current_league": true,
  "legacy": {
@@ -873,7 +873,7 @@
     "record": {
      "losses": 8,
      "ties": 0,
-     "wins": 4
+     "wins": 5
     },
     "sackos": 0,
     "scoring_bonuses": []
@@ -1038,7 +1038,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "4-8",
+     "counted_record": "5-8",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1053,10 +1053,10 @@
   "snapshot_rank": 9
  },
  "luck": {
-  "expected_wins": 49.41,
-  "luck": -4.41,
+  "expected_wins": 50.32,
+  "luck": -4.32,
   "note": "Regular season. luck = actual wins minus wins expected from your scores vs. everyone each week.",
-  "wins": 45
+  "wins": 46
  },
  "owner_id": "471083964757438464",
  "record": {
@@ -1074,26 +1074,26 @@
    "wins": 10
   },
   "regular_season": {
-   "avg_points_against": 104.71,
-   "avg_points_for": 100.88,
-   "games": 108,
+   "avg_points_against": 104.66,
+   "avg_points_for": 101.04,
+   "games": 109,
    "losses": 63,
-   "points_against": 11308.92,
-   "points_for": 10894.86,
+   "points_against": 11407.98,
+   "points_for": 11013.52,
    "ties": 0,
-   "win_pct": 0.4167,
-   "wins": 45
+   "win_pct": 0.422,
+   "wins": 46
   },
   "total": {
-   "avg_points_against": 104.8,
-   "avg_points_for": 102.28,
-   "games": 125,
+   "avg_points_against": 104.75,
+   "avg_points_for": 102.41,
+   "games": 126,
    "losses": 70,
-   "points_against": 13100.02,
-   "points_for": 12784.52,
+   "points_against": 13199.08,
+   "points_for": 12903.18,
    "ties": 0,
-   "win_pct": 0.44,
-   "wins": 55
+   "win_pct": 0.4444,
+   "wins": 56
   }
  },
  "scoring": {
@@ -2035,7 +2035,7 @@
   "2026": {
    "complete": false,
    "division": "Hodag\u2019s Harem",
-   "efficiency": 0.9101,
+   "efficiency": 0.9115,
    "faab": {
     "adds": 23,
     "budget": 100,
@@ -2068,9 +2068,9 @@
     },
     "best_value": {
      "bid": 6,
-     "par_per_dollar": -0.83,
+     "par_per_dollar": -0.76,
      "player": "Germie Bernard",
-     "points_above_replacement": -4.96,
+     "points_above_replacement": -4.58,
      "points_per_dollar": 2.22,
      "points_started": 13.3,
      "pos": "WR",
@@ -2097,9 +2097,9 @@
     "hit_rate": 0.667,
     "most_points": {
      "bid": 6,
-     "par_per_dollar": -0.83,
+     "par_per_dollar": -0.76,
      "player": "Germie Bernard",
-     "points_above_replacement": -4.96,
+     "points_above_replacement": -4.58,
      "points_per_dollar": 2.22,
      "points_started": 13.3,
      "pos": "WR",
@@ -2109,15 +2109,15 @@
     },
     "paid_claims": 3,
     "par_per_dollar": -0.25,
-    "points_above_replacement": -16.06,
-    "points_from_free_claims": 41.0,
+    "points_above_replacement": -16.04,
+    "points_from_free_claims": 48.0,
     "points_from_paid_claims": 16.1,
     "points_per_dollar": 0.26,
     "worst_par_claim": {
      "bid": 15,
-     "par_per_dollar": -0.74,
+     "par_per_dollar": -0.76,
      "player": "Kenyon Sadiq",
-     "points_above_replacement": -11.1,
+     "points_above_replacement": -11.46,
      "points_per_dollar": 0.19,
      "points_started": 2.8,
      "pos": "TE",
@@ -2128,10 +2128,10 @@
    },
    "final_place": null,
    "luck": {
-    "all_play_record": "32-100",
-    "expected_wins": 2.91,
-    "luck": 1.09,
-    "wins": 4
+    "all_play_record": "42-101",
+    "expected_wins": 3.82,
+    "luck": 1.18,
+    "wins": 5
    },
    "made_playoffs": false,
    "playoff_result": null,
@@ -2147,21 +2147,21 @@
     "wins": 0
    },
    "regular_season": {
-    "avg_points_against": 104.72,
-    "avg_points_for": 85.8,
-    "games": 12,
+    "avg_points_against": 104.28,
+    "avg_points_for": 88.32,
+    "games": 13,
     "losses": 8,
-    "points_against": 1256.6,
-    "points_for": 1029.56,
+    "points_against": 1355.66,
+    "points_for": 1148.22,
     "ties": 0,
-    "win_pct": 0.3333,
-    "wins": 4
+    "win_pct": 0.3846,
+    "wins": 5
    },
    "regular_season_rank": 12,
    "season": "2026",
    "sleeper_standings_reported": {
-    "points_against": 1256.6,
-    "points_for": 1029.56
+    "points_against": 1355.66,
+    "points_for": 1148.22
    },
    "team_name": "Big Dog\u2019s Revenge"
   }
