@@ -56,7 +56,7 @@
   "weeks": 125
  },
  "faab_and_transactions": {
-  "adds": 301,
+  "adds": 303,
   "biggest_bid": {
    "amount": 64,
    "player": "Kenneth Walker III",
@@ -64,7 +64,7 @@
    "week": 5
   },
   "budget_per_season": 100,
-  "drops": 290,
+  "drops": 292,
   "faab_taken_as_penalty": 11,
   "free_agent_adds": 199,
   "most_frequent_trade_partner": {
@@ -74,8 +74,8 @@
   "note": "spent = winning bids in the transaction log, net of claims the commissioner later undid (refunded; e.g. the Sep 2021 week-1 corrections). Sleeper's own 'used' figure also reflects FAAB traded between owners and any budget edits that aren't in the log; unexplained_difference is what's left (positive = Sleeper shows more used than the log explains). faab_taken_as_penalty is FAAB the commissioner took for missed league notes (config/commissioner_penalties.json); remaining_unexplained is what's still unexplained after that (small corrections and refunds, mostly 2019 and 2021).",
   "refunded": 0,
   "remaining_unexplained": 0,
-  "sleeper_reported_used": 678,
-  "spent": 667,
+  "sleeper_reported_used": 691,
+  "spent": 680,
   "spent_per_season": {
    "2019": 78,
    "2020": 100,
@@ -84,14 +84,14 @@
    "2023": 82,
    "2024": 67,
    "2025": 80,
-   "2026": 72
+   "2026": 85
   },
   "traded_in": 0,
   "traded_out": 0,
   "trades": 5,
   "unexplained_difference": 11,
-  "waiver_claims_lost": 61,
-  "waiver_claims_won": 102
+  "waiver_claims_lost": 62,
+  "waiver_claims_won": 104
  },
  "faab_efficiency": {
   "best_par_claim": {
@@ -659,20 +659,20 @@
     "biggest_bust": {
      "bid": 7,
      "par_per_dollar": 0.0,
-     "player": "Will Shipley",
+     "player": "Sione Vaki",
      "points_above_replacement": 0.0,
      "points_per_dollar": 0.0,
      "points_started": 0.0,
      "pos": "RB",
      "season": "2026",
-     "week": 4,
+     "week": 13,
      "weeks_started": 0
     },
-    "claims_benched_only": 1,
+    "claims_benched_only": 3,
     "claims_dropped_before_playing": 1,
-    "dollars_spent": 72,
+    "dollars_spent": 85,
     "free_claims": 1,
-    "hit_rate": 0.846,
+    "hit_rate": 0.733,
     "most_points": {
      "bid": 12,
      "par_per_dollar": 1.38,
@@ -685,12 +685,12 @@
      "week": 2,
      "weeks_started": 3
     },
-    "paid_claims": 13,
-    "par_per_dollar": 0.54,
+    "paid_claims": 15,
+    "par_per_dollar": 0.46,
     "points_above_replacement": 38.73,
     "points_from_free_claims": 0.0,
     "points_from_paid_claims": 262.4,
-    "points_per_dollar": 3.64,
+    "points_per_dollar": 3.09,
     "worst_par_claim": {
      "bid": 9,
      "par_per_dollar": -0.91,
@@ -705,13 +705,13 @@
     }
    }
   },
-  "claims_benched_only": 17,
+  "claims_benched_only": 19,
   "claims_dropped_before_playing": 3,
   "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
-  "dollars_spent": 667,
+  "dollars_spent": 680,
   "free_claims": 8,
-  "hit_rate": 0.787,
-  "league_points_per_dollar": 2.45,
+  "hit_rate": 0.771,
+  "league_points_per_dollar": 2.44,
   "most_points": {
    "bid": 12,
    "par_per_dollar": 1.48,
@@ -725,13 +725,13 @@
    "weeks_started": 11
   },
   "name": "Bang for Buck",
-  "paid_claims": 94,
-  "par_per_dollar": 0.51,
+  "paid_claims": 96,
+  "par_per_dollar": 0.5,
   "par_rank": 1,
   "points_above_replacement": 337.87,
   "points_from_free_claims": 50.1,
   "points_from_paid_claims": 2135.62,
-  "points_per_dollar": 3.2,
+  "points_per_dollar": 3.14,
   "rank": 3,
   "worst_par_claim": {
    "bid": 6,
@@ -2083,21 +2083,21 @@
    "division": "The Graveyard",
    "efficiency": 0.9111,
    "faab": {
-    "adds": 36,
+    "adds": 38,
     "budget": 100,
-    "drops": 34,
+    "drops": 36,
     "faab_taken_as_penalty": 0,
     "free_agent_adds": 22,
     "refunded": 0,
     "remaining_unexplained": 0,
-    "sleeper_reported_used": 72,
-    "spent": 72,
+    "sleeper_reported_used": 85,
+    "spent": 85,
     "traded_in": 0,
     "traded_out": 0,
     "trades": 0,
     "unexplained_difference": 0,
-    "waiver_claims_lost": 11,
-    "waiver_claims_won": 14
+    "waiver_claims_lost": 12,
+    "waiver_claims_won": 16
    },
    "faab_efficiency": {
     "best_par_claim": {
@@ -2127,20 +2127,20 @@
     "biggest_bust": {
      "bid": 7,
      "par_per_dollar": 0.0,
-     "player": "Will Shipley",
+     "player": "Sione Vaki",
      "points_above_replacement": 0.0,
      "points_per_dollar": 0.0,
      "points_started": 0.0,
      "pos": "RB",
      "season": "2026",
-     "week": 4,
+     "week": 13,
      "weeks_started": 0
     },
-    "claims_benched_only": 1,
+    "claims_benched_only": 3,
     "claims_dropped_before_playing": 1,
-    "dollars_spent": 72,
+    "dollars_spent": 85,
     "free_claims": 1,
-    "hit_rate": 0.846,
+    "hit_rate": 0.733,
     "most_points": {
      "bid": 12,
      "par_per_dollar": 1.38,
@@ -2153,12 +2153,12 @@
      "week": 2,
      "weeks_started": 3
     },
-    "paid_claims": 13,
-    "par_per_dollar": 0.54,
+    "paid_claims": 15,
+    "par_per_dollar": 0.46,
     "points_above_replacement": 38.73,
     "points_from_free_claims": 0.0,
     "points_from_paid_claims": 262.4,
-    "points_per_dollar": 3.64,
+    "points_per_dollar": 3.09,
     "worst_par_claim": {
      "bid": 9,
      "par_per_dollar": -0.91,

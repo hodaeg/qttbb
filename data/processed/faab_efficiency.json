@@ -40360,7 +40360,7 @@
      "week": 12
     }
    ],
-   "weeks_rostered": 9,
+   "weeks_rostered": 4,
    "weeks_started": 2
   },
   {
@@ -40926,7 +40926,7 @@
      "week": 13
     }
    ],
-   "weeks_rostered": 7,
+   "weeks_rostered": 2,
    "weeks_started": 2
   },
   {
@@ -40977,7 +40977,7 @@
    "season": "2026",
    "week": 11,
    "weekly": [],
-   "weeks_rostered": 7,
+   "weeks_rostered": 1,
    "weeks_started": 0
   },
   {
@@ -41179,7 +41179,7 @@
    "season": "2026",
    "week": 12,
    "weekly": [],
-   "weeks_rostered": 6,
+   "weeks_rostered": 1,
    "weeks_started": 0
   },
   {
@@ -41230,7 +41230,7 @@
      "week": 13
     }
    ],
-   "weeks_rostered": 6,
+   "weeks_rostered": 1,
    "weeks_started": 1
   },
   {
@@ -41253,6 +41253,138 @@
    "week": 12,
    "weekly": [],
    "weeks_rostered": 6,
+   "weeks_started": 0
+  },
+  {
+   "bid": 3,
+   "dropped": [
+    "Corey Kiner"
+   ],
+   "first_week": 13,
+   "outcome": "never_started",
+   "owner_id": "423560331814510592",
+   "par_per_dollar": 0.0,
+   "player": "Justice Hill",
+   "player_id": "5995",
+   "points_above_replacement": 0.0,
+   "points_per_dollar": 0.0,
+   "points_started": 0.0,
+   "pos": "RB",
+   "roster_id": 2,
+   "season": "2026",
+   "week": 13,
+   "weekly": [],
+   "weeks_rostered": 6,
+   "weeks_started": 0
+  },
+  {
+   "bid": 0,
+   "dropped": [
+    "Washington Commanders"
+   ],
+   "first_week": 14,
+   "outcome": "never_started",
+   "owner_id": "471074114505797632",
+   "par_per_dollar": null,
+   "player": "Jacksonville Jaguars",
+   "player_id": "JAX",
+   "points_above_replacement": 0.0,
+   "points_per_dollar": null,
+   "points_started": 0.0,
+   "pos": "DEF",
+   "roster_id": 3,
+   "season": "2026",
+   "week": 13,
+   "weekly": [],
+   "weeks_rostered": 5,
+   "weeks_started": 0
+  },
+  {
+   "bid": 7,
+   "dropped": [
+    "Woody Marks"
+   ],
+   "first_week": 14,
+   "outcome": "never_started",
+   "owner_id": "79761560662589440",
+   "par_per_dollar": 0.0,
+   "player": "Sione Vaki",
+   "player_id": "11729",
+   "points_above_replacement": 0.0,
+   "points_per_dollar": 0.0,
+   "points_started": 0.0,
+   "pos": "RB",
+   "roster_id": 4,
+   "season": "2026",
+   "week": 13,
+   "weekly": [],
+   "weeks_rostered": 5,
+   "weeks_started": 0
+  },
+  {
+   "bid": 6,
+   "dropped": [
+    "Geno Smith"
+   ],
+   "first_week": 14,
+   "outcome": "never_started",
+   "owner_id": "79761560662589440",
+   "par_per_dollar": 0.0,
+   "player": "AJ Barner",
+   "player_id": "11603",
+   "points_above_replacement": 0.0,
+   "points_per_dollar": 0.0,
+   "points_started": 0.0,
+   "pos": "TE",
+   "roster_id": 4,
+   "season": "2026",
+   "week": 13,
+   "weekly": [],
+   "weeks_rostered": 5,
+   "weeks_started": 0
+  },
+  {
+   "bid": 6,
+   "dropped": [
+    "Jaylen Waddle"
+   ],
+   "first_week": 14,
+   "outcome": "never_started",
+   "owner_id": "471345530597797888",
+   "par_per_dollar": 0.0,
+   "player": "Pat Bryant",
+   "player_id": "12492",
+   "points_above_replacement": 0.0,
+   "points_per_dollar": 0.0,
+   "points_started": 0.0,
+   "pos": "WR",
+   "roster_id": 6,
+   "season": "2026",
+   "week": 13,
+   "weekly": [],
+   "weeks_rostered": 5,
+   "weeks_started": 0
+  },
+  {
+   "bid": 0,
+   "dropped": [
+    "Tre Tucker"
+   ],
+   "first_week": 14,
+   "outcome": "never_started",
+   "owner_id": "471345530597797888",
+   "par_per_dollar": null,
+   "player": "Jason Myers",
+   "player_id": "2747",
+   "points_above_replacement": 0.0,
+   "points_per_dollar": null,
+   "points_started": 0.0,
+   "pos": "K",
+   "roster_id": 6,
+   "season": "2026",
+   "week": 13,
+   "weekly": [],
+   "weeks_rostered": 5,
    "weeks_started": 0
   },
   {
@@ -41296,7 +41428,29 @@
    "season": "2026",
    "week": 13,
    "weekly": [],
-   "weeks_rostered": 6,
+   "weeks_rostered": 1,
+   "weeks_started": 0
+  },
+  {
+   "bid": 10,
+   "dropped": [
+    "Cincinnati Bengals"
+   ],
+   "first_week": 14,
+   "outcome": "never_started",
+   "owner_id": "471359672478068736",
+   "par_per_dollar": 0.0,
+   "player": "Detroit Lions",
+   "player_id": "DET",
+   "points_above_replacement": 0.0,
+   "points_per_dollar": 0.0,
+   "points_started": 0.0,
+   "pos": "DEF",
+   "roster_id": 8,
+   "season": "2026",
+   "week": 13,
+   "weekly": [],
+   "weeks_rostered": 5,
    "weeks_started": 0
   },
   {
@@ -41327,6 +41481,66 @@
    ],
    "weeks_rostered": 6,
    "weeks_started": 1
+  },
+  {
+   "bid": 0,
+   "dropped": [],
+   "first_week": 14,
+   "outcome": "never_started",
+   "owner_id": "471360899853053952",
+   "par_per_dollar": null,
+   "player": "Zavion Thomas",
+   "player_id": "13411",
+   "points_above_replacement": 0.0,
+   "points_per_dollar": null,
+   "points_started": 0.0,
+   "pos": "WR",
+   "roster_id": 9,
+   "season": "2026",
+   "week": 13,
+   "weekly": [],
+   "weeks_rostered": 5,
+   "weeks_started": 0
+  },
+  {
+   "bid": 1,
+   "dropped": [],
+   "first_week": 14,
+   "outcome": "never_started",
+   "owner_id": "471360899853053952",
+   "par_per_dollar": 0.0,
+   "player": "Jonathon Brooks",
+   "player_id": "11583",
+   "points_above_replacement": 0.0,
+   "points_per_dollar": 0.0,
+   "points_started": 0.0,
+   "pos": "RB",
+   "roster_id": 9,
+   "season": "2026",
+   "week": 13,
+   "weekly": [],
+   "weeks_rostered": 5,
+   "weeks_started": 0
+  },
+  {
+   "bid": 1,
+   "dropped": [],
+   "first_week": 13,
+   "outcome": "never_started",
+   "owner_id": "471359444949659648",
+   "par_per_dollar": 0.0,
+   "player": "New York Jets",
+   "player_id": "NYJ",
+   "points_above_replacement": 0.0,
+   "points_per_dollar": 0.0,
+   "points_started": 0.0,
+   "pos": "DEF",
+   "roster_id": 10,
+   "season": "2026",
+   "week": 13,
+   "weekly": [],
+   "weeks_rostered": 6,
+   "weeks_started": 0
   }
  ],
  "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
@@ -41367,11 +41581,11 @@
    "week": 3,
    "weeks_started": 0
   },
-  "claims_benched_only": 204,
+  "claims_benched_only": 211,
   "claims_dropped_before_playing": 51,
-  "dollars_spent": 7034,
-  "free_claims": 382,
-  "hit_rate": 0.704,
+  "dollars_spent": 7068,
+  "free_claims": 385,
+  "hit_rate": 0.699,
   "most_points": {
    "bid": 33,
    "par_per_dollar": 1.72,
@@ -41384,12 +41598,12 @@
    "week": 1,
    "weeks_started": 12
   },
-  "paid_claims": 862,
+  "paid_claims": 869,
   "par_per_dollar": 0.13,
   "points_above_replacement": 919.12,
   "points_from_free_claims": 5164.96,
   "points_from_paid_claims": 17247.34,
-  "points_per_dollar": 2.45,
+  "points_per_dollar": 2.44,
   "worst_par_claim": {
    "bid": 4,
    "par_per_dollar": -8.38,
@@ -43291,11 +43505,11 @@
       "week": 1,
       "weeks_started": 0
      },
-     "claims_benched_only": 2,
+     "claims_benched_only": 3,
      "claims_dropped_before_playing": 0,
-     "dollars_spent": 50,
+     "dollars_spent": 53,
      "free_claims": 2,
-     "hit_rate": 0.75,
+     "hit_rate": 0.667,
      "most_points": {
       "bid": 6,
       "par_per_dollar": 3.49,
@@ -43308,12 +43522,12 @@
       "week": 4,
       "weeks_started": 6
      },
-     "paid_claims": 8,
-     "par_per_dollar": -0.17,
+     "paid_claims": 9,
+     "par_per_dollar": -0.16,
      "points_above_replacement": -8.52,
      "points_from_free_claims": 55.0,
      "points_from_paid_claims": 107.9,
-     "points_per_dollar": 2.16,
+     "points_per_dollar": 2.04,
      "worst_par_claim": {
       "bid": 12,
       "par_per_dollar": -1.18,
@@ -43328,11 +43542,11 @@
      }
     }
    },
-   "claims_benched_only": 19,
+   "claims_benched_only": 20,
    "claims_dropped_before_playing": 10,
-   "dollars_spent": 635,
+   "dollars_spent": 638,
    "free_claims": 22,
-   "hit_rate": 0.637,
+   "hit_rate": 0.63,
    "most_points": {
     "bid": 7,
     "par_per_dollar": 8.37,
@@ -43345,13 +43559,13 @@
     "week": 2,
     "weeks_started": 13
    },
-   "paid_claims": 80,
+   "paid_claims": 81,
    "par_per_dollar": -0.18,
    "par_rank": 12,
    "points_above_replacement": -114.11,
    "points_from_free_claims": 464.6,
    "points_from_paid_claims": 1585.82,
-   "points_per_dollar": 2.5,
+   "points_per_dollar": 2.49,
    "rank": 5,
    "worst_par_claim": {
     "bid": 4,
@@ -43845,7 +44059,7 @@
      "claims_benched_only": 0,
      "claims_dropped_before_playing": 0,
      "dollars_spent": 0,
-     "free_claims": 4,
+     "free_claims": 5,
      "hit_rate": null,
      "most_points": null,
      "paid_claims": 0,
@@ -43860,7 +44074,7 @@
    "claims_benched_only": 18,
    "claims_dropped_before_playing": 1,
    "dollars_spent": 445,
-   "free_claims": 31,
+   "free_claims": 32,
    "hit_rate": 0.694,
    "most_points": {
     "bid": 6,
@@ -45087,22 +45301,22 @@
       "weeks_started": 5
      },
      "biggest_bust": {
-      "bid": 5,
+      "bid": 6,
       "par_per_dollar": 0.0,
-      "player": "Kendre Miller",
+      "player": "Pat Bryant",
       "points_above_replacement": 0.0,
       "points_per_dollar": 0.0,
       "points_started": 0.0,
-      "pos": "RB",
+      "pos": "WR",
       "season": "2026",
-      "week": 3,
+      "week": 13,
       "weeks_started": 0
      },
-     "claims_benched_only": 8,
+     "claims_benched_only": 9,
      "claims_dropped_before_playing": 1,
-     "dollars_spent": 77,
-     "free_claims": 4,
-     "hit_rate": 0.526,
+     "dollars_spent": 83,
+     "free_claims": 5,
+     "hit_rate": 0.5,
      "most_points": {
       "bid": 6,
       "par_per_dollar": 1.47,
@@ -45115,12 +45329,12 @@
       "week": 8,
       "weeks_started": 5
      },
-     "paid_claims": 19,
-     "par_per_dollar": 0.25,
+     "paid_claims": 20,
+     "par_per_dollar": 0.23,
      "points_above_replacement": 19.2,
      "points_from_free_claims": 28.58,
      "points_from_paid_claims": 309.52,
-     "points_per_dollar": 4.02,
+     "points_per_dollar": 3.73,
      "worst_par_claim": {
       "bid": 4,
       "par_per_dollar": -1.81,
@@ -45135,11 +45349,11 @@
      }
     }
    },
-   "claims_benched_only": 30,
+   "claims_benched_only": 31,
    "claims_dropped_before_playing": 4,
-   "dollars_spent": 681,
-   "free_claims": 30,
-   "hit_rate": 0.685,
+   "dollars_spent": 687,
+   "free_claims": 31,
+   "hit_rate": 0.679,
    "most_points": {
     "bid": 5,
     "par_per_dollar": 2.79,
@@ -45152,13 +45366,13 @@
     "week": 1,
     "weeks_started": 14
    },
-   "paid_claims": 108,
+   "paid_claims": 109,
    "par_per_dollar": 0.17,
-   "par_rank": 5,
+   "par_rank": 4,
    "points_above_replacement": 114.24,
    "points_from_free_claims": 220.12,
    "points_from_paid_claims": 2393.2,
-   "points_per_dollar": 3.51,
+   "points_per_dollar": 3.48,
    "rank": 2,
    "worst_par_claim": {
     "bid": 11,
@@ -45759,11 +45973,11 @@
       "week": 5,
       "weeks_started": 0
      },
-     "claims_benched_only": 2,
+     "claims_benched_only": 3,
      "claims_dropped_before_playing": 2,
-     "dollars_spent": 87,
+     "dollars_spent": 88,
      "free_claims": 2,
-     "hit_rate": 0.714,
+     "hit_rate": 0.667,
      "most_points": {
       "bid": 24,
       "par_per_dollar": 0.88,
@@ -45776,12 +45990,12 @@
       "week": 3,
       "weeks_started": 6
      },
-     "paid_claims": 14,
-     "par_per_dollar": -0.35,
+     "paid_claims": 15,
+     "par_per_dollar": -0.34,
      "points_above_replacement": -30.16,
      "points_from_free_claims": -1.0,
      "points_from_paid_claims": 146.96,
-     "points_per_dollar": 1.69,
+     "points_per_dollar": 1.67,
      "worst_par_claim": {
       "bid": 4,
       "par_per_dollar": -2.83,
@@ -45796,11 +46010,11 @@
      }
     }
    },
-   "claims_benched_only": 23,
+   "claims_benched_only": 24,
    "claims_dropped_before_playing": 3,
-   "dollars_spent": 695,
+   "dollars_spent": 696,
    "free_claims": 28,
-   "hit_rate": 0.726,
+   "hit_rate": 0.719,
    "most_points": {
     "bid": 7,
     "par_per_dollar": 5.33,
@@ -45813,13 +46027,13 @@
     "week": 6,
     "weeks_started": 7
    },
-   "paid_claims": 95,
+   "paid_claims": 96,
    "par_per_dollar": 0.16,
-   "par_rank": 6,
+   "par_rank": 5,
    "points_above_replacement": 109.44,
    "points_from_free_claims": 302.82,
    "points_from_paid_claims": 1942.76,
-   "points_per_dollar": 2.8,
+   "points_per_dollar": 2.79,
    "rank": 4,
    "worst_par_claim": {
     "bid": 5,
@@ -46353,12 +46567,23 @@
       "week": 11,
       "weeks_started": 1
      },
-     "biggest_bust": null,
-     "claims_benched_only": 0,
+     "biggest_bust": {
+      "bid": 10,
+      "par_per_dollar": 0.0,
+      "player": "Detroit Lions",
+      "points_above_replacement": 0.0,
+      "points_per_dollar": 0.0,
+      "points_started": 0.0,
+      "pos": "DEF",
+      "season": "2026",
+      "week": 13,
+      "weeks_started": 0
+     },
+     "claims_benched_only": 1,
      "claims_dropped_before_playing": 0,
-     "dollars_spent": 30,
+     "dollars_spent": 40,
      "free_claims": 5,
-     "hit_rate": 1.0,
+     "hit_rate": 0.833,
      "most_points": {
       "bid": 5,
       "par_per_dollar": 1.58,
@@ -46371,12 +46596,12 @@
       "week": 11,
       "weeks_started": 1
      },
-     "paid_claims": 5,
-     "par_per_dollar": -0.35,
+     "paid_claims": 6,
+     "par_per_dollar": -0.26,
      "points_above_replacement": -10.48,
      "points_from_free_claims": 101.12,
      "points_from_paid_claims": 26.0,
-     "points_per_dollar": 0.87,
+     "points_per_dollar": 0.65,
      "worst_par_claim": {
       "bid": 8,
       "par_per_dollar": -1.27,
@@ -46391,11 +46616,11 @@
      }
     }
    },
-   "claims_benched_only": 13,
+   "claims_benched_only": 14,
    "claims_dropped_before_playing": 1,
-   "dollars_spent": 339,
+   "dollars_spent": 349,
    "free_claims": 41,
-   "hit_rate": 0.632,
+   "hit_rate": 0.615,
    "most_points": {
     "bid": 26,
     "par_per_dollar": 0.56,
@@ -46408,13 +46633,13 @@
     "week": 7,
     "weeks_started": 8
    },
-   "paid_claims": 38,
-   "par_per_dollar": 0.17,
-   "par_rank": 4,
+   "paid_claims": 39,
+   "par_per_dollar": 0.16,
+   "par_rank": 6,
    "points_above_replacement": 57.58,
    "points_from_free_claims": 497.92,
    "points_from_paid_claims": 398.98,
-   "points_per_dollar": 1.18,
+   "points_per_dollar": 1.14,
    "rank": 12,
    "worst_par_claim": {
     "bid": 45,
@@ -47015,11 +47240,11 @@
       "week": 7,
       "weeks_started": 0
      },
-     "claims_benched_only": 1,
+     "claims_benched_only": 2,
      "claims_dropped_before_playing": 1,
-     "dollars_spent": 49,
-     "free_claims": 3,
-     "hit_rate": 0.5,
+     "dollars_spent": 50,
+     "free_claims": 4,
+     "hit_rate": 0.4,
      "most_points": {
       "bid": 25,
       "par_per_dollar": 1.86,
@@ -47032,12 +47257,12 @@
       "week": 2,
       "weeks_started": 5
      },
-     "paid_claims": 4,
-     "par_per_dollar": 0.92,
+     "paid_claims": 5,
+     "par_per_dollar": 0.9,
      "points_above_replacement": 44.86,
      "points_from_free_claims": 80.1,
      "points_from_paid_claims": 102.3,
-     "points_per_dollar": 2.09,
+     "points_per_dollar": 2.05,
      "worst_par_claim": {
       "bid": 15,
       "par_per_dollar": -0.12,
@@ -47052,11 +47277,11 @@
      }
     }
    },
-   "claims_benched_only": 17,
+   "claims_benched_only": 18,
    "claims_dropped_before_playing": 2,
-   "dollars_spent": 700,
-   "free_claims": 56,
-   "hit_rate": 0.678,
+   "dollars_spent": 701,
+   "free_claims": 57,
+   "hit_rate": 0.667,
    "most_points": {
     "bid": 7,
     "par_per_dollar": 6.71,
@@ -47069,7 +47294,7 @@
     "week": 4,
     "weeks_started": 9
    },
-   "paid_claims": 59,
+   "paid_claims": 60,
    "par_per_dollar": 0.05,
    "par_rank": 9,
    "points_above_replacement": 37.09,
@@ -48934,20 +49159,20 @@
      "biggest_bust": {
       "bid": 7,
       "par_per_dollar": 0.0,
-      "player": "Will Shipley",
+      "player": "Sione Vaki",
       "points_above_replacement": 0.0,
       "points_per_dollar": 0.0,
       "points_started": 0.0,
       "pos": "RB",
       "season": "2026",
-      "week": 4,
+      "week": 13,
       "weeks_started": 0
      },
-     "claims_benched_only": 1,
+     "claims_benched_only": 3,
      "claims_dropped_before_playing": 1,
-     "dollars_spent": 72,
+     "dollars_spent": 85,
      "free_claims": 1,
-     "hit_rate": 0.846,
+     "hit_rate": 0.733,
      "most_points": {
       "bid": 12,
       "par_per_dollar": 1.38,
@@ -48960,12 +49185,12 @@
       "week": 2,
       "weeks_started": 3
      },
-     "paid_claims": 13,
-     "par_per_dollar": 0.54,
+     "paid_claims": 15,
+     "par_per_dollar": 0.46,
      "points_above_replacement": 38.73,
      "points_from_free_claims": 0.0,
      "points_from_paid_claims": 262.4,
-     "points_per_dollar": 3.64,
+     "points_per_dollar": 3.09,
      "worst_par_claim": {
       "bid": 9,
       "par_per_dollar": -0.91,
@@ -48980,11 +49205,11 @@
      }
     }
    },
-   "claims_benched_only": 17,
+   "claims_benched_only": 19,
    "claims_dropped_before_playing": 3,
-   "dollars_spent": 667,
+   "dollars_spent": 680,
    "free_claims": 8,
-   "hit_rate": 0.787,
+   "hit_rate": 0.771,
    "most_points": {
     "bid": 12,
     "par_per_dollar": 1.48,
@@ -48997,13 +49222,13 @@
     "week": 2,
     "weeks_started": 11
    },
-   "paid_claims": 94,
-   "par_per_dollar": 0.51,
+   "paid_claims": 96,
+   "par_per_dollar": 0.5,
    "par_rank": 1,
    "points_above_replacement": 337.87,
    "points_from_free_claims": 50.1,
    "points_from_paid_claims": 2135.62,
-   "points_per_dollar": 3.2,
+   "points_per_dollar": 3.14,
    "rank": 3,
    "worst_par_claim": {
     "bid": 6,

@@ -53,7 +53,7 @@
   "weeks": 125
  },
  "faab_and_transactions": {
-  "adds": 296,
+  "adds": 298,
   "biggest_bid": {
    "amount": 89,
    "player": "Jerome Ford",
@@ -61,7 +61,7 @@
    "week": 2
   },
   "budget_per_season": 100,
-  "drops": 304,
+  "drops": 306,
   "faab_taken_as_penalty": 0,
   "free_agent_adds": 181,
   "most_frequent_trade_partner": {
@@ -71,8 +71,8 @@
   "note": "spent = winning bids in the transaction log, net of claims the commissioner later undid (refunded; e.g. the Sep 2021 week-1 corrections). Sleeper's own 'used' figure also reflects FAAB traded between owners and any budget edits that aren't in the log; unexplained_difference is what's left (positive = Sleeper shows more used than the log explains). faab_taken_as_penalty is FAAB the commissioner took for missed league notes (config/commissioner_penalties.json); remaining_unexplained is what's still unexplained after that (small corrections and refunds, mostly 2019 and 2021).",
   "refunded": 0,
   "remaining_unexplained": 0,
-  "sleeper_reported_used": 700,
-  "spent": 700,
+  "sleeper_reported_used": 701,
+  "spent": 701,
   "spent_per_season": {
    "2019": 100,
    "2020": 100,
@@ -81,14 +81,14 @@
    "2023": 100,
    "2024": 91,
    "2025": 100,
-   "2026": 49
+   "2026": 50
   },
   "traded_in": 0,
   "traded_out": 0,
   "trades": 2,
   "unexplained_difference": 0,
   "waiver_claims_lost": 76,
-  "waiver_claims_won": 115
+  "waiver_claims_won": 117
  },
  "faab_efficiency": {
   "best_par_claim": {
@@ -676,11 +676,11 @@
      "week": 7,
      "weeks_started": 0
     },
-    "claims_benched_only": 1,
+    "claims_benched_only": 2,
     "claims_dropped_before_playing": 1,
-    "dollars_spent": 49,
-    "free_claims": 3,
-    "hit_rate": 0.5,
+    "dollars_spent": 50,
+    "free_claims": 4,
+    "hit_rate": 0.4,
     "most_points": {
      "bid": 25,
      "par_per_dollar": 1.86,
@@ -693,12 +693,12 @@
      "week": 2,
      "weeks_started": 5
     },
-    "paid_claims": 4,
-    "par_per_dollar": 0.92,
+    "paid_claims": 5,
+    "par_per_dollar": 0.9,
     "points_above_replacement": 44.86,
     "points_from_free_claims": 80.1,
     "points_from_paid_claims": 102.3,
-    "points_per_dollar": 2.09,
+    "points_per_dollar": 2.05,
     "worst_par_claim": {
      "bid": 15,
      "par_per_dollar": -0.12,
@@ -713,13 +713,13 @@
     }
    }
   },
-  "claims_benched_only": 17,
+  "claims_benched_only": 18,
   "claims_dropped_before_playing": 2,
   "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
-  "dollars_spent": 700,
-  "free_claims": 56,
-  "hit_rate": 0.678,
-  "league_points_per_dollar": 2.45,
+  "dollars_spent": 701,
+  "free_claims": 57,
+  "hit_rate": 0.667,
+  "league_points_per_dollar": 2.44,
   "most_points": {
    "bid": 7,
    "par_per_dollar": 6.71,
@@ -733,7 +733,7 @@
    "weeks_started": 9
   },
   "name": "Bang for Buck",
-  "paid_claims": 59,
+  "paid_claims": 60,
   "par_per_dollar": 0.05,
   "par_rank": 9,
   "points_above_replacement": 37.09,
@@ -2098,21 +2098,21 @@
    "division": "Hodag\u2019s Harem",
    "efficiency": 0.8575,
    "faab": {
-    "adds": 16,
+    "adds": 18,
     "budget": 100,
-    "drops": 15,
+    "drops": 17,
     "faab_taken_as_penalty": 0,
     "free_agent_adds": 9,
     "refunded": 0,
     "remaining_unexplained": 0,
-    "sleeper_reported_used": 49,
-    "spent": 49,
+    "sleeper_reported_used": 50,
+    "spent": 50,
     "traded_in": 0,
     "traded_out": 0,
     "trades": 0,
     "unexplained_difference": 0,
     "waiver_claims_lost": 4,
-    "waiver_claims_won": 7
+    "waiver_claims_won": 9
    },
    "faab_efficiency": {
     "best_par_claim": {
@@ -2151,11 +2151,11 @@
      "week": 7,
      "weeks_started": 0
     },
-    "claims_benched_only": 1,
+    "claims_benched_only": 2,
     "claims_dropped_before_playing": 1,
-    "dollars_spent": 49,
-    "free_claims": 3,
-    "hit_rate": 0.5,
+    "dollars_spent": 50,
+    "free_claims": 4,
+    "hit_rate": 0.4,
     "most_points": {
      "bid": 25,
      "par_per_dollar": 1.86,
@@ -2168,12 +2168,12 @@
      "week": 2,
      "weeks_started": 5
     },
-    "paid_claims": 4,
-    "par_per_dollar": 0.92,
+    "paid_claims": 5,
+    "par_per_dollar": 0.9,
     "points_above_replacement": 44.86,
     "points_from_free_claims": 80.1,
     "points_from_paid_claims": 102.3,
-    "points_per_dollar": 2.09,
+    "points_per_dollar": 2.05,
     "worst_par_claim": {
      "bid": 15,
      "par_per_dollar": -0.12,
