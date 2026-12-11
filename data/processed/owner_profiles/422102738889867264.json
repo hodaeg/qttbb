@@ -57,7 +57,7 @@
   "weeks": 125
  },
  "faab_and_transactions": {
-  "adds": 360,
+  "adds": 361,
   "biggest_bid": {
    "amount": 48,
    "player": "Devonta Freeman",
@@ -65,9 +65,9 @@
    "week": 2
   },
   "budget_per_season": 100,
-  "drops": 351,
+  "drops": 352,
   "faab_taken_as_penalty": 25,
-  "free_agent_adds": 202,
+  "free_agent_adds": 203,
   "most_frequent_trade_partner": {
    "owner_id": "471366618241298432",
    "trades": 3
@@ -2102,11 +2102,11 @@
    "division": "The Graveyard",
    "efficiency": 0.9019,
    "faab": {
-    "adds": 33,
+    "adds": 34,
     "budget": 100,
-    "drops": 31,
+    "drops": 32,
     "faab_taken_as_penalty": 0,
-    "free_agent_adds": 21,
+    "free_agent_adds": 22,
     "refunded": 0,
     "remaining_unexplained": 0,
     "sleeper_reported_used": 15,
