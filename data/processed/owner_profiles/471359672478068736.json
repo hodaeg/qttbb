@@ -58,7 +58,7 @@
   "weeks": 128
  },
  "faab_and_transactions": {
-  "adds": 338,
+  "adds": 339,
   "biggest_bid": {
    "amount": 45,
    "player": "Michael Carter",
@@ -66,7 +66,7 @@
    "week": 7
   },
   "budget_per_season": 100,
-  "drops": 333,
+  "drops": 334,
   "faab_taken_as_penalty": 50,
   "free_agent_adds": 258,
   "most_frequent_trade_partner": {
@@ -76,8 +76,8 @@
   "note": "spent = winning bids in the transaction log, net of claims the commissioner later undid (refunded; e.g. the Sep 2021 week-1 corrections). Sleeper's own 'used' figure also reflects FAAB traded between owners and any budget edits that aren't in the log; unexplained_difference is what's left (positive = Sleeper shows more used than the log explains). faab_taken_as_penalty is FAAB the commissioner took for missed league notes (config/commissioner_penalties.json); remaining_unexplained is what's still unexplained after that (small corrections and refunds, mostly 2019 and 2021).",
   "refunded": 0,
   "remaining_unexplained": 0,
-  "sleeper_reported_used": 399,
-  "spent": 349,
+  "sleeper_reported_used": 421,
+  "spent": 371,
   "spent_per_season": {
    "2019": 36,
    "2020": 70,
@@ -86,14 +86,14 @@
    "2023": 0,
    "2024": 12,
    "2025": 16,
-   "2026": 40
+   "2026": 62
   },
   "traded_in": 0,
   "traded_out": 0,
   "trades": 5,
   "unexplained_difference": 50,
   "waiver_claims_lost": 43,
-  "waiver_claims_won": 80
+  "waiver_claims_won": 81
  },
  "faab_efficiency": {
   "best_par_claim": {
@@ -615,22 +615,22 @@
      "weeks_started": 1
     },
     "biggest_bust": {
-     "bid": 10,
+     "bid": 22,
      "par_per_dollar": 0.0,
-     "player": "Detroit Lions",
+     "player": "Woody Marks",
      "points_above_replacement": 0.0,
      "points_per_dollar": 0.0,
      "points_started": 0.0,
-     "pos": "DEF",
+     "pos": "RB",
      "season": "2026",
-     "week": 13,
+     "week": 14,
      "weeks_started": 0
     },
-    "claims_benched_only": 1,
+    "claims_benched_only": 2,
     "claims_dropped_before_playing": 0,
-    "dollars_spent": 40,
+    "dollars_spent": 62,
     "free_claims": 5,
-    "hit_rate": 0.833,
+    "hit_rate": 0.714,
     "most_points": {
      "bid": 5,
      "par_per_dollar": 1.58,
@@ -643,12 +643,12 @@
      "week": 11,
      "weeks_started": 1
     },
-    "paid_claims": 6,
-    "par_per_dollar": -0.26,
+    "paid_claims": 7,
+    "par_per_dollar": -0.17,
     "points_above_replacement": -10.48,
     "points_from_free_claims": 101.12,
     "points_from_paid_claims": 26.0,
-    "points_per_dollar": 0.65,
+    "points_per_dollar": 0.42,
     "worst_par_claim": {
      "bid": 8,
      "par_per_dollar": -1.27,
@@ -663,13 +663,13 @@
     }
    }
   },
-  "claims_benched_only": 14,
+  "claims_benched_only": 15,
   "claims_dropped_before_playing": 1,
   "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
-  "dollars_spent": 349,
+  "dollars_spent": 371,
   "free_claims": 41,
-  "hit_rate": 0.615,
-  "league_points_per_dollar": 2.44,
+  "hit_rate": 0.6,
+  "league_points_per_dollar": 2.43,
   "most_points": {
    "bid": 26,
    "par_per_dollar": 0.56,
@@ -683,13 +683,13 @@
    "weeks_started": 8
   },
   "name": "Bang for Buck",
-  "paid_claims": 39,
+  "paid_claims": 40,
   "par_per_dollar": 0.16,
   "par_rank": 6,
   "points_above_replacement": 57.58,
   "points_from_free_claims": 497.92,
   "points_from_paid_claims": 398.98,
-  "points_per_dollar": 1.14,
+  "points_per_dollar": 1.08,
   "rank": 12,
   "worst_par_claim": {
    "bid": 45,
@@ -1997,21 +1997,21 @@
    "division": "The Graveyard",
    "efficiency": 0.9003,
    "faab": {
-    "adds": 33,
+    "adds": 34,
     "budget": 100,
-    "drops": 32,
+    "drops": 33,
     "faab_taken_as_penalty": 0,
     "free_agent_adds": 22,
     "refunded": 0,
     "remaining_unexplained": 0,
-    "sleeper_reported_used": 40,
-    "spent": 40,
+    "sleeper_reported_used": 62,
+    "spent": 62,
     "traded_in": 0,
     "traded_out": 0,
     "trades": 1,
     "unexplained_difference": 0,
     "waiver_claims_lost": 2,
-    "waiver_claims_won": 11
+    "waiver_claims_won": 12
    },
    "faab_efficiency": {
     "best_par_claim": {
@@ -2039,22 +2039,22 @@
      "weeks_started": 1
     },
     "biggest_bust": {
-     "bid": 10,
+     "bid": 22,
      "par_per_dollar": 0.0,
-     "player": "Detroit Lions",
+     "player": "Woody Marks",
      "points_above_replacement": 0.0,
      "points_per_dollar": 0.0,
      "points_started": 0.0,
-     "pos": "DEF",
+     "pos": "RB",
      "season": "2026",
-     "week": 13,
+     "week": 14,
      "weeks_started": 0
     },
-    "claims_benched_only": 1,
+    "claims_benched_only": 2,
     "claims_dropped_before_playing": 0,
-    "dollars_spent": 40,
+    "dollars_spent": 62,
     "free_claims": 5,
-    "hit_rate": 0.833,
+    "hit_rate": 0.714,
     "most_points": {
      "bid": 5,
      "par_per_dollar": 1.58,
@@ -2067,12 +2067,12 @@
      "week": 11,
      "weeks_started": 1
     },
-    "paid_claims": 6,
-    "par_per_dollar": -0.26,
+    "paid_claims": 7,
+    "par_per_dollar": -0.17,
     "points_above_replacement": -10.48,
     "points_from_free_claims": 101.12,
     "points_from_paid_claims": 26.0,
-    "points_per_dollar": 0.65,
+    "points_per_dollar": 0.42,
     "worst_par_claim": {
      "bid": 8,
      "par_per_dollar": -1.27,

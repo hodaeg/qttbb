@@ -87,7 +87,7 @@
   "traded_out": 0,
   "trades": 2,
   "unexplained_difference": 0,
-  "waiver_claims_lost": 76,
+  "waiver_claims_lost": 77,
   "waiver_claims_won": 117
  },
  "faab_efficiency": {
@@ -719,7 +719,7 @@
   "dollars_spent": 701,
   "free_claims": 57,
   "hit_rate": 0.667,
-  "league_points_per_dollar": 2.44,
+  "league_points_per_dollar": 2.43,
   "most_points": {
    "bid": 7,
    "par_per_dollar": 6.71,
@@ -2111,7 +2111,7 @@
     "traded_out": 0,
     "trades": 0,
     "unexplained_difference": 0,
-    "waiver_claims_lost": 4,
+    "waiver_claims_lost": 5,
     "waiver_claims_won": 9
    },
    "faab_efficiency": {
