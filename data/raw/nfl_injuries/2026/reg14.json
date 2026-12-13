@@ -769,22 +769,6 @@
  },
  {
   "game": "Questionable",
-  "injury": "Concussion",
-  "name": "Colton Hood",
-  "pos": "CB",
-  "practice": "Full Participation in Practice",
-  "team": "Giants"
- },
- {
-  "game": "Questionable",
-  "injury": "Hamstring",
-  "name": "Tyrone Tracy Jr.",
-  "pos": "RB",
-  "practice": "Limited Participation in Practice",
-  "team": "Giants"
- },
- {
-  "game": "Questionable",
   "injury": "Not injury related - personal matter",
   "name": "Michael Dickson",
   "pos": "P",
@@ -942,5 +926,53 @@
   "pos": "C",
   "practice": "Limited Participation in Practice",
   "team": "Packers"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Concussion, Illness",
+  "name": "Rico Dowdle",
+  "pos": "RB",
+  "practice": "Did Not Participate In Practice",
+  "team": "Steelers"
+ },
+ {
+  "game": "Out",
+  "injury": "Quadricep",
+  "name": "Brandin Echols",
+  "pos": "CB",
+  "practice": "Did Not Participate In Practice",
+  "team": "Steelers"
+ },
+ {
+  "game": "Out",
+  "injury": "Knee",
+  "name": "Donte Kent",
+  "pos": "CB",
+  "practice": "Full Participation in Practice",
+  "team": "Steelers"
+ },
+ {
+  "game": "Out",
+  "injury": "Knee",
+  "name": "Jack Sawyer",
+  "pos": "LB",
+  "practice": "Did Not Participate In Practice",
+  "team": "Steelers"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Ankle, Foot",
+  "name": "Bhayshul Tuten",
+  "pos": "RB",
+  "practice": "Limited Participation in Practice",
+  "team": "Jaguars"
+ },
+ {
+  "game": "Out",
+  "injury": "Shoulder",
+  "name": "Parker Washington",
+  "pos": "WR",
+  "practice": "Limited Participation in Practice",
+  "team": "Jaguars"
  }
 ]
