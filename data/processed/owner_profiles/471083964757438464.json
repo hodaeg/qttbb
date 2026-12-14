@@ -56,7 +56,7 @@
   "weeks": 126
  },
  "faab_and_transactions": {
-  "adds": 148,
+  "adds": 149,
   "biggest_bid": {
    "amount": 45,
    "player": "Ty Johnson",
@@ -64,9 +64,9 @@
    "week": 7
   },
   "budget_per_season": 100,
-  "drops": 149,
+  "drops": 150,
   "faab_taken_as_penalty": 62,
-  "free_agent_adds": 92,
+  "free_agent_adds": 93,
   "most_frequent_trade_partner": {
    "owner_id": "471345530597797888",
    "trades": 1
@@ -2037,11 +2037,11 @@
    "division": "Hodag\u2019s Harem",
    "efficiency": 0.9115,
    "faab": {
-    "adds": 23,
+    "adds": 24,
     "budget": 100,
-    "drops": 22,
+    "drops": 23,
     "faab_taken_as_penalty": 0,
-    "free_agent_adds": 17,
+    "free_agent_adds": 18,
     "refunded": 0,
     "remaining_unexplained": 0,
     "sleeper_reported_used": 63,
