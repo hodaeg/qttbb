@@ -2116,6 +2116,412 @@
    ]
   }
  ],
+ "14": [
+  {
+   "bench_misses": [
+    {
+     "bench": "8408",
+     "bench_pts": 10.5,
+     "slot": "RB",
+     "started": "8155",
+     "started_pts": 7.1
+    },
+    {
+     "bench": "8408",
+     "bench_pts": 10.5,
+     "slot": "FLEX",
+     "started": "11435",
+     "started_pts": 7.2
+    }
+   ],
+   "bye_starters": [],
+   "counts_toward_tegridy": true,
+   "efficiency": 0.9748,
+   "empty_slots": 0,
+   "excluded_reason": null,
+   "injured_starters": {},
+   "multiplier": 1.75,
+   "optimal_points": 134.88,
+   "points": 131.48,
+   "points_left": 3.4,
+   "roster_id": 1,
+   "snapshots_available": true,
+   "stale_lineup": false,
+   "zero_point_starters": []
+  },
+  {
+   "bench_misses": [
+    {
+     "bench": "13414",
+     "bench_pts": 11.5,
+     "slot": "RB",
+     "started": "8151",
+     "started_pts": 9.0
+    },
+    {
+     "bench": "5045",
+     "bench_pts": 4.5,
+     "slot": "WR",
+     "started": "2216",
+     "started_pts": 2.3
+    },
+    {
+     "bench": "13414",
+     "bench_pts": 11.5,
+     "slot": "FLEX",
+     "started": "6801",
+     "started_pts": 6.1
+    }
+   ],
+   "bye_starters": [],
+   "counts_toward_tegridy": true,
+   "efficiency": 0.8999,
+   "empty_slots": 0,
+   "excluded_reason": null,
+   "injured_starters": {},
+   "multiplier": 1.75,
+   "optimal_points": 115.84,
+   "points": 104.24,
+   "points_left": 11.6,
+   "roster_id": 2,
+   "snapshots_available": true,
+   "stale_lineup": false,
+   "zero_point_starters": []
+  },
+  {
+   "bench_misses": [
+    {
+     "bench": "11646",
+     "bench_pts": 13.0,
+     "slot": "FLEX",
+     "started": "12507",
+     "started_pts": 12.4
+    }
+   ],
+   "bye_starters": [],
+   "counts_toward_tegridy": true,
+   "efficiency": 0.9496,
+   "empty_slots": 0,
+   "excluded_reason": null,
+   "injured_starters": {},
+   "multiplier": 1.75,
+   "optimal_points": 148.84,
+   "points": 141.34,
+   "points_left": 7.5,
+   "roster_id": 3,
+   "snapshots_available": true,
+   "stale_lineup": false,
+   "zero_point_starters": []
+  },
+  {
+   "bench_misses": [
+    {
+     "bench": "12469",
+     "bench_pts": 13.1,
+     "slot": "RB",
+     "started": "11584",
+     "started_pts": 7.8
+    },
+    {
+     "bench": "12469",
+     "bench_pts": 13.1,
+     "slot": "RB",
+     "started": "11729",
+     "started_pts": 5.4
+    },
+    {
+     "bench": "12469",
+     "bench_pts": 13.1,
+     "slot": "FLEX",
+     "started": "8228",
+     "started_pts": 7.9
+    }
+   ],
+   "bye_starters": [],
+   "counts_toward_tegridy": true,
+   "efficiency": 0.9222,
+   "empty_slots": 0,
+   "excluded_reason": null,
+   "injured_starters": {},
+   "multiplier": 1.75,
+   "optimal_points": 98.94,
+   "points": 91.24,
+   "points_left": 7.7,
+   "roster_id": 4,
+   "snapshots_available": true,
+   "stale_lineup": false,
+   "zero_point_starters": []
+  },
+  {
+   "bench_misses": [
+    {
+     "bench": "5947",
+     "bench_pts": 19.3,
+     "slot": "WR",
+     "started": "7564",
+     "started_pts": 11.5
+    },
+    {
+     "bench": "5947",
+     "bench_pts": 19.3,
+     "slot": "WR",
+     "started": "11632",
+     "started_pts": 10.1
+    },
+    {
+     "bench": "3214",
+     "bench_pts": 5.8,
+     "slot": "TE",
+     "started": "12518",
+     "started_pts": 4.9
+    },
+    {
+     "bench": "5947",
+     "bench_pts": 19.3,
+     "slot": "FLEX",
+     "started": "11834",
+     "started_pts": 4.6
+    }
+   ],
+   "bye_starters": [],
+   "counts_toward_tegridy": true,
+   "efficiency": 0.8599,
+   "empty_slots": 0,
+   "excluded_reason": null,
+   "injured_starters": {},
+   "multiplier": 1.75,
+   "optimal_points": 111.38,
+   "points": 95.78,
+   "points_left": 15.6,
+   "roster_id": 5,
+   "snapshots_available": true,
+   "stale_lineup": false,
+   "zero_point_starters": []
+  },
+  {
+   "bench_misses": [
+    {
+     "bench": "PIT",
+     "bench_pts": 4.0,
+     "slot": "DEF",
+     "started": "CHI",
+     "started_pts": 0.0
+    }
+   ],
+   "bye_starters": [],
+   "counts_toward_tegridy": true,
+   "efficiency": 0.9547,
+   "empty_slots": 0,
+   "excluded_reason": null,
+   "injured_starters": {},
+   "multiplier": 1.75,
+   "optimal_points": 88.22,
+   "points": 84.22,
+   "points_left": 4.0,
+   "roster_id": 6,
+   "snapshots_available": true,
+   "stale_lineup": false,
+   "zero_point_starters": [
+    "CHI"
+   ]
+  },
+  {
+   "bench_misses": [
+    {
+     "bench": "10236",
+     "bench_pts": 5.8,
+     "slot": "TE",
+     "started": "10859",
+     "started_pts": 4.3
+    },
+    {
+     "bench": "9756",
+     "bench_pts": 8.0,
+     "slot": "FLEX",
+     "started": "8150",
+     "started_pts": 3.5
+    },
+    {
+     "bench": "WAS",
+     "bench_pts": 4.0,
+     "slot": "DEF",
+     "started": "DEN",
+     "started_pts": 3.0
+    }
+   ],
+   "bye_starters": [],
+   "counts_toward_tegridy": true,
+   "efficiency": 0.9562,
+   "empty_slots": 0,
+   "excluded_reason": null,
+   "injured_starters": {},
+   "multiplier": 1.75,
+   "optimal_points": 159.68,
+   "points": 152.68,
+   "points_left": 7.0,
+   "roster_id": 7,
+   "snapshots_available": true,
+   "stale_lineup": false,
+   "zero_point_starters": []
+  },
+  {
+   "bench_misses": [
+    {
+     "bench": "5846",
+     "bench_pts": 10.6,
+     "slot": "WR",
+     "started": "7525",
+     "started_pts": 0.0
+    },
+    {
+     "bench": "5846",
+     "bench_pts": 10.6,
+     "slot": "FLEX",
+     "started": "12474",
+     "started_pts": 7.0
+    }
+   ],
+   "bye_starters": [],
+   "counts_toward_tegridy": true,
+   "efficiency": 0.8896,
+   "empty_slots": 0,
+   "excluded_reason": null,
+   "injured_starters": {},
+   "multiplier": 1.75,
+   "optimal_points": 95.98,
+   "points": 85.38,
+   "points_left": 10.6,
+   "roster_id": 8,
+   "snapshots_available": true,
+   "stale_lineup": false,
+   "zero_point_starters": [
+    "7525"
+   ]
+  },
+  {
+   "bench_misses": [
+    {
+     "bench": "11583",
+     "bench_pts": 13.9,
+     "slot": "RB",
+     "started": "13345",
+     "started_pts": 10.4
+    },
+    {
+     "bench": "5872",
+     "bench_pts": 11.2,
+     "slot": "WR",
+     "started": "11620",
+     "started_pts": 8.3
+    },
+    {
+     "bench": "5872",
+     "bench_pts": 11.2,
+     "slot": "WR",
+     "started": "12514",
+     "started_pts": 6.4
+    },
+    {
+     "bench": "11583",
+     "bench_pts": 13.9,
+     "slot": "FLEX",
+     "started": "11604",
+     "started_pts": 7.0
+    }
+   ],
+   "bye_starters": [],
+   "counts_toward_tegridy": true,
+   "efficiency": 0.8921,
+   "empty_slots": 0,
+   "excluded_reason": null,
+   "injured_starters": {},
+   "multiplier": 1.75,
+   "optimal_points": 108.44,
+   "points": 96.74,
+   "points_left": 11.7,
+   "roster_id": 9,
+   "snapshots_available": true,
+   "stale_lineup": false,
+   "zero_point_starters": []
+  },
+  {
+   "bench_misses": [
+    {
+     "bench": "4943",
+     "bench_pts": 29.36,
+     "slot": "QB",
+     "started": "8183",
+     "started_pts": 19.48
+    }
+   ],
+   "bye_starters": [],
+   "counts_toward_tegridy": true,
+   "efficiency": 0.9191,
+   "empty_slots": 0,
+   "excluded_reason": null,
+   "injured_starters": {},
+   "multiplier": 1.75,
+   "optimal_points": 122.16,
+   "points": 112.28,
+   "points_left": 9.88,
+   "roster_id": 10,
+   "snapshots_available": true,
+   "stale_lineup": false,
+   "zero_point_starters": []
+  },
+  {
+   "bench_misses": [
+    {
+     "bench": "12490",
+     "bench_pts": 13.9,
+     "slot": "RB",
+     "started": "4866",
+     "started_pts": 5.6
+    }
+   ],
+   "bye_starters": [],
+   "counts_toward_tegridy": true,
+   "efficiency": 0.9213,
+   "empty_slots": 0,
+   "excluded_reason": null,
+   "injured_starters": {},
+   "multiplier": 1.75,
+   "optimal_points": 105.5,
+   "points": 97.2,
+   "points_left": 8.3,
+   "roster_id": 11,
+   "snapshots_available": true,
+   "stale_lineup": false,
+   "zero_point_starters": []
+  },
+  {
+   "bench_misses": [
+    {
+     "bench": "13281",
+     "bench_pts": 10.1,
+     "slot": "FLEX",
+     "started": "13276",
+     "started_pts": 3.4
+    }
+   ],
+   "bye_starters": [],
+   "counts_toward_tegridy": true,
+   "efficiency": 0.9325,
+   "empty_slots": 0,
+   "excluded_reason": null,
+   "injured_starters": {},
+   "multiplier": 1.75,
+   "optimal_points": 99.26,
+   "points": 92.56,
+   "points_left": 6.7,
+   "roster_id": 12,
+   "snapshots_available": true,
+   "stale_lineup": false,
+   "zero_point_starters": [
+    "9480"
+   ]
+  }
+ ],
  "2": [
   {
    "bench_misses": [

@@ -16,7 +16,7 @@
    "wins": 10
   },
   "record": {
-   "losses": 102,
+   "losses": 103,
    "ties": 0,
    "wins": 110
   },
@@ -28,7 +28,7 @@
    15,
    15
   ],
-  "win_pct": 0.5189
+  "win_pct": 0.5164
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -50,12 +50,12 @@
  "current_team_name": "Grin & Bear It",
  "display_name": "ToadLicker",
  "efficiency": {
-  "efficiency": 0.8996,
+  "efficiency": 0.8998,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 15025.54,
-  "points": 13517.66,
-  "points_left_on_bench": 1507.88,
-  "weeks": 124
+  "optimal_points": 15147.7,
+  "points": 13629.94,
+  "points_left_on_bench": 1517.76,
+  "weeks": 125
  },
  "faab_and_transactions": {
   "adds": 304,
@@ -647,9 +647,9 @@
    "2026": {
     "best_par_claim": {
      "bid": 24,
-     "par_per_dollar": 0.88,
+     "par_per_dollar": 0.92,
      "player": "Braelon Allen",
-     "points_above_replacement": 21.1,
+     "points_above_replacement": 22.0,
      "points_per_dollar": 3.3,
      "points_started": 79.3,
      "pos": "RB",
@@ -659,9 +659,9 @@
     },
     "best_value": {
      "bid": 24,
-     "par_per_dollar": 0.88,
+     "par_per_dollar": 0.92,
      "player": "Braelon Allen",
-     "points_above_replacement": 21.1,
+     "points_above_replacement": 22.0,
      "points_per_dollar": 3.3,
      "points_started": 79.3,
      "pos": "RB",
@@ -681,16 +681,16 @@
      "week": 5,
      "weeks_started": 0
     },
-    "claims_benched_only": 3,
+    "claims_benched_only": 2,
     "claims_dropped_before_playing": 2,
     "dollars_spent": 88,
     "free_claims": 2,
-    "hit_rate": 0.667,
+    "hit_rate": 0.733,
     "most_points": {
      "bid": 24,
-     "par_per_dollar": 0.88,
+     "par_per_dollar": 0.92,
      "player": "Braelon Allen",
-     "points_above_replacement": 21.1,
+     "points_above_replacement": 22.0,
      "points_per_dollar": 3.3,
      "points_started": 79.3,
      "pos": "RB",
@@ -699,32 +699,32 @@
      "weeks_started": 6
     },
     "paid_claims": 15,
-    "par_per_dollar": -0.34,
-    "points_above_replacement": -30.16,
+    "par_per_dollar": -0.27,
+    "points_above_replacement": -23.35,
     "points_from_free_claims": -1.0,
-    "points_from_paid_claims": 146.96,
-    "points_per_dollar": 1.67,
+    "points_from_paid_claims": 166.66,
+    "points_per_dollar": 1.89,
     "worst_par_claim": {
-     "bid": 4,
-     "par_per_dollar": -2.83,
-     "player": "Kyle Monangai",
-     "points_above_replacement": -11.3,
-     "points_per_dollar": 2.02,
-     "points_started": 8.1,
-     "pos": "RB",
+     "bid": 3,
+     "par_per_dollar": -3.44,
+     "player": "Geno Smith",
+     "points_above_replacement": -10.31,
+     "points_per_dollar": 1.97,
+     "points_started": 5.92,
+     "pos": "QB",
      "season": "2026",
-     "week": 8,
-     "weeks_started": 2
+     "week": 9,
+     "weeks_started": 1
     }
    }
   },
-  "claims_benched_only": 24,
+  "claims_benched_only": 23,
   "claims_dropped_before_playing": 3,
   "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
   "dollars_spent": 696,
   "free_claims": 28,
-  "hit_rate": 0.719,
-  "league_points_per_dollar": 2.43,
+  "hit_rate": 0.729,
+  "league_points_per_dollar": 2.46,
   "most_points": {
    "bid": 7,
    "par_per_dollar": 5.33,
@@ -739,12 +739,12 @@
   },
   "name": "Bang for Buck",
   "paid_claims": 96,
-  "par_per_dollar": 0.16,
-  "par_rank": 5,
-  "points_above_replacement": 109.44,
+  "par_per_dollar": 0.17,
+  "par_rank": 4,
+  "points_above_replacement": 116.25,
   "points_from_free_claims": 302.82,
-  "points_from_paid_claims": 1942.76,
-  "points_per_dollar": 2.79,
+  "points_from_paid_claims": 1962.46,
+  "points_per_dollar": 2.82,
   "rank": 4,
   "worst_par_claim": {
    "bid": 5,
@@ -773,10 +773,10 @@
     "wins": 5
    },
    "422102738889867264": {
-    "games": 10,
-    "losses": 6,
-    "points_against": 1238.66,
-    "points_for": 1161.96,
+    "games": 11,
+    "losses": 7,
+    "points_against": 1391.34,
+    "points_for": 1274.24,
     "protected_rivalry": "Mike vs Kyle",
     "ties": 0,
     "wins": 4
@@ -906,7 +906,7 @@
      "wins": 0
     },
     "record": {
-     "losses": 7,
+     "losses": 8,
      "ties": 0,
      "wins": 6
     },
@@ -963,7 +963,7 @@
   "points_to_next_rank_up": {
    "first_name": "Mike",
    "owner_id": "422102738889867264",
-   "points": 145
+   "points": 160
   },
   "published_points": 505,
   "published_rank_change": 0,
@@ -1076,7 +1076,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "6-7",
+     "counted_record": "6-8",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1091,8 +1091,8 @@
   "snapshot_rank": 2
  },
  "luck": {
-  "expected_wins": 64.11,
-  "luck": -0.11,
+  "expected_wins": 64.84,
+  "luck": -0.84,
   "note": "Regular season. luck = actual wins minus wins expected from your scores vs. everyone each week.",
   "wins": 64
  },
@@ -1112,25 +1112,25 @@
    "wins": 5
   },
   "regular_season": {
-   "avg_points_against": 103.51,
-   "avg_points_for": 109.06,
-   "games": 109,
-   "losses": 45,
-   "points_against": 11282.6,
-   "points_for": 11887.9,
+   "avg_points_against": 103.96,
+   "avg_points_for": 109.09,
+   "games": 110,
+   "losses": 46,
+   "points_against": 11435.28,
+   "points_for": 12000.18,
    "ties": 0,
-   "win_pct": 0.5872,
+   "win_pct": 0.5818,
    "wins": 64
   },
   "total": {
-   "avg_points_against": 104.66,
-   "avg_points_for": 109.01,
-   "games": 124,
-   "losses": 55,
-   "points_against": 12978.08,
-   "points_for": 13517.66,
+   "avg_points_against": 105.05,
+   "avg_points_for": 109.04,
+   "games": 125,
+   "losses": 56,
+   "points_against": 13130.76,
+   "points_for": 13629.94,
    "ties": 0,
-   "win_pct": 0.5565,
+   "win_pct": 0.552,
    "wins": 69
   }
  },
@@ -2106,7 +2106,7 @@
   "2026": {
    "complete": false,
    "division": "Hodag\u2019s Harem",
-   "efficiency": 0.8892,
+   "efficiency": 0.8916,
    "faab": {
     "adds": 40,
     "budget": 100,
@@ -2127,9 +2127,9 @@
    "faab_efficiency": {
     "best_par_claim": {
      "bid": 24,
-     "par_per_dollar": 0.88,
+     "par_per_dollar": 0.92,
      "player": "Braelon Allen",
-     "points_above_replacement": 21.1,
+     "points_above_replacement": 22.0,
      "points_per_dollar": 3.3,
      "points_started": 79.3,
      "pos": "RB",
@@ -2139,9 +2139,9 @@
     },
     "best_value": {
      "bid": 24,
-     "par_per_dollar": 0.88,
+     "par_per_dollar": 0.92,
      "player": "Braelon Allen",
-     "points_above_replacement": 21.1,
+     "points_above_replacement": 22.0,
      "points_per_dollar": 3.3,
      "points_started": 79.3,
      "pos": "RB",
@@ -2161,16 +2161,16 @@
      "week": 5,
      "weeks_started": 0
     },
-    "claims_benched_only": 3,
+    "claims_benched_only": 2,
     "claims_dropped_before_playing": 2,
     "dollars_spent": 88,
     "free_claims": 2,
-    "hit_rate": 0.667,
+    "hit_rate": 0.733,
     "most_points": {
      "bid": 24,
-     "par_per_dollar": 0.88,
+     "par_per_dollar": 0.92,
      "player": "Braelon Allen",
-     "points_above_replacement": 21.1,
+     "points_above_replacement": 22.0,
      "points_per_dollar": 3.3,
      "points_started": 79.3,
      "pos": "RB",
@@ -2179,29 +2179,29 @@
      "weeks_started": 6
     },
     "paid_claims": 15,
-    "par_per_dollar": -0.34,
-    "points_above_replacement": -30.16,
+    "par_per_dollar": -0.27,
+    "points_above_replacement": -23.35,
     "points_from_free_claims": -1.0,
-    "points_from_paid_claims": 146.96,
-    "points_per_dollar": 1.67,
+    "points_from_paid_claims": 166.66,
+    "points_per_dollar": 1.89,
     "worst_par_claim": {
-     "bid": 4,
-     "par_per_dollar": -2.83,
-     "player": "Kyle Monangai",
-     "points_above_replacement": -11.3,
-     "points_per_dollar": 2.02,
-     "points_started": 8.1,
-     "pos": "RB",
+     "bid": 3,
+     "par_per_dollar": -3.44,
+     "player": "Geno Smith",
+     "points_above_replacement": -10.31,
+     "points_per_dollar": 1.97,
+     "points_started": 5.92,
+     "pos": "QB",
      "season": "2026",
-     "week": 8,
-     "weeks_started": 2
+     "week": 9,
+     "weeks_started": 1
     }
    },
    "final_place": null,
    "luck": {
-    "all_play_record": "64-79",
-    "expected_wins": 5.82,
-    "luck": 0.18,
+    "all_play_record": "72-82",
+    "expected_wins": 6.55,
+    "luck": -0.55,
     "wins": 6
    },
    "made_playoffs": false,
@@ -2218,21 +2218,21 @@
     "wins": 0
    },
    "regular_season": {
-    "avg_points_against": 101.16,
-    "avg_points_for": 95.87,
-    "games": 13,
-    "losses": 7,
-    "points_against": 1315.06,
-    "points_for": 1246.26,
+    "avg_points_against": 104.84,
+    "avg_points_for": 97.04,
+    "games": 14,
+    "losses": 8,
+    "points_against": 1467.74,
+    "points_for": 1358.54,
     "ties": 0,
-    "win_pct": 0.4615,
+    "win_pct": 0.4286,
     "wins": 6
    },
-   "regular_season_rank": 9,
+   "regular_season_rank": 10,
    "season": "2026",
    "sleeper_standings_reported": {
-    "points_against": 1315.06,
-    "points_for": 1246.26
+    "points_against": 1467.74,
+    "points_for": 1358.54
    },
    "team_name": "Grin & Bear It"
   }

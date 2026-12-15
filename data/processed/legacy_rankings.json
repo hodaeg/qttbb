@@ -1,6 +1,6 @@
 {
  "as_of": {
-  "last_scored_week": 13,
+  "last_scored_week": 14,
   "season": "2026"
  },
  "assumptions": [
@@ -52,16 +52,17 @@
     "record": {
      "losses": 95,
      "ties": 0,
-     "wins": 113
+     "wins": 114
     },
     "sackos": 0,
     "scope": "ESPN era + Sleeper era (published through 2025, plus Sleeper since)",
     "scoring_bonuses": [
      15,
      15,
+     15,
      15
     ],
-    "win_pct": 0.5433
+    "win_pct": 0.5455
    },
    "display_name": "WhiskeyDicknCo",
    "era_split": {
@@ -102,10 +103,12 @@
      "record": {
       "losses": 6,
       "ties": 0,
-      "wins": 7
+      "wins": 8
      },
      "sackos": 0,
-     "scoring_bonuses": []
+     "scoring_bonuses": [
+      15
+     ]
     },
     "sleeper_2019_to_2025": {
      "asterisk": "*",
@@ -146,15 +149,15 @@
     "playoff_wins": 100,
     "record_bonus": 20,
     "sackos": 0,
-    "scoring_bonuses": 45
+    "scoring_bonuses": 60
    },
-   "points": 650,
+   "points": 665,
    "points_ahead_of_next_rank_down": {
     "first_name": "Kyle",
     "owner_id": "471359444949659648",
-    "points": 145
+    "points": 160
    },
-   "points_since_snapshot": 0,
+   "points_since_snapshot": 15,
    "points_to_next_rank_up": null,
    "published_points": 650,
    "published_rank_change": 0,
@@ -267,11 +270,11 @@
       "after_published_snapshot": true,
       "bria_bowl_appearance": false,
       "championship": false,
-      "counted_record": "7-6",
+      "counted_record": "8-6",
       "division_title": false,
       "last_in_league_in_scoring": false,
-      "led_league_in_scoring": false,
-      "legacy_points_from_events": 0,
+      "led_league_in_scoring": true,
+      "legacy_points_from_events": 15,
       "playoff_appearance": false,
       "playoff_wins": 0,
       "sacko": false,
@@ -301,7 +304,7 @@
      "wins": 10
     },
     "record": {
-     "losses": 102,
+     "losses": 103,
      "ties": 0,
      "wins": 110
     },
@@ -313,7 +316,7 @@
      15,
      15
     ],
-    "win_pct": 0.5189
+    "win_pct": 0.5164
    },
    "display_name": "ToadLicker",
    "era_split": {
@@ -352,7 +355,7 @@
       "wins": 0
      },
      "record": {
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
       "wins": 6
      },
@@ -411,7 +414,7 @@
    "points_to_next_rank_up": {
     "first_name": "Mike",
     "owner_id": "422102738889867264",
-    "points": 145
+    "points": 160
    },
    "published_points": 505,
    "published_rank_change": 0,
@@ -524,7 +527,7 @@
       "after_published_snapshot": true,
       "bria_bowl_appearance": false,
       "championship": false,
-      "counted_record": "6-7",
+      "counted_record": "6-8",
       "division_title": false,
       "last_in_league_in_scoring": false,
       "led_league_in_scoring": false,
@@ -561,7 +564,7 @@
     "record": {
      "losses": 91,
      "ties": 0,
-     "wins": 89
+     "wins": 90
     },
     "sackos": 1,
     "scope": "ESPN era + Sleeper era (published through 2025, plus Sleeper since)",
@@ -570,7 +573,7 @@
      15,
      -15
     ],
-    "win_pct": 0.4944
+    "win_pct": 0.4972
    },
    "display_name": "JSusee",
    "era_split": {
@@ -611,7 +614,7 @@
      "record": {
       "losses": 7,
       "ties": 0,
-      "wins": 6
+      "wins": 7
      },
      "sackos": 0,
      "scoring_bonuses": []
@@ -662,7 +665,7 @@
    "points_ahead_of_next_rank_down": {
     "first_name": "Levi",
     "owner_id": "383681356686950400",
-    "points": 45
+    "points": 30
    },
    "points_since_snapshot": 0,
    "points_to_next_rank_up": {
@@ -781,7 +784,7 @@
       "after_published_snapshot": true,
       "bria_bowl_appearance": false,
       "championship": false,
-      "counted_record": "6-7",
+      "counted_record": "7-7",
       "division_title": false,
       "last_in_league_in_scoring": false,
       "led_league_in_scoring": false,
@@ -807,7 +810,7 @@
      "wins": 0
     },
     "championships": 0,
-    "division_titles": 2,
+    "division_titles": 3,
     "perfect_seasons": 0,
     "playoff_appearances": 10,
     "playoff_record": {
@@ -818,7 +821,7 @@
     "record": {
      "losses": 94,
      "ties": 0,
-     "wins": 116
+     "wins": 117
     },
     "sackos": 0,
     "scope": "ESPN era + Sleeper era (published through 2025, plus Sleeper since)",
@@ -827,7 +830,7 @@
      15,
      15
     ],
-    "win_pct": 0.5524
+    "win_pct": 0.5545
    },
    "display_name": "Hodaeg",
    "era_split": {
@@ -857,7 +860,7 @@
       "wins": 0
      },
      "championships": 0,
-     "division_titles": 0,
+     "division_titles": 1,
      "perfect_seasons": 0,
      "playoff_appearances": 0,
      "playoff_record": {
@@ -868,7 +871,7 @@
      "record": {
       "losses": 5,
       "ties": 0,
-      "wins": 8
+      "wins": 9
      },
      "sackos": 0,
      "scoring_bonuses": []
@@ -907,7 +910,7 @@
    "point_breakdown": {
     "adjustment": 10,
     "championships": 0,
-    "division_titles": 30,
+    "division_titles": 45,
     "perfect_seasons": 0,
     "playoff_appearances": 50,
     "playoff_wins": 60,
@@ -915,17 +918,17 @@
     "sackos": 0,
     "scoring_bonuses": 45
    },
-   "points": 235,
+   "points": 250,
    "points_ahead_of_next_rank_down": {
     "first_name": "Dave",
     "owner_id": "471366618241298432",
-    "points": 50
+    "points": 65
    },
-   "points_since_snapshot": 20,
+   "points_since_snapshot": 35,
    "points_to_next_rank_up": {
     "first_name": "Suze",
     "owner_id": "471074114505797632",
-    "points": 45
+    "points": 30
    },
    "published_points": 215,
    "published_rank_change": 0,
@@ -1038,11 +1041,11 @@
       "after_published_snapshot": true,
       "bria_bowl_appearance": false,
       "championship": false,
-      "counted_record": "8-5",
-      "division_title": false,
+      "counted_record": "9-5",
+      "division_title": true,
       "last_in_league_in_scoring": false,
       "led_league_in_scoring": false,
-      "legacy_points_from_events": 0,
+      "legacy_points_from_events": 15,
       "playoff_appearance": false,
       "playoff_wins": 0,
       "sacko": false,
@@ -1074,14 +1077,14 @@
     "record": {
      "losses": 90,
      "ties": 0,
-     "wins": 120
+     "wins": 121
     },
     "sackos": 1,
     "scope": "ESPN era + Sleeper era (published through 2025, plus Sleeper since)",
     "scoring_bonuses": [
      15
     ],
-    "win_pct": 0.5714
+    "win_pct": 0.5735
    },
    "display_name": "DangerDave678",
    "era_split": {
@@ -1122,7 +1125,7 @@
      "record": {
       "losses": 8,
       "ties": 0,
-      "wins": 5
+      "wins": 6
      },
      "sackos": 0,
      "scoring_bonuses": []
@@ -1170,13 +1173,13 @@
    "points_ahead_of_next_rank_down": {
     "first_name": "Max",
     "owner_id": "423560331814510592",
-    "points": 40
+    "points": 25
    },
    "points_since_snapshot": -20,
    "points_to_next_rank_up": {
     "first_name": "Levi",
     "owner_id": "383681356686950400",
-    "points": 50
+    "points": 65
    },
    "published_points": 205,
    "published_rank_change": -1,
@@ -1289,7 +1292,7 @@
       "after_published_snapshot": true,
       "bria_bowl_appearance": false,
       "championship": false,
-      "counted_record": "5-8",
+      "counted_record": "6-8",
       "division_title": false,
       "last_in_league_in_scoring": false,
       "led_league_in_scoring": false,
@@ -1315,7 +1318,7 @@
      "wins": 2
     },
     "championships": 2,
-    "division_titles": 2,
+    "division_titles": 3,
     "perfect_seasons": 0,
     "playoff_appearances": 6,
     "playoff_record": {
@@ -1326,14 +1329,14 @@
     "record": {
      "losses": 102,
      "ties": 1,
-     "wins": 105
+     "wins": 106
     },
     "sackos": 2,
     "scope": "ESPN era + Sleeper era (published through 2025, plus Sleeper since)",
     "scoring_bonuses": [
      -15
     ],
-    "win_pct": 0.5072
+    "win_pct": 0.5096
    },
    "display_name": "MrSeeYou",
    "era_split": {
@@ -1363,7 +1366,7 @@
       "wins": 0
      },
      "championships": 0,
-     "division_titles": 0,
+     "division_titles": 1,
      "perfect_seasons": 0,
      "playoff_appearances": 0,
      "playoff_record": {
@@ -1374,7 +1377,7 @@
      "record": {
       "losses": 4,
       "ties": 0,
-      "wins": 9
+      "wins": 10
      },
      "sackos": 0,
      "scoring_bonuses": []
@@ -1410,7 +1413,7 @@
    "point_breakdown": {
     "adjustment": 0,
     "championships": 200,
-    "division_titles": 30,
+    "division_titles": 45,
     "perfect_seasons": 0,
     "playoff_appearances": 30,
     "playoff_wins": 60,
@@ -1418,17 +1421,17 @@
     "sackos": -160,
     "scoring_bonuses": -15
    },
-   "points": 145,
+   "points": 160,
    "points_ahead_of_next_rank_down": {
     "first_name": "Jordan",
     "owner_id": "471368473092550656",
-    "points": 15
+    "points": 30
    },
-   "points_since_snapshot": 0,
+   "points_since_snapshot": 15,
    "points_to_next_rank_up": {
     "first_name": "Dave",
     "owner_id": "471366618241298432",
-    "points": 40
+    "points": 25
    },
    "published_points": 145,
    "published_rank_change": 0,
@@ -1541,11 +1544,11 @@
       "after_published_snapshot": true,
       "bria_bowl_appearance": false,
       "championship": false,
-      "counted_record": "9-4",
-      "division_title": false,
+      "counted_record": "10-4",
+      "division_title": true,
       "last_in_league_in_scoring": false,
       "led_league_in_scoring": false,
-      "legacy_points_from_events": 0,
+      "legacy_points_from_events": 15,
       "playoff_appearance": false,
       "playoff_wins": 0,
       "sacko": false,
@@ -1576,7 +1579,7 @@
      "wins": 4
     },
     "record": {
-     "losses": 95,
+     "losses": 96,
      "ties": 0,
      "wins": 82
     },
@@ -1586,7 +1589,7 @@
      -15,
      -15
     ],
-    "win_pct": 0.4633
+    "win_pct": 0.4607
    },
    "display_name": "therealGandB",
    "era_split": {
@@ -1625,7 +1628,7 @@
       "wins": 0
      },
      "record": {
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
       "wins": 6
      },
@@ -1683,7 +1686,7 @@
    "points_to_next_rank_up": {
     "first_name": "Max",
     "owner_id": "423560331814510592",
-    "points": 15
+    "points": 30
    },
    "published_points": 130,
    "published_rank_change": 3,
@@ -1796,7 +1799,7 @@
       "after_published_snapshot": true,
       "bria_bowl_appearance": false,
       "championship": false,
-      "counted_record": "6-7",
+      "counted_record": "6-8",
       "division_title": false,
       "last_in_league_in_scoring": false,
       "led_league_in_scoring": false,
@@ -1831,7 +1834,7 @@
      "wins": 3
     },
     "record": {
-     "losses": 76,
+     "losses": 77,
      "ties": 0,
      "wins": 78
     },
@@ -1840,7 +1843,7 @@
     "scoring_bonuses": [
      15
     ],
-    "win_pct": 0.5065
+    "win_pct": 0.5032
    },
    "display_name": "gabroni",
    "era_split": {
@@ -1879,7 +1882,7 @@
       "wins": 0
      },
      "record": {
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
       "wins": 6
      },
@@ -1931,7 +1934,7 @@
    "points_ahead_of_next_rank_down": {
     "first_name": "Jon",
     "owner_id": "471083964757438464",
-    "points": 45
+    "points": 60
    },
    "points_since_snapshot": 0,
    "points_to_next_rank_up": {
@@ -2050,7 +2053,7 @@
       "after_published_snapshot": true,
       "bria_bowl_appearance": false,
       "championship": false,
-      "counted_record": "6-7",
+      "counted_record": "6-8",
       "division_title": false,
       "last_in_league_in_scoring": false,
       "led_league_in_scoring": false,
@@ -2085,16 +2088,17 @@
      "wins": 3
     },
     "record": {
-     "losses": 102,
+     "losses": 103,
      "ties": 0,
      "wins": 86
     },
     "sackos": 2,
     "scope": "ESPN era + Sleeper era (published through 2025, plus Sleeper since)",
     "scoring_bonuses": [
+     -15,
      -15
     ],
-    "win_pct": 0.4574
+    "win_pct": 0.455
    },
    "display_name": "BigDogsRevenge",
    "era_split": {
@@ -2133,12 +2137,14 @@
       "wins": 0
      },
      "record": {
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
       "wins": 5
      },
      "sackos": 0,
-     "scoring_bonuses": []
+     "scoring_bonuses": [
+      -15
+     ]
     },
     "sleeper_2019_to_2025": {
      "asterisk": "*",
@@ -2177,19 +2183,19 @@
     "playoff_wins": 30,
     "record_bonus": -20,
     "sackos": -160,
-    "scoring_bonuses": -15
+    "scoring_bonuses": -30
    },
-   "points": -15,
+   "points": -30,
    "points_ahead_of_next_rank_down": {
     "first_name": "Ging",
     "owner_id": "471345530597797888",
-    "points": 50
+    "points": 35
    },
-   "points_since_snapshot": 0,
+   "points_since_snapshot": -15,
    "points_to_next_rank_up": {
     "first_name": "Gabe",
     "owner_id": "79761560662589440",
-    "points": 45
+    "points": 60
    },
    "published_points": -15,
    "published_rank_change": -1,
@@ -2302,11 +2308,11 @@
       "after_published_snapshot": true,
       "bria_bowl_appearance": false,
       "championship": false,
-      "counted_record": "5-8",
+      "counted_record": "5-9",
       "division_title": false,
-      "last_in_league_in_scoring": false,
+      "last_in_league_in_scoring": true,
       "led_league_in_scoring": false,
-      "legacy_points_from_events": 0,
+      "legacy_points_from_events": -15,
       "playoff_appearance": false,
       "playoff_wins": 0,
       "sacko": false,
@@ -2336,7 +2342,7 @@
      "wins": 1
     },
     "record": {
-     "losses": 74,
+     "losses": 75,
      "ties": 0,
      "wins": 77
     },
@@ -2347,7 +2353,7 @@
      -15,
      -15
     ],
-    "win_pct": 0.5099
+    "win_pct": 0.5066
    },
    "display_name": "Gingivitis",
    "era_split": {
@@ -2386,7 +2392,7 @@
       "wins": 0
      },
      "record": {
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
       "wins": 7
      },
@@ -2446,7 +2452,7 @@
    "points_to_next_rank_up": {
     "first_name": "Jon",
     "owner_id": "471083964757438464",
-    "points": 50
+    "points": 35
    },
    "published_points": -65,
    "published_rank_change": 1,
@@ -2559,7 +2565,7 @@
       "after_published_snapshot": true,
       "bria_bowl_appearance": false,
       "championship": false,
-      "counted_record": "7-6",
+      "counted_record": "7-7",
       "division_title": false,
       "last_in_league_in_scoring": false,
       "led_league_in_scoring": false,
@@ -2594,7 +2600,7 @@
      "wins": 5
     },
     "record": {
-     "losses": 113,
+     "losses": 114,
      "ties": 1,
      "wins": 96
     },
@@ -2605,7 +2611,7 @@
      -15,
      -15
     ],
-    "win_pct": 0.4595
+    "win_pct": 0.4573
    },
    "display_name": "TheBoarHouse",
    "era_split": {
@@ -2644,7 +2650,7 @@
       "wins": 0
      },
      "record": {
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
       "wins": 7
      },
@@ -2815,7 +2821,7 @@
       "after_published_snapshot": true,
       "bria_bowl_appearance": false,
       "championship": false,
-      "counted_record": "7-6",
+      "counted_record": "7-7",
       "division_title": false,
       "last_in_league_in_scoring": false,
       "led_league_in_scoring": false,
@@ -2851,12 +2857,12 @@
     "record": {
      "losses": 112,
      "ties": 0,
-     "wins": 87
+     "wins": 88
     },
     "sackos": 3,
     "scope": "ESPN era + Sleeper era (published through 2025, plus Sleeper since)",
     "scoring_bonuses": [],
-    "win_pct": 0.4372
+    "win_pct": 0.44
    },
    "display_name": "ChinaKing",
    "era_split": {
@@ -2897,7 +2903,7 @@
      "record": {
       "losses": 7,
       "ties": 0,
-      "wins": 6
+      "wins": 7
      },
      "sackos": 0,
      "scoring_bonuses": []
@@ -3062,7 +3068,7 @@
       "after_published_snapshot": true,
       "bria_bowl_appearance": false,
       "championship": false,
-      "counted_record": "6-7",
+      "counted_record": "7-7",
       "division_title": false,
       "last_in_league_in_scoring": false,
       "led_league_in_scoring": false,

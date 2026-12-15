@@ -24,15 +24,16 @@
     "record": {
      "losses": 95,
      "ties": 0,
-     "wins": 113
+     "wins": 114
     },
     "sackos": 0,
     "scoring_bonuses": [
      15,
      15,
+     15,
      15
     ],
-    "win_pct": 0.5433
+    "win_pct": 0.5455
    },
    "asterisk_fields": [
     "since_2019",
@@ -51,7 +52,7 @@
    ],
    "avatar": "7b1654047ce1cc9c108ec0e520b593b7",
    "display_name": "WhiskeyDicknCo",
-   "efficiency": 0.898,
+   "efficiency": 0.8986,
    "faab_efficiency_rank": 8,
    "faab_par_per_dollar": 0.08,
    "faab_par_rank": 8,
@@ -59,14 +60,14 @@
    "faab_spent": 626,
    "first_name": "Mike",
    "in_current_league": true,
-   "legacy_points": 650,
+   "legacy_points": 665,
    "legacy_rank": 1,
    "legacy_rank_change_since_snapshot": 0,
    "legacy_rank_change_week": 0,
    "luck": -4.87,
    "owner_id": "422102738889867264",
-   "points_against": 12971.28,
-   "points_for": 13416.26,
+   "points_against": 13083.56,
+   "points_for": 13568.94,
    "seasons": 8,
    "since_2019": {
     "asterisk": "*",
@@ -77,8 +78,8 @@
     "runner_ups": 0,
     "sackos": 0,
     "ties": 0,
-    "win_pct": 0.525,
-    "wins": 63
+    "win_pct": 0.5289,
+    "wins": 64
    },
    "tegridy_factor": 9.5,
    "tegridy_rank": 5,
@@ -102,7 +103,7 @@
      "wins": 10
     },
     "record": {
-     "losses": 102,
+     "losses": 103,
      "ties": 0,
      "wins": 110
     },
@@ -113,7 +114,7 @@
      15,
      15
     ],
-    "win_pct": 0.5189
+    "win_pct": 0.5164
    },
    "asterisk_fields": [
     "since_2019",
@@ -132,11 +133,11 @@
    ],
    "avatar": "4a1a61368058bd6b7aab97976a9d2b34",
    "display_name": "ToadLicker",
-   "efficiency": 0.8996,
+   "efficiency": 0.8998,
    "faab_efficiency_rank": 4,
-   "faab_par_per_dollar": 0.16,
-   "faab_par_rank": 5,
-   "faab_points_per_dollar": 2.79,
+   "faab_par_per_dollar": 0.17,
+   "faab_par_rank": 4,
+   "faab_points_per_dollar": 2.82,
    "faab_spent": 696,
    "first_name": "Kyle",
    "in_current_league": true,
@@ -144,21 +145,21 @@
    "legacy_rank": 2,
    "legacy_rank_change_since_snapshot": 0,
    "legacy_rank_change_week": 0,
-   "luck": -0.11,
+   "luck": -0.84,
    "owner_id": "471359444949659648",
-   "points_against": 12978.08,
-   "points_for": 13517.66,
+   "points_against": 13130.76,
+   "points_for": 13629.94,
    "seasons": 8,
    "since_2019": {
     "asterisk": "*",
     "championships": 1,
-    "losses": 51,
+    "losses": 52,
     "playoff_appearances": 7,
     "record_basis": "games played while still in contention (same as the all-time record)",
     "runner_ups": 1,
     "sackos": 0,
     "ties": 0,
-    "win_pct": 0.5714,
+    "win_pct": 0.5667,
     "wins": 68
    },
    "tegridy_factor": 10,
@@ -186,7 +187,7 @@
     "record": {
      "losses": 91,
      "ties": 0,
-     "wins": 89
+     "wins": 90
     },
     "sackos": 1,
     "scoring_bonuses": [
@@ -194,7 +195,7 @@
      15,
      -15
     ],
-    "win_pct": 0.4944
+    "win_pct": 0.4972
    },
    "asterisk_fields": [
     "since_2019",
@@ -213,7 +214,7 @@
    ],
    "avatar": "797036246433fa824df839321fda4133",
    "display_name": "JSusee",
-   "efficiency": 0.8973,
+   "efficiency": 0.8978,
    "faab_efficiency_rank": 6,
    "faab_par_per_dollar": 0.31,
    "faab_par_rank": 2,
@@ -225,10 +226,10 @@
    "legacy_rank": 3,
    "legacy_rank_change_since_snapshot": 0,
    "legacy_rank_change_week": 0,
-   "luck": -2.47,
+   "luck": -2.38,
    "owner_id": "471074114505797632",
-   "points_against": 12947.54,
-   "points_for": 13278.08,
+   "points_against": 13032.92,
+   "points_for": 13419.42,
    "seasons": 8,
    "since_2019": {
     "asterisk": "*",
@@ -239,8 +240,8 @@
     "runner_ups": 0,
     "sackos": 0,
     "ties": 0,
-    "win_pct": 0.525,
-    "wins": 63
+    "win_pct": 0.5289,
+    "wins": 64
    },
    "tegridy_factor": 6.0,
    "tegridy_rank": 3,
@@ -256,7 +257,7 @@
      "wins": 0
     },
     "championships": 0,
-    "division_titles": 2,
+    "division_titles": 3,
     "perfect_seasons": 0,
     "playoff_appearances": 10,
     "playoff_record": {
@@ -267,7 +268,7 @@
     "record": {
      "losses": 94,
      "ties": 0,
-     "wins": 116
+     "wins": 117
     },
     "sackos": 0,
     "scoring_bonuses": [
@@ -275,7 +276,7 @@
      15,
      15
     ],
-    "win_pct": 0.5524
+    "win_pct": 0.5545
    },
    "asterisk_fields": [
     "since_2019",
@@ -294,22 +295,22 @@
    ],
    "avatar": "1e455017ce4dcc3ea8d32e55fdb2349b",
    "display_name": "Hodaeg",
-   "efficiency": 0.8801,
+   "efficiency": 0.8809,
    "faab_efficiency_rank": 10,
-   "faab_par_per_dollar": -0.04,
+   "faab_par_per_dollar": -0.01,
    "faab_par_rank": 10,
-   "faab_points_per_dollar": 1.51,
+   "faab_points_per_dollar": 1.56,
    "faab_spent": 741,
    "first_name": "Levi",
    "in_current_league": true,
-   "legacy_points": 235,
+   "legacy_points": 250,
    "legacy_rank": 4,
    "legacy_rank_change_since_snapshot": 0,
    "legacy_rank_change_week": 0,
-   "luck": 7.92,
+   "luck": 8.1,
    "owner_id": "383681356686950400",
-   "points_against": 12993.58,
-   "points_for": 13321.1,
+   "points_against": 13084.82,
+   "points_for": 13452.58,
    "seasons": 8,
    "since_2019": {
     "asterisk": "*",
@@ -320,8 +321,8 @@
     "runner_ups": 2,
     "sackos": 0,
     "ties": 0,
-    "win_pct": 0.6033,
-    "wins": 73
+    "win_pct": 0.6066,
+    "wins": 74
    },
    "tegridy_factor": 6.0,
    "tegridy_rank": 3,
@@ -347,13 +348,13 @@
     "record": {
      "losses": 90,
      "ties": 0,
-     "wins": 120
+     "wins": 121
     },
     "sackos": 1,
     "scoring_bonuses": [
      15
     ],
-    "win_pct": 0.5714
+    "win_pct": 0.5735
    },
    "asterisk_fields": [
     "since_2019",
@@ -372,11 +373,11 @@
    ],
    "avatar": "cabca4d14861bbc8a4c578b718a5cedb",
    "display_name": "DangerDave678",
-   "efficiency": 0.883,
+   "efficiency": 0.8833,
    "faab_efficiency_rank": 1,
    "faab_par_per_dollar": 0.27,
    "faab_par_rank": 3,
-   "faab_points_per_dollar": 3.58,
+   "faab_points_per_dollar": 3.62,
    "faab_spent": 698,
    "first_name": "Dave",
    "in_current_league": true,
@@ -384,10 +385,10 @@
    "legacy_rank": 5,
    "legacy_rank_change_since_snapshot": 0,
    "legacy_rank_change_week": 0,
-   "luck": 5.55,
+   "luck": 6.01,
    "owner_id": "471366618241298432",
-   "points_against": 13000.26,
-   "points_for": 13052.6,
+   "points_against": 13092.82,
+   "points_for": 13149.8,
    "seasons": 8,
    "since_2019": {
     "asterisk": "*",
@@ -398,8 +399,8 @@
     "runner_ups": 1,
     "sackos": 1,
     "ties": 0,
-    "win_pct": 0.5289,
-    "wins": 64
+    "win_pct": 0.5328,
+    "wins": 65
    },
    "tegridy_factor": 0,
    "tegridy_rank": 1,
@@ -415,7 +416,7 @@
      "wins": 2
     },
     "championships": 2,
-    "division_titles": 2,
+    "division_titles": 3,
     "perfect_seasons": 0,
     "playoff_appearances": 6,
     "playoff_record": {
@@ -426,13 +427,13 @@
     "record": {
      "losses": 102,
      "ties": 1,
-     "wins": 105
+     "wins": 106
     },
     "sackos": 2,
     "scoring_bonuses": [
      -15
     ],
-    "win_pct": 0.5072
+    "win_pct": 0.5096
    },
    "asterisk_fields": [
     "since_2019",
@@ -455,18 +456,18 @@
    "faab_efficiency_rank": 5,
    "faab_par_per_dollar": -0.18,
    "faab_par_rank": 12,
-   "faab_points_per_dollar": 2.49,
+   "faab_points_per_dollar": 2.5,
    "faab_spent": 638,
    "first_name": "Max",
    "in_current_league": true,
-   "legacy_points": 145,
+   "legacy_points": 160,
    "legacy_rank": 6,
    "legacy_rank_change_since_snapshot": 0,
    "legacy_rank_change_week": 0,
-   "luck": 0.68,
+   "luck": 1.04,
    "owner_id": "423560331814510592",
-   "points_against": 12879.52,
-   "points_for": 12528.24,
+   "points_against": 12975.3,
+   "points_for": 12632.48,
    "seasons": 8,
    "since_2019": {
     "asterisk": "*",
@@ -477,8 +478,8 @@
     "runner_ups": 0,
     "sackos": 1,
     "ties": 0,
-    "win_pct": 0.4622,
-    "wins": 55
+    "win_pct": 0.4667,
+    "wins": 56
    },
    "tegridy_factor": 5,
    "tegridy_rank": 2,
@@ -503,7 +504,7 @@
      "wins": 4
     },
     "record": {
-     "losses": 95,
+     "losses": 96,
      "ties": 0,
      "wins": 82
     },
@@ -512,7 +513,7 @@
      -15,
      -15
     ],
-    "win_pct": 0.4633
+    "win_pct": 0.4607
    },
    "asterisk_fields": [
     "since_2019",
@@ -531,11 +532,11 @@
    ],
    "avatar": "351d12306d177b0dcfa7ae0b3b3cca97",
    "display_name": "therealGandB",
-   "efficiency": 0.9039,
+   "efficiency": 0.9041,
    "faab_efficiency_rank": 11,
-   "faab_par_per_dollar": -0.15,
+   "faab_par_per_dollar": -0.17,
    "faab_par_rank": 11,
-   "faab_points_per_dollar": 1.27,
+   "faab_points_per_dollar": 1.28,
    "faab_spent": 335,
    "first_name": "Jordan",
    "in_current_league": true,
@@ -543,21 +544,21 @@
    "legacy_rank": 7,
    "legacy_rank_change_since_snapshot": 0,
    "legacy_rank_change_week": 0,
-   "luck": -4.18,
+   "luck": -4.45,
    "owner_id": "471368473092550656",
-   "points_against": 13376.46,
-   "points_for": 13195.3,
+   "points_against": 13473.66,
+   "points_for": 13287.86,
    "seasons": 8,
    "since_2019": {
     "asterisk": "*",
     "championships": 1,
-    "losses": 60,
+    "losses": 61,
     "playoff_appearances": 4,
     "record_basis": "games played while still in contention (same as the all-time record)",
     "runner_ups": 1,
     "sackos": 0,
     "ties": 0,
-    "win_pct": 0.5041,
+    "win_pct": 0.5,
     "wins": 61
    },
    "tegridy_factor": 59.75,
@@ -583,7 +584,7 @@
      "wins": 3
     },
     "record": {
-     "losses": 76,
+     "losses": 77,
      "ties": 0,
      "wins": 78
     },
@@ -591,7 +592,7 @@
     "scoring_bonuses": [
      15
     ],
-    "win_pct": 0.5065
+    "win_pct": 0.5032
    },
    "asterisk_fields": [
     "since_2019",
@@ -610,11 +611,11 @@
    ],
    "avatar": "44ecf7c72bb5605feb4e796290ca7ee8",
    "display_name": "gabroni",
-   "efficiency": 0.8925,
+   "efficiency": 0.8927,
    "faab_efficiency_rank": 3,
    "faab_par_per_dollar": 0.5,
    "faab_par_rank": 1,
-   "faab_points_per_dollar": 3.14,
+   "faab_points_per_dollar": 3.22,
    "faab_spent": 680,
    "first_name": "Gabe",
    "in_current_league": true,
@@ -622,21 +623,21 @@
    "legacy_rank": 8,
    "legacy_rank_change_since_snapshot": 0,
    "legacy_rank_change_week": 0,
-   "luck": -5.1,
+   "luck": -5.28,
    "owner_id": "79761560662589440",
-   "points_against": 13121.42,
-   "points_for": 13415.1,
+   "points_against": 13252.9,
+   "points_for": 13506.34,
    "seasons": 8,
    "since_2019": {
     "asterisk": "*",
     "championships": 0,
-    "losses": 60,
+    "losses": 61,
     "playoff_appearances": 4,
     "record_basis": "games played while still in contention (same as the all-time record)",
     "runner_ups": 1,
     "sackos": 0,
     "ties": 0,
-    "win_pct": 0.4958,
+    "win_pct": 0.4917,
     "wins": 59
    },
    "tegridy_factor": 10,
@@ -662,15 +663,16 @@
      "wins": 3
     },
     "record": {
-     "losses": 102,
+     "losses": 103,
      "ties": 0,
      "wins": 86
     },
     "sackos": 2,
     "scoring_bonuses": [
+     -15,
      -15
     ],
-    "win_pct": 0.4574
+    "win_pct": 0.455
    },
    "asterisk_fields": [
     "since_2019",
@@ -689,33 +691,33 @@
    ],
    "avatar": "2ae586f392ece13b58b2f70f099d92c5",
    "display_name": "BigDogsRevenge",
-   "efficiency": 0.9,
+   "efficiency": 0.8997,
    "faab_efficiency_rank": 7,
    "faab_par_per_dollar": 0.16,
-   "faab_par_rank": 7,
+   "faab_par_rank": 6,
    "faab_points_per_dollar": 2.17,
    "faab_spent": 472,
    "first_name": "Jon",
    "in_current_league": true,
-   "legacy_points": -15,
+   "legacy_points": -30,
    "legacy_rank": 9,
    "legacy_rank_change_since_snapshot": 0,
    "legacy_rank_change_week": 0,
-   "luck": -4.32,
+   "luck": -4.68,
    "owner_id": "471083964757438464",
-   "points_against": 13199.08,
-   "points_for": 12903.18,
+   "points_against": 13303.32,
+   "points_for": 12998.96,
    "seasons": 8,
    "since_2019": {
     "asterisk": "*",
     "championships": 1,
-    "losses": 68,
+    "losses": 69,
     "playoff_appearances": 2,
     "record_basis": "games played while still in contention (same as the all-time record)",
     "runner_ups": 0,
     "sackos": 1,
     "ties": 0,
-    "win_pct": 0.438,
+    "win_pct": 0.4344,
     "wins": 53
    },
    "tegridy_factor": 35.5,
@@ -740,7 +742,7 @@
      "wins": 1
     },
     "record": {
-     "losses": 74,
+     "losses": 75,
      "ties": 0,
      "wins": 77
     },
@@ -750,7 +752,7 @@
      -15,
      -15
     ],
-    "win_pct": 0.5099
+    "win_pct": 0.5066
    },
    "asterisk_fields": [
     "since_2019",
@@ -769,11 +771,11 @@
    ],
    "avatar": "de6781e76f8a6b3b0c227edbf6852def",
    "display_name": "Gingivitis",
-   "efficiency": 0.887,
+   "efficiency": 0.8874,
    "faab_efficiency_rank": 2,
    "faab_par_per_dollar": 0.17,
-   "faab_par_rank": 4,
-   "faab_points_per_dollar": 3.48,
+   "faab_par_rank": 5,
+   "faab_points_per_dollar": 3.53,
    "faab_spent": 687,
    "first_name": "Ging",
    "in_current_league": true,
@@ -783,19 +785,19 @@
    "legacy_rank_change_week": 0,
    "luck": 5.28,
    "owner_id": "471345530597797888",
-   "points_against": 12640.42,
-   "points_for": 12690.6,
+   "points_against": 12737.16,
+   "points_for": 12774.82,
    "seasons": 8,
    "since_2019": {
     "asterisk": "*",
     "championships": 0,
-    "losses": 65,
+    "losses": 66,
     "playoff_appearances": 3,
     "record_basis": "games played while still in contention (same as the all-time record)",
     "runner_ups": 0,
     "sackos": 1,
     "ties": 0,
-    "win_pct": 0.4715,
+    "win_pct": 0.4677,
     "wins": 58
    },
    "tegridy_factor": 14.0,
@@ -821,7 +823,7 @@
      "wins": 5
     },
     "record": {
-     "losses": 113,
+     "losses": 114,
      "ties": 1,
      "wins": 96
     },
@@ -831,7 +833,7 @@
      -15,
      -15
     ],
-    "win_pct": 0.4595
+    "win_pct": 0.4573
    },
    "asterisk_fields": [
     "since_2019",
@@ -852,9 +854,9 @@
    "display_name": "TheBoarHouse",
    "efficiency": 0.8923,
    "faab_efficiency_rank": 12,
-   "faab_par_per_dollar": 0.16,
-   "faab_par_rank": 6,
-   "faab_points_per_dollar": 1.08,
+   "faab_par_per_dollar": 0.14,
+   "faab_par_rank": 7,
+   "faab_points_per_dollar": 1.11,
    "faab_spent": 371,
    "first_name": "Zaid",
    "in_current_league": true,
@@ -862,21 +864,21 @@
    "legacy_rank": 11,
    "legacy_rank_change_since_snapshot": 0,
    "legacy_rank_change_week": 0,
-   "luck": 2.65,
+   "luck": 2.56,
    "owner_id": "471359672478068736",
-   "points_against": 13236.62,
-   "points_for": 12861.24,
+   "points_against": 13377.96,
+   "points_for": 12946.62,
    "seasons": 8,
    "since_2019": {
     "asterisk": "*",
     "championships": 0,
-    "losses": 68,
+    "losses": 69,
     "playoff_appearances": 2,
     "record_basis": "games played while still in contention (same as the all-time record)",
     "runner_ups": 1,
     "sackos": 2,
     "ties": 0,
-    "win_pct": 0.456,
+    "win_pct": 0.4524,
     "wins": 57
    },
    "tegridy_factor": 67.0,
@@ -903,11 +905,11 @@
     "record": {
      "losses": 112,
      "ties": 0,
-     "wins": 87
+     "wins": 88
     },
     "sackos": 3,
     "scoring_bonuses": [],
-    "win_pct": 0.4372
+    "win_pct": 0.44
    },
    "asterisk_fields": [
     "since_2019",
@@ -926,11 +928,11 @@
    ],
    "avatar": "bd42f4bce4f0c577f5e6ab531b1063cd",
    "display_name": "ChinaKing",
-   "efficiency": 0.8788,
+   "efficiency": 0.8789,
    "faab_efficiency_rank": 9,
    "faab_par_per_dollar": 0.05,
    "faab_par_rank": 9,
-   "faab_points_per_dollar": 1.88,
+   "faab_points_per_dollar": 1.89,
    "faab_spent": 701,
    "first_name": "Adam",
    "in_current_league": true,
@@ -938,10 +940,10 @@
    "legacy_rank": 12,
    "legacy_rank_change_since_snapshot": 0,
    "legacy_rank_change_week": 0,
-   "luck": -1.06,
+   "luck": -0.52,
    "owner_id": "471360899853053952",
-   "points_against": 13140.48,
-   "points_for": 12305.38,
+   "points_against": 13224.7,
+   "points_for": 12402.12,
    "seasons": 8,
    "since_2019": {
     "asterisk": "*",
@@ -952,8 +954,8 @@
     "runner_ups": 0,
     "sackos": 1,
     "ties": 0,
-    "win_pct": 0.4202,
-    "wins": 50
+    "win_pct": 0.425,
+    "wins": 51
    },
    "tegridy_factor": 37.0,
    "tegridy_rank": 10,

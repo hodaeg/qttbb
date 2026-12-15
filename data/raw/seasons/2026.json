@@ -173,7 +173,7 @@
    "divisions": 2,
    "draft_rounds": 3,
    "last_report": 13,
-   "last_scored_leg": 13,
+   "last_scored_leg": 14,
    "league_average_match": 0,
    "leg": 14,
    "max_keepers": 1,
@@ -219,16 +219,16 @@
    "l": null,
    "m": 1,
    "r": 1,
-   "t1": 10,
-   "t2": 12,
+   "t1": 12,
+   "t2": 4,
    "w": null
   },
   {
    "l": null,
    "m": 2,
    "r": 1,
-   "t1": 3,
-   "t2": 9,
+   "t1": 9,
+   "t2": 10,
    "w": null
   },
   {
@@ -4070,21 +4070,21 @@
     "players_points": {
      "11435": 7.2,
      "11610": 0.0,
-     "12501": 0.0,
+     "12501": 23.4,
      "5967": 22.3,
      "6790": 0.0,
-     "6804": 2.36,
-     "7042": 1.0,
+     "6804": 29.28,
+     "7042": 2.0,
      "8148": 28.5,
      "8155": 7.1,
      "8408": 10.5,
      "9228": 28.18,
      "9482": 4.2,
-     "9484": 6.8,
+     "9484": 6.7,
      "9502": 4.5,
      "HOU": 5.0
     },
-    "points": 80.26,
+    "points": 131.48,
     "roster_id": 1,
     "starters": [
      "6804",
@@ -4098,14 +4098,14 @@
      "HOU"
     ],
     "starters_points": [
-     2.36,
+     29.28,
      7.1,
      22.3,
-     0.0,
+     23.4,
      28.5,
-     6.8,
+     6.7,
      7.2,
-     1.0,
+     2.0,
      5.0
     ]
    },
@@ -4136,7 +4136,7 @@
      "13968": 9.0,
      "2216": 2.3,
      "4147": 2.6,
-     "4984": 5.48,
+     "4984": 34.14,
      "5045": 4.5,
      "5844": 7.3,
      "5995": 11.4,
@@ -4146,7 +4146,7 @@
      "8151": 9.0,
      "MIN": 13.0
     },
-    "points": 75.58,
+    "points": 104.24,
     "roster_id": 2,
     "starters": [
      "4984",
@@ -4160,7 +4160,7 @@
      "MIN"
     ],
     "starters_points": [
-     5.48,
+     34.14,
      9.0,
      11.6,
      11.8,
@@ -4193,20 +4193,20 @@
     "players_points": {
      "10229": 4.0,
      "11646": 13.0,
-     "11786": 0.0,
+     "11786": 9.0,
      "12507": 12.4,
      "13298": 12.4,
      "1466": 19.5,
      "3163": 25.84,
      "6813": 20.5,
      "7611": 5.5,
-     "8167": 2.3,
+     "8167": 13.8,
      "9758": 13.26,
      "9997": 15.8,
-     "JAX": 0.0,
+     "JAX": 11.0,
      "SEA": 19.0
     },
-    "points": 120.84,
+    "points": 141.34,
     "roster_id": 3,
     "starters": [
      "3163",
@@ -4223,11 +4223,11 @@
      25.84,
      5.5,
      20.5,
-     2.3,
+     13.8,
      15.8,
      19.5,
      12.4,
-     0.0,
+     9.0,
      19.0
     ]
    },
@@ -4263,12 +4263,12 @@
      "3451": 14.0,
      "7547": 20.2,
      "8130": 0.0,
-     "8228": 0.0,
+     "8228": 7.9,
      "9487": 0.0,
      "CAR": 3.0,
-     "GB": 10.0
+     "GB": -1.0
     },
-    "points": 83.34,
+    "points": 91.24,
     "roster_id": 4,
     "starters": [
      "12522",
@@ -4288,7 +4288,7 @@
      20.2,
      10.9,
      1.5,
-     0.0,
+     7.9,
      14.0,
      3.0
     ]
@@ -4322,15 +4322,15 @@
      "12533": 13.9,
      "13287": 0.0,
      "13417": 0.0,
-     "1945": 0.0,
+     "1945": 10.0,
      "3214": 5.8,
-     "5947": 0.0,
+     "5947": 19.3,
      "7564": 11.5,
      "9753": 15.9,
      "CLE": 8.0,
      "PHI": 5.0
     },
-    "points": 85.78,
+    "points": 95.78,
     "roster_id": 5,
     "starters": [
      "11560",
@@ -4351,7 +4351,7 @@
      10.1,
      4.9,
      4.6,
-     0.0,
+     10.0,
      8.0
     ]
    },
@@ -4384,15 +4384,15 @@
      "2747": 8.0,
      "4046": 12.92,
      "4881": 0.0,
-     "5850": 9.9,
+     "5850": 16.6,
      "8137": 0.0,
      "8146": 7.1,
      "8210": 2.7,
      "9221": 0.0,
      "CHI": 0.0,
-     "PIT": 0.0
+     "PIT": 4.0
     },
-    "points": 77.52,
+    "points": 84.22,
     "roster_id": 6,
     "starters": [
      "4046",
@@ -4407,7 +4407,7 @@
     ],
     "starters_points": [
      12.92,
-     9.9,
+     16.6,
      0.8,
      7.1,
      20.2,
@@ -4439,7 +4439,7 @@
      "WAS"
     ],
     "players_points": {
-     "10236": 0.0,
+     "10236": 5.8,
      "10859": 4.3,
      "11586": 11.6,
      "12526": 15.6,
@@ -4452,7 +4452,7 @@
      "8259": 5.0,
      "9488": 38.6,
      "9756": 8.0,
-     "BUF": 8.0,
+     "BUF": -7.0,
      "DEN": 3.0,
      "WAS": 4.0
     },
@@ -4508,7 +4508,7 @@
      "12527": 10.5,
      "4199": 8.2,
      "4993": 4.9,
-     "5846": 0.0,
+     "5846": 10.6,
      "5927": 0.0,
      "6083": 12.0,
      "6770": 14.68,
@@ -4577,10 +4577,10 @@
      "5872": 11.2,
      "7839": 13.0,
      "8131": 16.1,
-     "8138": 9.3,
+     "8138": 25.2,
      "LAR": 1.0
     },
-    "points": 80.84,
+    "points": 96.74,
     "roster_id": 9,
     "starters": [
      "13269",
@@ -4595,7 +4595,7 @@
     ],
     "starters_points": [
      9.34,
-     9.3,
+     25.2,
      10.4,
      8.3,
      6.4,
@@ -4631,16 +4631,16 @@
      "12534": 15.7,
      "2449": 6.8,
      "4943": 29.36,
-     "4983": -0.5,
+     "4983": 16.5,
      "7543": 13.4,
      "7569": 11.8,
-     "7600": 0.0,
+     "7600": 7.2,
      "8183": 19.48,
      "9509": 12.9,
      "KC": 4.0,
      "NYJ": 4.0
     },
-    "points": 95.28,
+    "points": 112.28,
     "roster_id": 10,
     "starters": [
      "8183",
@@ -4658,7 +4658,7 @@
      12.9,
      15.7,
      11.8,
-     -0.5,
+     16.5,
      13.5,
      13.4,
      5.0,
@@ -4686,21 +4686,21 @@
     ],
     "players_points": {
      "11635": 15.0,
-     "12490": 0.0,
+     "12490": 13.9,
      "12519": 13.1,
      "13346": 2.2,
      "4217": 9.5,
      "4866": 5.6,
      "6650": 2.0,
-     "7523": 0.0,
+     "7523": 7.2,
      "7588": 0.0,
      "8121": 7.4,
      "8132": 0.0,
-     "8134": 2.1,
+     "8134": 16.8,
      "9224": 19.0,
      "TB": 9.0
     },
-    "points": 75.3,
+    "points": 97.2,
     "roster_id": 11,
     "starters": [
      "7523",
@@ -4714,13 +4714,13 @@
      "TB"
     ],
     "starters_points": [
-     0.0,
+     7.2,
      5.6,
      19.0,
      15.0,
      13.1,
      9.5,
-     2.1,
+     16.8,
      2.0,
      9.0
     ]
@@ -4953,13 +4953,13 @@
     "points": 0.0,
     "roster_id": 3,
     "starters": [
-     "3163",
-     "7611",
+     "9758",
+     "12507",
      "6813",
      "8167",
      "9997",
      "1466",
-     "12507",
+     "7611",
      "11786",
      "SEA"
     ],
@@ -13797,8 +13797,8 @@
     "p_nick_7523": "FINAL: TLaw - 3 Howell - 0 ",
     "p_nick_96": "Jordan Love's Backup",
     "p_nick_9758": "Bears passed on him",
-    "record": "LWLWWWWWWLLLW",
-    "streak": "1W"
+    "record": "LWLWWWWWWLLLWW",
+    "streak": "2W"
    },
    "owner_id": "383681356686950400",
    "player_map": null,
@@ -13825,18 +13825,18 @@
    "roster_id": 1,
    "settings": {
     "division": 1,
-    "fpts": 1362,
-    "fpts_against": 1359,
-    "fpts_against_decimal": 6,
-    "fpts_decimal": 16,
+    "fpts": 1493,
+    "fpts_against": 1450,
+    "fpts_against_decimal": 30,
+    "fpts_decimal": 64,
     "losses": 5,
-    "ppts": 1459,
-    "ppts_decimal": 82,
+    "ppts": 1594,
+    "ppts_decimal": 70,
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 91,
     "waiver_position": 2,
-    "wins": 8
+    "wins": 9
    },
    "starters": [
     "6804",
@@ -13882,8 +13882,8 @@
     "p_nick_7526": "Bum",
     "p_nick_7561": "Literally never played a full game",
     "p_nick_WAS": "Zaid's daddy",
-    "record": "WWWWLWWWWLLLW",
-    "streak": "1W"
+    "record": "WWWWLWWWWLLLWW",
+    "streak": "2W"
    },
    "owner_id": "423560331814510592",
    "player_map": null,
@@ -13910,18 +13910,18 @@
    "roster_id": 2,
    "settings": {
     "division": 2,
-    "fpts": 1365,
-    "fpts_against": 1278,
-    "fpts_against_decimal": 64,
-    "fpts_decimal": 20,
+    "fpts": 1469,
+    "fpts_against": 1374,
+    "fpts_against_decimal": 42,
+    "fpts_decimal": 44,
     "losses": 4,
-    "ppts": 1462,
-    "ppts_decimal": 10,
+    "ppts": 1577,
+    "ppts_decimal": 94,
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 53,
     "waiver_position": 6,
-    "wins": 9
+    "wins": 10
    },
    "starters": [
     "4984",
@@ -13943,8 +13943,8 @@
    "metadata": {
     "allow_pn_news": "on",
     "allow_pn_scoring": "off",
-    "record": "WWLLWLLLWLWWL",
-    "streak": "1L"
+    "record": "WWLLWLLLWLWWLW",
+    "streak": "1W"
    },
    "owner_id": "471074114505797632",
    "player_map": null,
@@ -13968,18 +13968,18 @@
    "roster_id": 3,
    "settings": {
     "division": 1,
-    "fpts": 1380,
-    "fpts_against": 1348,
-    "fpts_against_decimal": 10,
-    "fpts_decimal": 40,
+    "fpts": 1521,
+    "fpts_against": 1433,
+    "fpts_against_decimal": 48,
+    "fpts_decimal": 74,
     "losses": 7,
-    "ppts": 1641,
-    "ppts_decimal": 78,
+    "ppts": 1790,
+    "ppts_decimal": 62,
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 0,
     "waiver_position": 8,
-    "wins": 6
+    "wins": 7
    },
    "starters": [
     "3163",
@@ -14036,8 +14036,8 @@
     "p_nick_9500": "Has",
     "p_nick_9997": "\ud83c\udf3b Boi",
     "p_nick_DAL": "Jim",
-    "record": "WLLLWLWLWLWWL",
-    "streak": "1L"
+    "record": "WLLLWLWLWLWWLL",
+    "streak": "2L"
    },
    "owner_id": "79761560662589440",
    "player_map": null,
@@ -14065,13 +14065,13 @@
    "roster_id": 4,
    "settings": {
     "division": 2,
-    "fpts": 1426,
-    "fpts_against": 1366,
-    "fpts_against_decimal": 90,
-    "fpts_decimal": 14,
-    "losses": 7,
-    "ppts": 1565,
-    "ppts_decimal": 24,
+    "fpts": 1517,
+    "fpts_against": 1498,
+    "fpts_against_decimal": 38,
+    "fpts_decimal": 38,
+    "losses": 8,
+    "ppts": 1664,
+    "ppts_decimal": 18,
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 85,
@@ -14097,8 +14097,8 @@
    "league_id": "1387848854157664256",
    "metadata": {
     "allow_pn_scoring": "on",
-    "record": "LLWWWLLLLLWLW",
-    "streak": "1W"
+    "record": "LLWWWLLLLLWLWL",
+    "streak": "1L"
    },
    "owner_id": "471083964757438464",
    "player_map": null,
@@ -14125,13 +14125,13 @@
    "roster_id": 5,
    "settings": {
     "division": 1,
-    "fpts": 1148,
-    "fpts_against": 1355,
-    "fpts_against_decimal": 66,
-    "fpts_decimal": 22,
-    "losses": 8,
-    "ppts": 1259,
-    "ppts_decimal": 72,
+    "fpts": 1243,
+    "fpts_against": 1459,
+    "fpts_against_decimal": 90,
+    "fpts_decimal": 99,
+    "losses": 9,
+    "ppts": 1371,
+    "ppts_decimal": 10,
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 63,
@@ -14158,8 +14158,8 @@
    "metadata": {
     "allow_pn_news": "off",
     "allow_pn_scoring": "on",
-    "record": "LLWLWLLWLWWWW",
-    "streak": "4W"
+    "record": "LLWLWLLWLWWWWL",
+    "streak": "1L"
    },
    "owner_id": "471345530597797888",
    "player_map": null,
@@ -14186,13 +14186,13 @@
    "roster_id": 6,
    "settings": {
     "division": 1,
-    "fpts": 1444,
-    "fpts_against": 1271,
-    "fpts_against_decimal": 40,
-    "fpts_decimal": 28,
-    "losses": 6,
-    "ppts": 1561,
-    "ppts_decimal": 4,
+    "fpts": 1528,
+    "fpts_against": 1368,
+    "fpts_against_decimal": 14,
+    "fpts_decimal": 50,
+    "losses": 7,
+    "ppts": 1649,
+    "ppts_decimal": 26,
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 83,
@@ -14248,8 +14248,8 @@
     "p_nick_8148": "Intern",
     "p_nick_8154": "Gunshot PTSD counseling",
     "p_nick_LV": "Location of Rehab Facility",
-    "record": "LWWWLLLWLWWWL",
-    "streak": "1L"
+    "record": "LWWWLLLWLWWWLW",
+    "streak": "1W"
    },
    "owner_id": "422102738889867264",
    "player_map": null,
@@ -14278,18 +14278,18 @@
    "roster_id": 7,
    "settings": {
     "division": 2,
-    "fpts": 1547,
-    "fpts_against": 1344,
-    "fpts_against_decimal": 76,
-    "fpts_decimal": 48,
+    "fpts": 1700,
+    "fpts_against": 1457,
+    "fpts_against_decimal": 4,
+    "fpts_decimal": 16,
     "losses": 6,
-    "ppts": 1715,
-    "ppts_decimal": 88,
+    "ppts": 1875,
+    "ppts_decimal": 56,
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 15,
     "waiver_position": 12,
-    "wins": 7
+    "wins": 8
    },
    "starters": [
     "6797",
@@ -14327,8 +14327,8 @@
     "p_nick_8155": "\"Please Trade Me\"",
     "p_nick_9756": "\ud83d\udc89\ud83d\udc89\ud83d\udc89",
     "p_nick_9997": "Gabe gave me away",
-    "record": "WWLLLLWLWWLWW",
-    "streak": "2W"
+    "record": "WWLLLLWLWWLWWL",
+    "streak": "1L"
    },
    "owner_id": "471359672478068736",
    "player_map": null,
@@ -14355,13 +14355,13 @@
    "roster_id": 8,
    "settings": {
     "division": 2,
-    "fpts": 1342,
-    "fpts_against": 1399,
-    "fpts_against_decimal": 88,
-    "fpts_decimal": 84,
-    "losses": 6,
-    "ppts": 1491,
-    "ppts_decimal": 54,
+    "fpts": 1428,
+    "fpts_against": 1541,
+    "fpts_against_decimal": 22,
+    "fpts_decimal": 22,
+    "losses": 7,
+    "ppts": 1587,
+    "ppts_decimal": 52,
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 62,
@@ -14451,9 +14451,9 @@
     "p_nick_9758": "Better than Justin Fields",
     "p_nick_DAL": "Fuck me right?",
     "p_nick_NE": "6 Time NFL Tag Team Champs",
-    "record": "LWLLLWLWWWLLW",
+    "record": "LWLLLWLWWWLLWW",
     "restrict_pn_scoring_starters_only": "on",
-    "streak": "1W"
+    "streak": "2W"
    },
    "owner_id": "471360899853053952",
    "player_map": null,
@@ -14481,18 +14481,18 @@
    "roster_id": 9,
    "settings": {
     "division": 1,
-    "fpts": 1234,
-    "fpts_against": 1319,
-    "fpts_against_decimal": 8,
-    "fpts_decimal": 46,
+    "fpts": 1331,
+    "fpts_against": 1403,
+    "fpts_against_decimal": 30,
+    "fpts_decimal": 20,
     "losses": 7,
-    "ppts": 1439,
-    "ppts_decimal": 68,
+    "ppts": 1548,
+    "ppts_decimal": 12,
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 50,
     "waiver_position": 10,
-    "wins": 6
+    "wins": 7
    },
    "starters": [
     "13269",
@@ -14548,8 +14548,8 @@
     "p_nick_8162": "Dave Bait",
     "p_nick_8167": "Disappointment",
     "p_nick_96": "Cuck Simp",
-    "record": "WLWWLWLWLLLWL",
-    "streak": "1L"
+    "record": "WLWWLWLWLLLWLL",
+    "streak": "2L"
    },
    "owner_id": "471359444949659648",
    "player_map": null,
@@ -14573,13 +14573,13 @@
    "roster_id": 10,
    "settings": {
     "division": 1,
-    "fpts": 1246,
-    "fpts_against": 1315,
-    "fpts_against_decimal": 6,
-    "fpts_decimal": 26,
-    "losses": 7,
-    "ppts": 1401,
-    "ppts_decimal": 54,
+    "fpts": 1358,
+    "fpts_against": 1467,
+    "fpts_against_decimal": 74,
+    "fpts_decimal": 54,
+    "losses": 8,
+    "ppts": 1523,
+    "ppts_decimal": 70,
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 88,
@@ -14630,8 +14630,8 @@
     "p_nick_BAL": "I fucked up",
     "p_nick_BUF": "Backbone",
     "p_nick_PIT": "MVP",
-    "record": "LLWWLWWLLWLLL",
-    "streak": "3L"
+    "record": "LLWWLWWLLWLLLW",
+    "streak": "1W"
    },
    "owner_id": "471366618241298432",
    "player_map": null,
@@ -14655,18 +14655,18 @@
    "roster_id": 11,
    "settings": {
     "division": 2,
-    "fpts": 1223,
-    "fpts_against": 1308,
-    "fpts_against_decimal": 68,
-    "fpts_decimal": 50,
+    "fpts": 1320,
+    "fpts_against": 1401,
+    "fpts_against_decimal": 24,
+    "fpts_decimal": 70,
     "losses": 8,
-    "ppts": 1470,
-    "ppts_decimal": 72,
+    "ppts": 1576,
+    "ppts_decimal": 22,
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 45,
     "waiver_position": 4,
-    "wins": 5
+    "wins": 6
    },
    "starters": [
     "7523",
@@ -14716,8 +14716,8 @@
     "p_nick_947": "V",
     "p_nick_NE": "E",
     "p_nick_PHI": "Science Bitch",
-    "record": "WLLLWWWLLWWLL",
-    "streak": "2L"
+    "record": "WLLLWWWLLWWLLL",
+    "streak": "3L"
    },
    "owner_id": "471368473092550656",
    "player_map": null,
@@ -14746,13 +14746,13 @@
    "roster_id": 12,
    "settings": {
     "division": 2,
-    "fpts": 1274,
-    "fpts_against": 1328,
-    "fpts_against_decimal": 32,
-    "fpts_decimal": 60,
-    "losses": 7,
-    "ppts": 1382,
-    "ppts_decimal": 10,
+    "fpts": 1367,
+    "fpts_against": 1425,
+    "fpts_against_decimal": 52,
+    "fpts_decimal": 16,
+    "losses": 8,
+    "ppts": 1481,
+    "ppts_decimal": 36,
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 17,
@@ -28145,14 +28145,14 @@
    "m": 1,
    "r": 1,
    "t1": 6,
-   "t2": 8,
+   "t2": 3,
    "w": null
   },
   {
    "l": null,
    "m": 2,
    "r": 1,
-   "t1": 4,
+   "t1": 8,
    "t2": 7,
    "w": null
   },

@@ -16,7 +16,7 @@
    "wins": 1
   },
   "record": {
-   "losses": 74,
+   "losses": 75,
    "ties": 0,
    "wins": 77
   },
@@ -27,7 +27,7 @@
    -15,
    -15
   ],
-  "win_pct": 0.5099
+  "win_pct": 0.5066
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -49,12 +49,12 @@
  "current_team_name": "Angry Beavers",
  "display_name": "Gingivitis",
  "efficiency": {
-  "efficiency": 0.887,
+  "efficiency": 0.8874,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 14307.86,
-  "points": 12690.6,
-  "points_left_on_bench": 1617.26,
-  "weeks": 126
+  "optimal_points": 14396.08,
+  "points": 12774.82,
+  "points_left_on_bench": 1621.26,
+  "weeks": 127
  },
  "faab_and_transactions": {
   "adds": 243,
@@ -635,84 +635,84 @@
    "2026": {
     "best_par_claim": {
      "bid": 6,
-     "par_per_dollar": 1.47,
+     "par_per_dollar": 1.63,
      "player": "Patrick Mahomes",
-     "points_above_replacement": 8.82,
-     "points_per_dollar": 15.7,
-     "points_started": 94.22,
+     "points_above_replacement": 9.76,
+     "points_per_dollar": 17.86,
+     "points_started": 107.14,
      "pos": "QB",
      "season": "2026",
      "week": 8,
-     "weeks_started": 5
+     "weeks_started": 6
     },
     "best_value": {
      "bid": 6,
-     "par_per_dollar": 1.47,
+     "par_per_dollar": 1.63,
      "player": "Patrick Mahomes",
-     "points_above_replacement": 8.82,
-     "points_per_dollar": 15.7,
-     "points_started": 94.22,
+     "points_above_replacement": 9.76,
+     "points_per_dollar": 17.86,
+     "points_started": 107.14,
      "pos": "QB",
      "season": "2026",
      "week": 8,
-     "weeks_started": 5
+     "weeks_started": 6
     },
     "biggest_bust": {
-     "bid": 6,
+     "bid": 5,
      "par_per_dollar": 0.0,
-     "player": "Pat Bryant",
+     "player": "Kendre Miller",
      "points_above_replacement": 0.0,
      "points_per_dollar": 0.0,
      "points_started": 0.0,
-     "pos": "WR",
+     "pos": "RB",
      "season": "2026",
-     "week": 13,
+     "week": 3,
      "weeks_started": 0
     },
-    "claims_benched_only": 9,
+    "claims_benched_only": 7,
     "claims_dropped_before_playing": 1,
     "dollars_spent": 83,
     "free_claims": 5,
-    "hit_rate": 0.5,
+    "hit_rate": 0.6,
     "most_points": {
      "bid": 6,
-     "par_per_dollar": 1.47,
+     "par_per_dollar": 1.63,
      "player": "Patrick Mahomes",
-     "points_above_replacement": 8.82,
-     "points_per_dollar": 15.7,
-     "points_started": 94.22,
+     "points_above_replacement": 9.76,
+     "points_per_dollar": 17.86,
+     "points_started": 107.14,
      "pos": "QB",
      "season": "2026",
      "week": 8,
-     "weeks_started": 5
+     "weeks_started": 6
     },
     "paid_claims": 20,
-    "par_per_dollar": 0.23,
-    "points_above_replacement": 19.2,
-    "points_from_free_claims": 28.58,
-    "points_from_paid_claims": 309.52,
-    "points_per_dollar": 3.73,
+    "par_per_dollar": 0.24,
+    "points_above_replacement": 20.12,
+    "points_from_free_claims": 36.58,
+    "points_from_paid_claims": 341.04,
+    "points_per_dollar": 4.11,
     "worst_par_claim": {
      "bid": 4,
-     "par_per_dollar": -1.81,
+     "par_per_dollar": -2.79,
      "player": "Chig Okonkwo",
-     "points_above_replacement": -7.26,
-     "points_per_dollar": 1.75,
-     "points_started": 7.0,
+     "points_above_replacement": -11.18,
+     "points_per_dollar": 2.42,
+     "points_started": 9.7,
      "pos": "TE",
      "season": "2026",
      "week": 11,
-     "weeks_started": 2
+     "weeks_started": 3
     }
    }
   },
-  "claims_benched_only": 31,
+  "claims_benched_only": 29,
   "claims_dropped_before_playing": 4,
   "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
   "dollars_spent": 687,
   "free_claims": 31,
-  "hit_rate": 0.679,
-  "league_points_per_dollar": 2.43,
+  "hit_rate": 0.697,
+  "league_points_per_dollar": 2.46,
   "most_points": {
    "bid": 5,
    "par_per_dollar": 2.79,
@@ -728,11 +728,11 @@
   "name": "Bang for Buck",
   "paid_claims": 109,
   "par_per_dollar": 0.17,
-  "par_rank": 4,
-  "points_above_replacement": 114.24,
-  "points_from_free_claims": 220.12,
-  "points_from_paid_claims": 2393.2,
-  "points_per_dollar": 3.48,
+  "par_rank": 5,
+  "points_above_replacement": 115.16,
+  "points_from_free_claims": 228.12,
+  "points_from_paid_claims": 2424.72,
+  "points_per_dollar": 3.53,
   "rank": 2,
   "worst_par_claim": {
    "bid": 11,
@@ -815,10 +815,10 @@
     "wins": 7
    },
    "471360899853053952": {
-    "games": 12,
-    "losses": 6,
-    "points_against": 1191.54,
-    "points_for": 1210.48,
+    "games": 13,
+    "losses": 7,
+    "points_against": 1288.28,
+    "points_for": 1294.7,
     "protected_rivalry": "Ging vs Adam",
     "ties": 0,
     "wins": 6
@@ -894,7 +894,7 @@
      "wins": 0
     },
     "record": {
-     "losses": 6,
+     "losses": 7,
      "ties": 0,
      "wins": 7
     },
@@ -952,7 +952,7 @@
   "points_to_next_rank_up": {
    "first_name": "Jon",
    "owner_id": "471083964757438464",
-   "points": 50
+   "points": 35
   },
   "published_points": -65,
   "published_rank_change": 1,
@@ -1065,7 +1065,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "7-6",
+     "counted_record": "7-7",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1101,25 +1101,25 @@
    "wins": 6
   },
   "regular_season": {
-   "avg_points_against": 98.23,
-   "avg_points_for": 99.83,
-   "games": 109,
-   "losses": 55,
-   "points_against": 10707.18,
-   "points_for": 10881.34,
+   "avg_points_against": 98.22,
+   "avg_points_for": 99.69,
+   "games": 110,
+   "losses": 56,
+   "points_against": 10803.92,
+   "points_for": 10965.56,
    "ties": 0,
-   "win_pct": 0.4954,
+   "win_pct": 0.4909,
    "wins": 54
   },
   "total": {
-   "avg_points_against": 100.32,
-   "avg_points_for": 100.72,
-   "games": 126,
-   "losses": 66,
-   "points_against": 12640.42,
-   "points_for": 12690.6,
+   "avg_points_against": 100.29,
+   "avg_points_for": 100.59,
+   "games": 127,
+   "losses": 67,
+   "points_against": 12737.16,
+   "points_for": 12774.82,
    "ties": 0,
-   "win_pct": 0.4762,
+   "win_pct": 0.4724,
    "wins": 60
   }
  },
@@ -2084,7 +2084,7 @@
   "2026": {
    "complete": false,
    "division": "Hodag\u2019s Harem",
-   "efficiency": 0.9252,
+   "efficiency": 0.9268,
    "faab": {
     "adds": 37,
     "budget": 100,
@@ -2105,79 +2105,79 @@
    "faab_efficiency": {
     "best_par_claim": {
      "bid": 6,
-     "par_per_dollar": 1.47,
+     "par_per_dollar": 1.63,
      "player": "Patrick Mahomes",
-     "points_above_replacement": 8.82,
-     "points_per_dollar": 15.7,
-     "points_started": 94.22,
+     "points_above_replacement": 9.76,
+     "points_per_dollar": 17.86,
+     "points_started": 107.14,
      "pos": "QB",
      "season": "2026",
      "week": 8,
-     "weeks_started": 5
+     "weeks_started": 6
     },
     "best_value": {
      "bid": 6,
-     "par_per_dollar": 1.47,
+     "par_per_dollar": 1.63,
      "player": "Patrick Mahomes",
-     "points_above_replacement": 8.82,
-     "points_per_dollar": 15.7,
-     "points_started": 94.22,
+     "points_above_replacement": 9.76,
+     "points_per_dollar": 17.86,
+     "points_started": 107.14,
      "pos": "QB",
      "season": "2026",
      "week": 8,
-     "weeks_started": 5
+     "weeks_started": 6
     },
     "biggest_bust": {
-     "bid": 6,
+     "bid": 5,
      "par_per_dollar": 0.0,
-     "player": "Pat Bryant",
+     "player": "Kendre Miller",
      "points_above_replacement": 0.0,
      "points_per_dollar": 0.0,
      "points_started": 0.0,
-     "pos": "WR",
+     "pos": "RB",
      "season": "2026",
-     "week": 13,
+     "week": 3,
      "weeks_started": 0
     },
-    "claims_benched_only": 9,
+    "claims_benched_only": 7,
     "claims_dropped_before_playing": 1,
     "dollars_spent": 83,
     "free_claims": 5,
-    "hit_rate": 0.5,
+    "hit_rate": 0.6,
     "most_points": {
      "bid": 6,
-     "par_per_dollar": 1.47,
+     "par_per_dollar": 1.63,
      "player": "Patrick Mahomes",
-     "points_above_replacement": 8.82,
-     "points_per_dollar": 15.7,
-     "points_started": 94.22,
+     "points_above_replacement": 9.76,
+     "points_per_dollar": 17.86,
+     "points_started": 107.14,
      "pos": "QB",
      "season": "2026",
      "week": 8,
-     "weeks_started": 5
+     "weeks_started": 6
     },
     "paid_claims": 20,
-    "par_per_dollar": 0.23,
-    "points_above_replacement": 19.2,
-    "points_from_free_claims": 28.58,
-    "points_from_paid_claims": 309.52,
-    "points_per_dollar": 3.73,
+    "par_per_dollar": 0.24,
+    "points_above_replacement": 20.12,
+    "points_from_free_claims": 36.58,
+    "points_from_paid_claims": 341.04,
+    "points_per_dollar": 4.11,
     "worst_par_claim": {
      "bid": 4,
-     "par_per_dollar": -1.81,
+     "par_per_dollar": -2.79,
      "player": "Chig Okonkwo",
-     "points_above_replacement": -7.26,
-     "points_per_dollar": 1.75,
-     "points_started": 7.0,
+     "points_above_replacement": -11.18,
+     "points_per_dollar": 2.42,
+     "points_started": 9.7,
      "pos": "TE",
      "season": "2026",
      "week": 11,
-     "weeks_started": 2
+     "weeks_started": 3
     }
    },
    "final_place": null,
    "luck": {
-    "all_play_record": "87-56",
+    "all_play_record": "87-67",
     "expected_wins": 7.91,
     "luck": -0.91,
     "wins": 7
@@ -2196,21 +2196,21 @@
     "wins": 0
    },
    "regular_season": {
-    "avg_points_against": 97.8,
-    "avg_points_for": 111.1,
-    "games": 13,
-    "losses": 6,
-    "points_against": 1271.4,
-    "points_for": 1444.28,
+    "avg_points_against": 97.72,
+    "avg_points_for": 109.18,
+    "games": 14,
+    "losses": 7,
+    "points_against": 1368.14,
+    "points_for": 1528.5,
     "ties": 0,
-    "win_pct": 0.5385,
+    "win_pct": 0.5,
     "wins": 7
    },
    "regular_season_rank": 4,
    "season": "2026",
    "sleeper_standings_reported": {
-    "points_against": 1271.4,
-    "points_for": 1444.28
+    "points_against": 1368.14,
+    "points_for": 1528.5
    },
    "team_name": "Angry Beavers"
   }

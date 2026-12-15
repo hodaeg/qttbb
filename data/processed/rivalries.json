@@ -1229,6 +1229,218 @@
   "ties": 0
  },
  {
+  "a": "471074114505797632",
+  "a_points": 1523.52,
+  "a_wins": 8,
+  "b": "471359672478068736",
+  "b_points": 1407.5,
+  "b_wins": 5,
+  "biggest_a_win": 55.96,
+  "biggest_b_win": 44.26,
+  "games": [
+   {
+    "a_points": 117.18,
+    "b_points": 97.6,
+    "playoff": false,
+    "season": "2019",
+    "week": 11
+   },
+   {
+    "a_points": 136.0,
+    "b_points": 125.4,
+    "playoff": false,
+    "season": "2020",
+    "week": 5
+   },
+   {
+    "a_points": 149.58,
+    "b_points": 106.5,
+    "playoff": false,
+    "season": "2021",
+    "week": 1
+   },
+   {
+    "a_points": 138.72,
+    "b_points": 113.8,
+    "playoff": false,
+    "season": "2021",
+    "week": 12
+   },
+   {
+    "a_points": 91.62,
+    "b_points": 103.06,
+    "playoff": false,
+    "season": "2022",
+    "week": 14
+   },
+   {
+    "a_points": 95.2,
+    "b_points": 85.48,
+    "playoff": true,
+    "season": "2022",
+    "week": 17
+   },
+   {
+    "a_points": 111.5,
+    "b_points": 127.6,
+    "playoff": false,
+    "season": "2022",
+    "week": 3
+   },
+   {
+    "a_points": 120.26,
+    "b_points": 81.6,
+    "playoff": false,
+    "season": "2023",
+    "week": 13
+   },
+   {
+    "a_points": 73.24,
+    "b_points": 117.5,
+    "playoff": false,
+    "season": "2023",
+    "week": 2
+   },
+   {
+    "a_points": 110.5,
+    "b_points": 119.54,
+    "playoff": false,
+    "season": "2024",
+    "week": 5
+   },
+   {
+    "a_points": 121.84,
+    "b_points": 119.6,
+    "playoff": true,
+    "season": "2025",
+    "week": 16
+   },
+   {
+    "a_points": 116.54,
+    "b_points": 124.44,
+    "playoff": false,
+    "season": "2025",
+    "week": 7
+   },
+   {
+    "a_points": 141.34,
+    "b_points": 85.38,
+    "playoff": false,
+    "season": "2026",
+    "week": 14
+   }
+  ],
+  "games_played": 13,
+  "protected_rivalry": "Suze vs Zaid",
+  "ties": 0
+ },
+ {
+  "a": "471345530597797888",
+  "a_points": 1294.7,
+  "a_wins": 6,
+  "b": "471360899853053952",
+  "b_points": 1288.28,
+  "b_wins": 7,
+  "biggest_a_win": 61.24,
+  "biggest_b_win": 60.18,
+  "games": [
+   {
+    "a_points": 100.7,
+    "b_points": 125.96,
+    "playoff": true,
+    "season": "2019",
+    "week": 14
+   },
+   {
+    "a_points": 83.68,
+    "b_points": 102.3,
+    "playoff": false,
+    "season": "2019",
+    "week": 8
+   },
+   {
+    "a_points": 79.9,
+    "b_points": 118.66,
+    "playoff": false,
+    "season": "2020",
+    "week": 5
+   },
+   {
+    "a_points": 121.16,
+    "b_points": 93.28,
+    "playoff": false,
+    "season": "2021",
+    "week": 1
+   },
+   {
+    "a_points": 66.22,
+    "b_points": 126.4,
+    "playoff": false,
+    "season": "2021",
+    "week": 12
+   },
+   {
+    "a_points": 118.38,
+    "b_points": 89.0,
+    "playoff": true,
+    "season": "2022",
+    "week": 17
+   },
+   {
+    "a_points": 77.98,
+    "b_points": 85.9,
+    "playoff": false,
+    "season": "2022",
+    "week": 7
+   },
+   {
+    "a_points": 91.34,
+    "b_points": 113.68,
+    "playoff": false,
+    "season": "2023",
+    "week": 11
+   },
+   {
+    "a_points": 102.16,
+    "b_points": 57.0,
+    "playoff": false,
+    "season": "2024",
+    "week": 14
+   },
+   {
+    "a_points": 112.76,
+    "b_points": 108.48,
+    "playoff": false,
+    "season": "2024",
+    "week": 3
+   },
+   {
+    "a_points": 128.32,
+    "b_points": 67.08,
+    "playoff": false,
+    "season": "2025",
+    "week": 8
+   },
+   {
+    "a_points": 84.22,
+    "b_points": 96.74,
+    "playoff": false,
+    "season": "2026",
+    "week": 14
+   },
+   {
+    "a_points": 127.88,
+    "b_points": 103.8,
+    "playoff": false,
+    "season": "2026",
+    "week": 5
+   }
+  ],
+  "games_played": 13,
+  "protected_rivalry": "Ging vs Adam",
+  "ties": 0
+ },
+ {
   "a": "383681356686950400",
   "a_points": 1374.76,
   "a_wins": 9,
@@ -2155,105 +2367,6 @@
   "ties": 0
  },
  {
-  "a": "471074114505797632",
-  "a_points": 1382.18,
-  "a_wins": 7,
-  "b": "471359672478068736",
-  "b_points": 1322.12,
-  "b_wins": 5,
-  "biggest_a_win": 43.08,
-  "biggest_b_win": 44.26,
-  "games": [
-   {
-    "a_points": 117.18,
-    "b_points": 97.6,
-    "playoff": false,
-    "season": "2019",
-    "week": 11
-   },
-   {
-    "a_points": 136.0,
-    "b_points": 125.4,
-    "playoff": false,
-    "season": "2020",
-    "week": 5
-   },
-   {
-    "a_points": 149.58,
-    "b_points": 106.5,
-    "playoff": false,
-    "season": "2021",
-    "week": 1
-   },
-   {
-    "a_points": 138.72,
-    "b_points": 113.8,
-    "playoff": false,
-    "season": "2021",
-    "week": 12
-   },
-   {
-    "a_points": 91.62,
-    "b_points": 103.06,
-    "playoff": false,
-    "season": "2022",
-    "week": 14
-   },
-   {
-    "a_points": 95.2,
-    "b_points": 85.48,
-    "playoff": true,
-    "season": "2022",
-    "week": 17
-   },
-   {
-    "a_points": 111.5,
-    "b_points": 127.6,
-    "playoff": false,
-    "season": "2022",
-    "week": 3
-   },
-   {
-    "a_points": 120.26,
-    "b_points": 81.6,
-    "playoff": false,
-    "season": "2023",
-    "week": 13
-   },
-   {
-    "a_points": 73.24,
-    "b_points": 117.5,
-    "playoff": false,
-    "season": "2023",
-    "week": 2
-   },
-   {
-    "a_points": 110.5,
-    "b_points": 119.54,
-    "playoff": false,
-    "season": "2024",
-    "week": 5
-   },
-   {
-    "a_points": 121.84,
-    "b_points": 119.6,
-    "playoff": true,
-    "season": "2025",
-    "week": 16
-   },
-   {
-    "a_points": 116.54,
-    "b_points": 124.44,
-    "playoff": false,
-    "season": "2025",
-    "week": 7
-   }
-  ],
-  "games_played": 12,
-  "protected_rivalry": "Suze vs Zaid",
-  "ties": 0
- },
- {
   "a": "471345530597797888",
   "a_points": 1266.28,
   "a_wins": 5,
@@ -2749,105 +2862,6 @@
   "ties": 0
  },
  {
-  "a": "471345530597797888",
-  "a_points": 1210.48,
-  "a_wins": 6,
-  "b": "471360899853053952",
-  "b_points": 1191.54,
-  "b_wins": 6,
-  "biggest_a_win": 61.24,
-  "biggest_b_win": 60.18,
-  "games": [
-   {
-    "a_points": 100.7,
-    "b_points": 125.96,
-    "playoff": true,
-    "season": "2019",
-    "week": 14
-   },
-   {
-    "a_points": 83.68,
-    "b_points": 102.3,
-    "playoff": false,
-    "season": "2019",
-    "week": 8
-   },
-   {
-    "a_points": 79.9,
-    "b_points": 118.66,
-    "playoff": false,
-    "season": "2020",
-    "week": 5
-   },
-   {
-    "a_points": 121.16,
-    "b_points": 93.28,
-    "playoff": false,
-    "season": "2021",
-    "week": 1
-   },
-   {
-    "a_points": 66.22,
-    "b_points": 126.4,
-    "playoff": false,
-    "season": "2021",
-    "week": 12
-   },
-   {
-    "a_points": 118.38,
-    "b_points": 89.0,
-    "playoff": true,
-    "season": "2022",
-    "week": 17
-   },
-   {
-    "a_points": 77.98,
-    "b_points": 85.9,
-    "playoff": false,
-    "season": "2022",
-    "week": 7
-   },
-   {
-    "a_points": 91.34,
-    "b_points": 113.68,
-    "playoff": false,
-    "season": "2023",
-    "week": 11
-   },
-   {
-    "a_points": 102.16,
-    "b_points": 57.0,
-    "playoff": false,
-    "season": "2024",
-    "week": 14
-   },
-   {
-    "a_points": 112.76,
-    "b_points": 108.48,
-    "playoff": false,
-    "season": "2024",
-    "week": 3
-   },
-   {
-    "a_points": 128.32,
-    "b_points": 67.08,
-    "playoff": false,
-    "season": "2025",
-    "week": 8
-   },
-   {
-    "a_points": 127.88,
-    "b_points": 103.8,
-    "playoff": false,
-    "season": "2026",
-    "week": 5
-   }
-  ],
-  "games_played": 12,
-  "protected_rivalry": "Ging vs Adam",
-  "ties": 0
- },
- {
   "a": "423560331814510592",
   "a_points": 1175.28,
   "a_wins": 4,
@@ -3043,6 +3057,105 @@
   ],
   "games_played": 12,
   "protected_rivalry": null,
+  "ties": 0
+ },
+ {
+  "a": "423560331814510592",
+  "a_points": 1376.64,
+  "a_wins": 8,
+  "b": "471083964757438464",
+  "b_points": 1272.44,
+  "b_wins": 4,
+  "biggest_a_win": 85.74,
+  "biggest_b_win": 39.9,
+  "games": [
+   {
+    "a_points": 124.44,
+    "b_points": 118.36,
+    "playoff": false,
+    "season": "2019",
+    "week": 3
+   },
+   {
+    "a_points": 89.04,
+    "b_points": 124.54,
+    "playoff": false,
+    "season": "2020",
+    "week": 13
+   },
+   {
+    "a_points": 139.04,
+    "b_points": 110.16,
+    "playoff": false,
+    "season": "2020",
+    "week": 2
+   },
+   {
+    "a_points": 119.78,
+    "b_points": 129.9,
+    "playoff": false,
+    "season": "2021",
+    "week": 5
+   },
+   {
+    "a_points": 130.38,
+    "b_points": 87.4,
+    "playoff": false,
+    "season": "2022",
+    "week": 14
+   },
+   {
+    "a_points": 75.2,
+    "b_points": 115.1,
+    "playoff": false,
+    "season": "2022",
+    "week": 3
+   },
+   {
+    "a_points": 106.96,
+    "b_points": 106.56,
+    "playoff": false,
+    "season": "2023",
+    "week": 8
+   },
+   {
+    "a_points": 140.78,
+    "b_points": 91.56,
+    "playoff": false,
+    "season": "2024",
+    "week": 14
+   },
+   {
+    "a_points": 169.82,
+    "b_points": 84.08,
+    "playoff": false,
+    "season": "2024",
+    "week": 3
+   },
+   {
+    "a_points": 92.3,
+    "b_points": 128.08,
+    "playoff": true,
+    "season": "2025",
+    "week": 15
+   },
+   {
+    "a_points": 84.66,
+    "b_points": 80.92,
+    "playoff": false,
+    "season": "2025",
+    "week": 9
+   },
+   {
+    "a_points": 104.24,
+    "b_points": 95.78,
+    "playoff": false,
+    "season": "2026",
+    "week": 14
+   }
+  ],
+  "games_played": 12,
+  "protected_rivalry": "Max vs Jon",
   "ties": 0
  },
  {
@@ -3343,6 +3456,98 @@
   "ties": 0
  },
  {
+  "a": "422102738889867264",
+  "a_points": 1391.34,
+  "a_wins": 7,
+  "b": "471359444949659648",
+  "b_points": 1274.24,
+  "b_wins": 4,
+  "biggest_a_win": 56.52,
+  "biggest_b_win": 43.14,
+  "games": [
+   {
+    "a_points": 178.52,
+    "b_points": 130.16,
+    "playoff": false,
+    "season": "2019",
+    "week": 1
+   },
+   {
+    "a_points": 79.36,
+    "b_points": 122.5,
+    "playoff": false,
+    "season": "2019",
+    "week": 12
+   },
+   {
+    "a_points": 165.42,
+    "b_points": 143.72,
+    "playoff": true,
+    "season": "2019",
+    "week": 16
+   },
+   {
+    "a_points": 86.6,
+    "b_points": 126.98,
+    "playoff": false,
+    "season": "2020",
+    "week": 4
+   },
+   {
+    "a_points": 150.34,
+    "b_points": 134.58,
+    "playoff": false,
+    "season": "2021",
+    "week": 5
+   },
+   {
+    "a_points": 101.24,
+    "b_points": 91.2,
+    "playoff": false,
+    "season": "2022",
+    "week": 10
+   },
+   {
+    "a_points": 94.04,
+    "b_points": 116.94,
+    "playoff": false,
+    "season": "2023",
+    "week": 14
+   },
+   {
+    "a_points": 129.2,
+    "b_points": 136.58,
+    "playoff": false,
+    "season": "2023",
+    "week": 3
+   },
+   {
+    "a_points": 144.62,
+    "b_points": 88.1,
+    "playoff": false,
+    "season": "2024",
+    "week": 6
+   },
+   {
+    "a_points": 109.32,
+    "b_points": 71.2,
+    "playoff": false,
+    "season": "2025",
+    "week": 8
+   },
+   {
+    "a_points": 152.68,
+    "b_points": 112.28,
+    "playoff": false,
+    "season": "2026",
+    "week": 14
+   }
+  ],
+  "games_played": 11,
+  "protected_rivalry": "Mike vs Kyle",
+  "ties": 0
+ },
+ {
   "a": "471360899853053952",
   "a_points": 1056.94,
   "a_wins": 4,
@@ -3432,6 +3637,98 @@
   ],
   "games_played": 11,
   "protected_rivalry": null,
+  "ties": 0
+ },
+ {
+  "a": "471366618241298432",
+  "a_points": 1124.24,
+  "a_wins": 7,
+  "b": "471368473092550656",
+  "b_points": 1140.34,
+  "b_wins": 4,
+  "biggest_a_win": 28.4,
+  "biggest_b_win": 33.06,
+  "games": [
+   {
+    "a_points": 97.46,
+    "b_points": 69.06,
+    "playoff": false,
+    "season": "2019",
+    "week": 11
+   },
+   {
+    "a_points": 84.36,
+    "b_points": 117.42,
+    "playoff": false,
+    "season": "2020",
+    "week": 13
+   },
+   {
+    "a_points": 85.76,
+    "b_points": 76.54,
+    "playoff": false,
+    "season": "2020",
+    "week": 2
+   },
+   {
+    "a_points": 130.94,
+    "b_points": 119.74,
+    "playoff": false,
+    "season": "2021",
+    "week": 10
+   },
+   {
+    "a_points": 115.66,
+    "b_points": 115.44,
+    "playoff": true,
+    "season": "2022",
+    "week": 15
+   },
+   {
+    "a_points": 93.34,
+    "b_points": 88.82,
+    "playoff": false,
+    "season": "2022",
+    "week": 7
+   },
+   {
+    "a_points": 122.42,
+    "b_points": 129.96,
+    "playoff": false,
+    "season": "2023",
+    "week": 8
+   },
+   {
+    "a_points": 92.22,
+    "b_points": 115.84,
+    "playoff": false,
+    "season": "2024",
+    "week": 4
+   },
+   {
+    "a_points": 104.9,
+    "b_points": 94.98,
+    "playoff": false,
+    "season": "2025",
+    "week": 11
+   },
+   {
+    "a_points": 99.98,
+    "b_points": 119.98,
+    "playoff": true,
+    "season": "2025",
+    "week": 17
+   },
+   {
+    "a_points": 97.2,
+    "b_points": 92.56,
+    "playoff": false,
+    "season": "2026",
+    "week": 14
+   }
+  ],
+  "games_played": 11,
+  "protected_rivalry": "Dave vs Jordan",
   "ties": 0
  },
  {
@@ -3708,98 +4005,6 @@
   ],
   "games_played": 11,
   "protected_rivalry": null,
-  "ties": 0
- },
- {
-  "a": "423560331814510592",
-  "a_points": 1272.4,
-  "a_wins": 7,
-  "b": "471083964757438464",
-  "b_points": 1176.66,
-  "b_wins": 4,
-  "biggest_a_win": 85.74,
-  "biggest_b_win": 39.9,
-  "games": [
-   {
-    "a_points": 124.44,
-    "b_points": 118.36,
-    "playoff": false,
-    "season": "2019",
-    "week": 3
-   },
-   {
-    "a_points": 89.04,
-    "b_points": 124.54,
-    "playoff": false,
-    "season": "2020",
-    "week": 13
-   },
-   {
-    "a_points": 139.04,
-    "b_points": 110.16,
-    "playoff": false,
-    "season": "2020",
-    "week": 2
-   },
-   {
-    "a_points": 119.78,
-    "b_points": 129.9,
-    "playoff": false,
-    "season": "2021",
-    "week": 5
-   },
-   {
-    "a_points": 130.38,
-    "b_points": 87.4,
-    "playoff": false,
-    "season": "2022",
-    "week": 14
-   },
-   {
-    "a_points": 75.2,
-    "b_points": 115.1,
-    "playoff": false,
-    "season": "2022",
-    "week": 3
-   },
-   {
-    "a_points": 106.96,
-    "b_points": 106.56,
-    "playoff": false,
-    "season": "2023",
-    "week": 8
-   },
-   {
-    "a_points": 140.78,
-    "b_points": 91.56,
-    "playoff": false,
-    "season": "2024",
-    "week": 14
-   },
-   {
-    "a_points": 169.82,
-    "b_points": 84.08,
-    "playoff": false,
-    "season": "2024",
-    "week": 3
-   },
-   {
-    "a_points": 92.3,
-    "b_points": 128.08,
-    "playoff": true,
-    "season": "2025",
-    "week": 15
-   },
-   {
-    "a_points": 84.66,
-    "b_points": 80.92,
-    "playoff": false,
-    "season": "2025",
-    "week": 9
-   }
-  ],
-  "games_played": 11,
-  "protected_rivalry": "Max vs Jon",
   "ties": 0
  },
  {
@@ -4539,91 +4744,6 @@
   "ties": 0
  },
  {
-  "a": "422102738889867264",
-  "a_points": 1238.66,
-  "a_wins": 6,
-  "b": "471359444949659648",
-  "b_points": 1161.96,
-  "b_wins": 4,
-  "biggest_a_win": 56.52,
-  "biggest_b_win": 43.14,
-  "games": [
-   {
-    "a_points": 178.52,
-    "b_points": 130.16,
-    "playoff": false,
-    "season": "2019",
-    "week": 1
-   },
-   {
-    "a_points": 79.36,
-    "b_points": 122.5,
-    "playoff": false,
-    "season": "2019",
-    "week": 12
-   },
-   {
-    "a_points": 165.42,
-    "b_points": 143.72,
-    "playoff": true,
-    "season": "2019",
-    "week": 16
-   },
-   {
-    "a_points": 86.6,
-    "b_points": 126.98,
-    "playoff": false,
-    "season": "2020",
-    "week": 4
-   },
-   {
-    "a_points": 150.34,
-    "b_points": 134.58,
-    "playoff": false,
-    "season": "2021",
-    "week": 5
-   },
-   {
-    "a_points": 101.24,
-    "b_points": 91.2,
-    "playoff": false,
-    "season": "2022",
-    "week": 10
-   },
-   {
-    "a_points": 94.04,
-    "b_points": 116.94,
-    "playoff": false,
-    "season": "2023",
-    "week": 14
-   },
-   {
-    "a_points": 129.2,
-    "b_points": 136.58,
-    "playoff": false,
-    "season": "2023",
-    "week": 3
-   },
-   {
-    "a_points": 144.62,
-    "b_points": 88.1,
-    "playoff": false,
-    "season": "2024",
-    "week": 6
-   },
-   {
-    "a_points": 109.32,
-    "b_points": 71.2,
-    "playoff": false,
-    "season": "2025",
-    "week": 8
-   }
-  ],
-  "games_played": 10,
-  "protected_rivalry": "Mike vs Kyle",
-  "ties": 0
- },
- {
   "a": "471074114505797632",
   "a_points": 1118.2,
   "a_wins": 4,
@@ -4706,91 +4826,6 @@
   ],
   "games_played": 10,
   "protected_rivalry": null,
-  "ties": 0
- },
- {
-  "a": "471366618241298432",
-  "a_points": 1027.04,
-  "a_wins": 6,
-  "b": "471368473092550656",
-  "b_points": 1047.78,
-  "b_wins": 4,
-  "biggest_a_win": 28.4,
-  "biggest_b_win": 33.06,
-  "games": [
-   {
-    "a_points": 97.46,
-    "b_points": 69.06,
-    "playoff": false,
-    "season": "2019",
-    "week": 11
-   },
-   {
-    "a_points": 84.36,
-    "b_points": 117.42,
-    "playoff": false,
-    "season": "2020",
-    "week": 13
-   },
-   {
-    "a_points": 85.76,
-    "b_points": 76.54,
-    "playoff": false,
-    "season": "2020",
-    "week": 2
-   },
-   {
-    "a_points": 130.94,
-    "b_points": 119.74,
-    "playoff": false,
-    "season": "2021",
-    "week": 10
-   },
-   {
-    "a_points": 115.66,
-    "b_points": 115.44,
-    "playoff": true,
-    "season": "2022",
-    "week": 15
-   },
-   {
-    "a_points": 93.34,
-    "b_points": 88.82,
-    "playoff": false,
-    "season": "2022",
-    "week": 7
-   },
-   {
-    "a_points": 122.42,
-    "b_points": 129.96,
-    "playoff": false,
-    "season": "2023",
-    "week": 8
-   },
-   {
-    "a_points": 92.22,
-    "b_points": 115.84,
-    "playoff": false,
-    "season": "2024",
-    "week": 4
-   },
-   {
-    "a_points": 104.9,
-    "b_points": 94.98,
-    "playoff": false,
-    "season": "2025",
-    "week": 11
-   },
-   {
-    "a_points": 99.98,
-    "b_points": 119.98,
-    "playoff": true,
-    "season": "2025",
-    "week": 17
-   }
-  ],
-  "games_played": 10,
-  "protected_rivalry": "Dave vs Jordan",
   "ties": 0
  },
  {
@@ -5637,6 +5672,84 @@
   "ties": 0
  },
  {
+  "a": "383681356686950400",
+  "a_points": 1017.04,
+  "a_wins": 6,
+  "b": "79761560662589440",
+  "b_points": 918.58,
+  "b_wins": 3,
+  "biggest_a_win": 45.88,
+  "biggest_b_win": 30.84,
+  "games": [
+   {
+    "a_points": 91.24,
+    "b_points": 97.54,
+    "playoff": false,
+    "season": "2019",
+    "week": 11
+   },
+   {
+    "a_points": 140.58,
+    "b_points": 104.22,
+    "playoff": false,
+    "season": "2020",
+    "week": 4
+   },
+   {
+    "a_points": 79.08,
+    "b_points": 72.32,
+    "playoff": false,
+    "season": "2021",
+    "week": 10
+   },
+   {
+    "a_points": 110.72,
+    "b_points": 117.8,
+    "playoff": false,
+    "season": "2022",
+    "week": 11
+   },
+   {
+    "a_points": 102.7,
+    "b_points": 99.68,
+    "playoff": false,
+    "season": "2023",
+    "week": 9
+   },
+   {
+    "a_points": 128.6,
+    "b_points": 82.72,
+    "playoff": false,
+    "season": "2024",
+    "week": 6
+   },
+   {
+    "a_points": 107.44,
+    "b_points": 97.02,
+    "playoff": true,
+    "season": "2025",
+    "week": 17
+   },
+   {
+    "a_points": 125.2,
+    "b_points": 156.04,
+    "playoff": false,
+    "season": "2025",
+    "week": 9
+   },
+   {
+    "a_points": 131.48,
+    "b_points": 91.24,
+    "playoff": false,
+    "season": "2026",
+    "week": 14
+   }
+  ],
+  "games_played": 9,
+  "protected_rivalry": "Levi vs Gabe",
+  "ties": 0
+ },
+ {
   "a": "471359444949659648",
   "a_points": 1011.44,
   "a_wins": 5,
@@ -6180,77 +6293,6 @@
   ],
   "games_played": 9,
   "protected_rivalry": null,
-  "ties": 0
- },
- {
-  "a": "383681356686950400",
-  "a_points": 885.56,
-  "a_wins": 5,
-  "b": "79761560662589440",
-  "b_points": 827.34,
-  "b_wins": 3,
-  "biggest_a_win": 45.88,
-  "biggest_b_win": 30.84,
-  "games": [
-   {
-    "a_points": 91.24,
-    "b_points": 97.54,
-    "playoff": false,
-    "season": "2019",
-    "week": 11
-   },
-   {
-    "a_points": 140.58,
-    "b_points": 104.22,
-    "playoff": false,
-    "season": "2020",
-    "week": 4
-   },
-   {
-    "a_points": 79.08,
-    "b_points": 72.32,
-    "playoff": false,
-    "season": "2021",
-    "week": 10
-   },
-   {
-    "a_points": 110.72,
-    "b_points": 117.8,
-    "playoff": false,
-    "season": "2022",
-    "week": 11
-   },
-   {
-    "a_points": 102.7,
-    "b_points": 99.68,
-    "playoff": false,
-    "season": "2023",
-    "week": 9
-   },
-   {
-    "a_points": 128.6,
-    "b_points": 82.72,
-    "playoff": false,
-    "season": "2024",
-    "week": 6
-   },
-   {
-    "a_points": 107.44,
-    "b_points": 97.02,
-    "playoff": true,
-    "season": "2025",
-    "week": 17
-   },
-   {
-    "a_points": 125.2,
-    "b_points": 156.04,
-    "playoff": false,
-    "season": "2025",
-    "week": 9
-   }
-  ],
-  "games_played": 8,
-  "protected_rivalry": "Levi vs Gabe",
   "ties": 0
  }
 ]
