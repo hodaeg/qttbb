@@ -57,7 +57,7 @@
   "weeks": 127
  },
  "faab_and_transactions": {
-  "adds": 243,
+  "adds": 245,
   "biggest_bid": {
    "amount": 33,
    "player": "Dontayvion Wicks",
@@ -65,9 +65,9 @@
    "week": 4
   },
   "budget_per_season": 100,
-  "drops": 238,
+  "drops": 240,
   "faab_taken_as_penalty": 0,
-  "free_agent_adds": 103,
+  "free_agent_adds": 105,
   "most_frequent_trade_partner": {
    "owner_id": "471083964757438464",
    "trades": 1
@@ -712,7 +712,7 @@
   "dollars_spent": 687,
   "free_claims": 31,
   "hit_rate": 0.697,
-  "league_points_per_dollar": 2.46,
+  "league_points_per_dollar": 2.42,
   "most_points": {
    "bid": 5,
    "par_per_dollar": 2.79,
@@ -2086,11 +2086,11 @@
    "division": "Hodag\u2019s Harem",
    "efficiency": 0.9268,
    "faab": {
-    "adds": 37,
+    "adds": 39,
     "budget": 100,
-    "drops": 36,
+    "drops": 38,
     "faab_taken_as_penalty": 0,
-    "free_agent_adds": 12,
+    "free_agent_adds": 14,
     "refunded": 0,
     "remaining_unexplained": 0,
     "sleeper_reported_used": 83,
