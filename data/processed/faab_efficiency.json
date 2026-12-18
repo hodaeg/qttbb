@@ -41555,7 +41555,7 @@
      "week": 14
     }
    ],
-   "weeks_rostered": 6,
+   "weeks_rostered": 2,
    "weeks_started": 1
   },
   {
@@ -41883,6 +41883,28 @@
    "weekly": [],
    "weeks_rostered": 4,
    "weeks_started": 0
+  },
+  {
+   "bid": 0,
+   "dropped": [
+    "Chicago Bears"
+   ],
+   "first_week": 15,
+   "outcome": "never_started",
+   "owner_id": "471345530597797888",
+   "par_per_dollar": null,
+   "player": "Kirk Cousins",
+   "player_id": "1166",
+   "points_above_replacement": 0.0,
+   "points_per_dollar": null,
+   "points_started": 0.0,
+   "pos": "QB",
+   "roster_id": 6,
+   "season": "2026",
+   "week": 15,
+   "weekly": [],
+   "weeks_rostered": 4,
+   "weeks_started": 0
   }
  ],
  "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
@@ -41926,7 +41948,7 @@
   "claims_benched_only": 209,
   "claims_dropped_before_playing": 51,
   "dollars_spent": 7195,
-  "free_claims": 388,
+  "free_claims": 389,
   "hit_rate": 0.703,
   "most_points": {
    "bid": 33,
@@ -45712,7 +45734,7 @@
      "claims_benched_only": 7,
      "claims_dropped_before_playing": 1,
      "dollars_spent": 83,
-     "free_claims": 5,
+     "free_claims": 6,
      "hit_rate": 0.6,
      "most_points": {
       "bid": 6,
@@ -45749,7 +45771,7 @@
    "claims_benched_only": 29,
    "claims_dropped_before_playing": 4,
    "dollars_spent": 687,
-   "free_claims": 31,
+   "free_claims": 32,
    "hit_rate": 0.697,
    "most_points": {
     "bid": 5,
