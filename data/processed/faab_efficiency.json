@@ -41526,7 +41526,7 @@
      "week": 14
     }
    ],
-   "weeks_rostered": 5,
+   "weeks_rostered": 1,
    "weeks_started": 1
   },
   {
@@ -41887,6 +41887,28 @@
   {
    "bid": 0,
    "dropped": [
+    "Jason Myers"
+   ],
+   "first_week": 15,
+   "outcome": "never_started",
+   "owner_id": "471345530597797888",
+   "par_per_dollar": null,
+   "player": "Cam Little",
+   "player_id": "11786",
+   "points_above_replacement": 0.0,
+   "points_per_dollar": null,
+   "points_started": 0.0,
+   "pos": "K",
+   "roster_id": 6,
+   "season": "2026",
+   "week": 15,
+   "weekly": [],
+   "weeks_rostered": 4,
+   "weeks_started": 0
+  },
+  {
+   "bid": 0,
+   "dropped": [
     "Chicago Bears"
    ],
    "first_week": 15,
@@ -41948,7 +41970,7 @@
   "claims_benched_only": 209,
   "claims_dropped_before_playing": 51,
   "dollars_spent": 7195,
-  "free_claims": 389,
+  "free_claims": 390,
   "hit_rate": 0.703,
   "most_points": {
    "bid": 33,
@@ -45734,7 +45756,7 @@
      "claims_benched_only": 7,
      "claims_dropped_before_playing": 1,
      "dollars_spent": 83,
-     "free_claims": 6,
+     "free_claims": 7,
      "hit_rate": 0.6,
      "most_points": {
       "bid": 6,
@@ -45771,7 +45793,7 @@
    "claims_benched_only": 29,
    "claims_dropped_before_playing": 4,
    "dollars_spent": 687,
-   "free_claims": 32,
+   "free_claims": 33,
    "hit_rate": 0.697,
    "most_points": {
     "bid": 5,
