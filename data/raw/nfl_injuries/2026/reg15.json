@@ -321,14 +321,6 @@
  },
  {
   "game": "Questionable",
-  "injury": "Toe",
-  "name": "Micheal Clemons",
-  "pos": "DE",
-  "practice": "Full Participation in Practice",
-  "team": "Colts"
- },
- {
-  "game": "Questionable",
   "injury": "Illness",
   "name": "Johnathan Edwards",
   "pos": "CB",
@@ -356,14 +348,6 @@
   "injury": "Knee",
   "name": "Andrew Ogletree",
   "pos": "TE",
-  "practice": "Did Not Participate In Practice",
-  "team": "Colts"
- },
- {
-  "game": "Questionable",
-  "injury": "Hip",
-  "name": "Justin Walley",
-  "pos": "CB",
   "practice": "Did Not Participate In Practice",
   "team": "Colts"
  },
@@ -1110,5 +1094,85 @@
   "pos": "TE",
   "practice": "Limited Participation in Practice",
   "team": "Vikings"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Chest",
+  "name": "Tommy DeVito",
+  "pos": "QB",
+  "practice": "Limited Participation in Practice",
+  "team": "Patriots"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Ankle, Hip",
+  "name": "DeMario Douglas",
+  "pos": "WR",
+  "practice": "Limited Participation in Practice",
+  "team": "Patriots"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Illness",
+  "name": "TreVeyon Henderson",
+  "pos": "RB",
+  "practice": "Full Participation in Practice",
+  "team": "Patriots"
+ },
+ {
+  "game": "Out",
+  "injury": "Knee",
+  "name": "Caleb Lomu",
+  "pos": "T",
+  "practice": "Did Not Participate In Practice",
+  "team": "Patriots"
+ },
+ {
+  "game": "Out",
+  "injury": "Fibula",
+  "name": "Drake Maye",
+  "pos": "QB",
+  "practice": "Did Not Participate In Practice",
+  "team": "Patriots"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Ankle, Shoulder",
+  "name": "Jeffrey Bassa",
+  "pos": "LB",
+  "practice": "Limited Participation in Practice",
+  "team": "Chiefs"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Illness",
+  "name": "Bryson Eason",
+  "pos": "DT",
+  "practice": "Did Not Participate In Practice",
+  "team": "Chiefs"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Ankle",
+  "name": "Jaylon Moore",
+  "pos": "T",
+  "practice": "Limited Participation in Practice",
+  "team": "Chiefs"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Knee",
+  "name": "Omarr Norman-Lott",
+  "pos": "DT",
+  "practice": "Limited Participation in Practice",
+  "team": "Chiefs"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Knee",
+  "name": "L'Jarius Sneed",
+  "pos": "CB",
+  "practice": "Full Participation in Practice",
+  "team": "Chiefs"
  }
 ]

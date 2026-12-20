@@ -183,7 +183,7 @@
   "injury_status": null,
   "name": "Jaleel McLaughlin",
   "pos": "RB",
-  "team": null
+  "team": "LAC"
  },
  "1144": {
   "injury_status": null,
@@ -210,7 +210,7 @@
   "team": "DET"
  },
  "11557": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Joe Milton",
   "pos": "QB",
   "team": "PHI"
@@ -270,7 +270,7 @@
   "team": "NYJ"
  },
  "11577": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Will Shipley",
   "pos": "RB",
   "team": "PHI"
@@ -828,7 +828,7 @@
   "team": null
  },
  "12711": {
-  "injury_status": "IR",
+  "injury_status": "Questionable",
   "name": "Tyler Loop",
   "pos": "K",
   "team": "BAL"
@@ -1224,7 +1224,7 @@
   "team": "IND"
  },
  "1737": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Case Keenum",
   "pos": "QB",
   "team": "CHI"
@@ -1632,7 +1632,7 @@
   "team": null
  },
  "2750": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "DeAndre Carter",
   "pos": "WR",
   "team": "DET"
@@ -2280,7 +2280,7 @@
   "team": null
  },
  "4464": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Nick Mullens",
   "pos": "QB",
   "team": "SEA"
@@ -2334,7 +2334,7 @@
   "team": null
  },
  "4866": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Saquon Barkley",
   "pos": "RB",
   "team": "PHI"
@@ -3480,7 +3480,7 @@
   "team": null
  },
  "6918": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Salvon Ahmed",
   "pos": "RB",
   "team": "CHI"
@@ -3654,7 +3654,7 @@
   "team": "JAX"
  },
  "7525": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "DeVonta Smith",
   "pos": "WR",
   "team": "PHI"
@@ -3852,7 +3852,7 @@
   "team": "LAC"
  },
  "7611": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Rhamondre Stevenson",
   "pos": "RB",
   "team": "NE"
@@ -3933,7 +3933,7 @@
   "injury_status": null,
   "name": "Riley Patterson",
   "pos": "K",
-  "team": "BAL"
+  "team": null
  },
  "8040": {
   "injury_status": null,
@@ -4128,7 +4128,7 @@
   "team": null
  },
  "8154": {
-  "injury_status": "IR",
+  "injury_status": null,
   "name": "Brian Robinson Jr.",
   "pos": "RB",
   "team": "ATL"
@@ -4152,7 +4152,7 @@
   "team": "CAR"
  },
  "8161": {
-  "injury_status": "IR",
+  "injury_status": "Questionable",
   "name": "Malik Willis",
   "pos": "QB",
   "team": "MIA"
@@ -4512,7 +4512,7 @@
   "team": null
  },
  "9753": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Zach Charbonnet",
   "pos": "RB",
   "team": "SEA"

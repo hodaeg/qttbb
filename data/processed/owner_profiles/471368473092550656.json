@@ -57,7 +57,7 @@
   "weeks": 126
  },
  "faab_and_transactions": {
-  "adds": 190,
+  "adds": 191,
   "biggest_bid": {
    "amount": 26,
    "player": "Daniel Jones",
@@ -65,9 +65,9 @@
    "week": 3
   },
   "budget_per_season": 100,
-  "drops": 185,
+  "drops": 187,
   "faab_taken_as_penalty": 145,
-  "free_agent_adds": 139,
+  "free_agent_adds": 140,
   "most_frequent_trade_partner": {
    "owner_id": "423560331814510592",
    "trades": 1
@@ -2051,11 +2051,11 @@
    "division": "The Graveyard",
    "efficiency": 0.9229,
    "faab": {
-    "adds": 16,
+    "adds": 17,
     "budget": 100,
-    "drops": 14,
+    "drops": 16,
     "faab_taken_as_penalty": 0,
-    "free_agent_adds": 15,
+    "free_agent_adds": 16,
     "refunded": 0,
     "remaining_unexplained": 0,
     "sleeper_reported_used": 17,
