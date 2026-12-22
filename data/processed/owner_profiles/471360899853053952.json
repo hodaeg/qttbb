@@ -16,14 +16,14 @@
    "wins": 2
   },
   "record": {
-   "losses": 112,
+   "losses": 113,
    "ties": 0,
    "wins": 88
   },
   "sackos": 3,
   "scope": "ESPN era + Sleeper era (published through 2025, plus Sleeper since)",
   "scoring_bonuses": [],
-  "win_pct": 0.44
+  "win_pct": 0.4378
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -45,12 +45,12 @@
  "current_team_name": "China King",
  "display_name": "ChinaKing",
  "efficiency": {
-  "efficiency": 0.8789,
+  "efficiency": 0.8781,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 14111.5,
-  "points": 12402.12,
-  "points_left_on_bench": 1709.38,
-  "weeks": 126
+  "optimal_points": 14230.06,
+  "points": 12495.52,
+  "points_left_on_bench": 1734.54,
+  "weeks": 127
  },
  "faab_and_transactions": {
   "adds": 300,
@@ -93,15 +93,15 @@
  "faab_efficiency": {
   "best_par_claim": {
    "bid": 25,
-   "par_per_dollar": 1.93,
+   "par_per_dollar": 2.14,
    "player": "Jonah Coleman",
-   "points_above_replacement": 48.2,
-   "points_per_dollar": 4.22,
-   "points_started": 105.5,
+   "points_above_replacement": 53.59,
+   "points_per_dollar": 4.87,
+   "points_started": 121.7,
    "pos": "RB",
    "season": "2026",
    "week": 2,
-   "weeks_started": 6
+   "weeks_started": 7
   },
   "best_value": {
    "bid": 7,
@@ -642,27 +642,27 @@
    "2026": {
     "best_par_claim": {
      "bid": 25,
-     "par_per_dollar": 1.93,
+     "par_per_dollar": 2.14,
      "player": "Jonah Coleman",
-     "points_above_replacement": 48.2,
-     "points_per_dollar": 4.22,
-     "points_started": 105.5,
+     "points_above_replacement": 53.59,
+     "points_per_dollar": 4.87,
+     "points_started": 121.7,
      "pos": "RB",
      "season": "2026",
      "week": 2,
-     "weeks_started": 6
+     "weeks_started": 7
     },
     "best_value": {
      "bid": 25,
-     "par_per_dollar": 1.93,
+     "par_per_dollar": 2.14,
      "player": "Jonah Coleman",
-     "points_above_replacement": 48.2,
-     "points_per_dollar": 4.22,
-     "points_started": 105.5,
+     "points_above_replacement": 53.59,
+     "points_per_dollar": 4.87,
+     "points_started": 121.7,
      "pos": "RB",
      "season": "2026",
      "week": 2,
-     "weeks_started": 6
+     "weeks_started": 7
     },
     "biggest_bust": {
      "bid": 8,
@@ -683,27 +683,27 @@
     "hit_rate": 0.333,
     "most_points": {
      "bid": 25,
-     "par_per_dollar": 1.93,
+     "par_per_dollar": 2.14,
      "player": "Jonah Coleman",
-     "points_above_replacement": 48.2,
-     "points_per_dollar": 4.22,
-     "points_started": 105.5,
+     "points_above_replacement": 53.59,
+     "points_per_dollar": 4.87,
+     "points_started": 121.7,
      "pos": "RB",
      "season": "2026",
      "week": 2,
-     "weeks_started": 6
+     "weeks_started": 7
     },
     "paid_claims": 6,
-    "par_per_dollar": 0.84,
-    "points_above_replacement": 45.97,
-    "points_from_free_claims": 93.1,
-    "points_from_paid_claims": 112.7,
-    "points_per_dollar": 2.05,
+    "par_per_dollar": 0.94,
+    "points_above_replacement": 51.6,
+    "points_from_free_claims": 116.5,
+    "points_from_paid_claims": 128.9,
+    "points_per_dollar": 2.34,
     "worst_par_claim": {
      "bid": 15,
-     "par_per_dollar": -0.15,
+     "par_per_dollar": -0.13,
      "player": "Keon Coleman",
-     "points_above_replacement": -2.23,
+     "points_above_replacement": -1.99,
      "points_per_dollar": 0.48,
      "points_started": 7.2,
      "pos": "WR",
@@ -719,7 +719,7 @@
   "dollars_spent": 706,
   "free_claims": 58,
   "hit_rate": 0.656,
-  "league_points_per_dollar": 2.42,
+  "league_points_per_dollar": 2.44,
   "most_points": {
    "bid": 7,
    "par_per_dollar": 6.71,
@@ -734,12 +734,12 @@
   },
   "name": "Bang for Buck",
   "paid_claims": 61,
-  "par_per_dollar": 0.05,
+  "par_per_dollar": 0.06,
   "par_rank": 9,
-  "points_above_replacement": 38.2,
-  "points_from_free_claims": 746.66,
-  "points_from_paid_claims": 1325.72,
-  "points_per_dollar": 1.88,
+  "points_above_replacement": 43.83,
+  "points_from_free_claims": 770.06,
+  "points_from_paid_claims": 1341.92,
+  "points_per_dollar": 1.9,
   "rank": 9,
   "worst_par_claim": {
    "bid": 80,
@@ -813,10 +813,10 @@
     "wins": 7
    },
    "471359444949659648": {
-    "games": 9,
-    "losses": 5,
-    "points_against": 1011.44,
-    "points_for": 882.92,
+    "games": 10,
+    "losses": 6,
+    "points_against": 1137.92,
+    "points_for": 976.32,
     "protected_rivalry": null,
     "ties": 0,
     "wins": 4
@@ -901,7 +901,7 @@
      "wins": 0
     },
     "record": {
-     "losses": 7,
+     "losses": 8,
      "ties": 0,
      "wins": 7
     },
@@ -953,7 +953,7 @@
   "points_to_next_rank_up": {
    "first_name": "Zaid",
    "owner_id": "471359672478068736",
-   "points": 30
+   "points": 35
   },
   "published_points": -225,
   "published_rank_change": 0,
@@ -1066,7 +1066,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "7-7",
+     "counted_record": "7-8",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1091,14 +1091,14 @@
   "asterisk": "*",
   "note": "2019 and later only; the legacy-inclusive all-time record is in `all_time`. Postseason includes every playoff-week game (consolation and third-place included). Points come from the weekly matchups (commissioner-adjusted where set). Sleeper's own season standings totals differ slightly in a few seasons; each season object carries sleeper_standings_reported for comparison. Win-loss records match Sleeper exactly.",
   "postseason": {
-   "avg_points_against": 105.42,
-   "avg_points_for": 106.36,
-   "games": 16,
-   "losses": 8,
-   "points_against": 1686.7,
-   "points_for": 1701.76,
+   "avg_points_against": 106.66,
+   "avg_points_for": 105.6,
+   "games": 17,
+   "losses": 9,
+   "points_against": 1813.18,
+   "points_for": 1795.16,
    "ties": 0,
-   "win_pct": 0.5,
+   "win_pct": 0.4706,
    "wins": 8
   },
   "regular_season": {
@@ -1113,14 +1113,14 @@
    "wins": 45
   },
   "total": {
-   "avg_points_against": 104.96,
-   "avg_points_for": 98.43,
-   "games": 126,
-   "losses": 73,
-   "points_against": 13224.7,
-   "points_for": 12402.12,
+   "avg_points_against": 105.13,
+   "avg_points_for": 98.39,
+   "games": 127,
+   "losses": 74,
+   "points_against": 13351.18,
+   "points_for": 12495.52,
    "ties": 0,
-   "win_pct": 0.4206,
+   "win_pct": 0.4173,
    "wins": 53
   }
  },
@@ -2096,7 +2096,7 @@
   "2026": {
    "complete": false,
    "division": "Hodag\u2019s Harem",
-   "efficiency": 0.8599,
+   "efficiency": 0.8548,
    "faab": {
     "adds": 20,
     "budget": 100,
@@ -2117,27 +2117,27 @@
    "faab_efficiency": {
     "best_par_claim": {
      "bid": 25,
-     "par_per_dollar": 1.93,
+     "par_per_dollar": 2.14,
      "player": "Jonah Coleman",
-     "points_above_replacement": 48.2,
-     "points_per_dollar": 4.22,
-     "points_started": 105.5,
+     "points_above_replacement": 53.59,
+     "points_per_dollar": 4.87,
+     "points_started": 121.7,
      "pos": "RB",
      "season": "2026",
      "week": 2,
-     "weeks_started": 6
+     "weeks_started": 7
     },
     "best_value": {
      "bid": 25,
-     "par_per_dollar": 1.93,
+     "par_per_dollar": 2.14,
      "player": "Jonah Coleman",
-     "points_above_replacement": 48.2,
-     "points_per_dollar": 4.22,
-     "points_started": 105.5,
+     "points_above_replacement": 53.59,
+     "points_per_dollar": 4.87,
+     "points_started": 121.7,
      "pos": "RB",
      "season": "2026",
      "week": 2,
-     "weeks_started": 6
+     "weeks_started": 7
     },
     "biggest_bust": {
      "bid": 8,
@@ -2158,27 +2158,27 @@
     "hit_rate": 0.333,
     "most_points": {
      "bid": 25,
-     "par_per_dollar": 1.93,
+     "par_per_dollar": 2.14,
      "player": "Jonah Coleman",
-     "points_above_replacement": 48.2,
-     "points_per_dollar": 4.22,
-     "points_started": 105.5,
+     "points_above_replacement": 53.59,
+     "points_per_dollar": 4.87,
+     "points_started": 121.7,
      "pos": "RB",
      "season": "2026",
      "week": 2,
-     "weeks_started": 6
+     "weeks_started": 7
     },
     "paid_claims": 6,
-    "par_per_dollar": 0.84,
-    "points_above_replacement": 45.97,
-    "points_from_free_claims": 93.1,
-    "points_from_paid_claims": 112.7,
-    "points_per_dollar": 2.05,
+    "par_per_dollar": 0.94,
+    "points_above_replacement": 51.6,
+    "points_from_free_claims": 116.5,
+    "points_from_paid_claims": 128.9,
+    "points_per_dollar": 2.34,
     "worst_par_claim": {
      "bid": 15,
-     "par_per_dollar": -0.15,
+     "par_per_dollar": -0.13,
      "player": "Keon Coleman",
-     "points_above_replacement": -2.23,
+     "points_above_replacement": -1.99,
      "points_per_dollar": 0.48,
      "points_started": 7.2,
      "pos": "WR",
@@ -2197,14 +2197,14 @@
    "made_playoffs": false,
    "playoff_result": null,
    "postseason": {
-    "avg_points_against": null,
-    "avg_points_for": null,
-    "games": 0,
-    "losses": 0,
-    "points_against": 0.0,
-    "points_for": 0.0,
+    "avg_points_against": 126.48,
+    "avg_points_for": 93.4,
+    "games": 1,
+    "losses": 1,
+    "points_against": 126.48,
+    "points_for": 93.4,
     "ties": 0,
-    "win_pct": null,
+    "win_pct": 0.0,
     "wins": 0
    },
    "regular_season": {

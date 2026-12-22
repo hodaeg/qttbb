@@ -10,14 +10,14 @@
   "championships": 2,
   "division_titles": 4,
   "perfect_seasons": 0,
-  "playoff_appearances": 6,
+  "playoff_appearances": 7,
   "playoff_record": {
-   "losses": 4,
+   "losses": 5,
    "ties": 0,
    "wins": 6
   },
   "record": {
-   "losses": 91,
+   "losses": 92,
    "ties": 0,
    "wins": 90
   },
@@ -28,7 +28,7 @@
    15,
    -15
   ],
-  "win_pct": 0.4972
+  "win_pct": 0.4945
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -50,12 +50,12 @@
  "current_team_name": "Amazing Fantasy #15",
  "display_name": "JSusee",
  "efficiency": {
-  "efficiency": 0.8978,
+  "efficiency": 0.898,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 14946.76,
-  "points": 13419.42,
-  "points_left_on_bench": 1527.34,
-  "weeks": 125
+  "optimal_points": 15044.16,
+  "points": 13509.02,
+  "points_left_on_bench": 1535.14,
+  "weeks": 126
  },
  "faab_and_transactions": {
   "adds": 218,
@@ -118,15 +118,15 @@
    "weeks_started": 6
   },
   "biggest_bust": {
-   "bid": 85,
+   "bid": 10,
    "par_per_dollar": 0.0,
-   "player": "Sean Tucker",
+   "player": "David Montgomery",
    "points_above_replacement": 0.0,
    "points_per_dollar": 0.0,
    "points_started": 0.0,
    "pos": "RB",
-   "season": "2026",
-   "week": 14,
+   "season": "2019",
+   "week": 16,
    "weeks_started": 0
   },
   "by_season": {
@@ -567,84 +567,73 @@
    "2026": {
     "best_par_claim": {
      "bid": 85,
-     "par_per_dollar": 0.0,
+     "par_per_dollar": 0.14,
      "player": "Sean Tucker",
-     "points_above_replacement": 0.0,
-     "points_per_dollar": 0.0,
-     "points_started": 0.0,
+     "points_above_replacement": 11.57,
+     "points_per_dollar": 0.25,
+     "points_started": 21.3,
      "pos": "RB",
      "season": "2026",
      "week": 14,
-     "weeks_started": 0
+     "weeks_started": 1
     },
     "best_value": {
      "bid": 85,
-     "par_per_dollar": 0.0,
+     "par_per_dollar": 0.14,
      "player": "Sean Tucker",
-     "points_above_replacement": 0.0,
-     "points_per_dollar": 0.0,
-     "points_started": 0.0,
+     "points_above_replacement": 11.57,
+     "points_per_dollar": 0.25,
+     "points_started": 21.3,
      "pos": "RB",
      "season": "2026",
      "week": 14,
-     "weeks_started": 0
+     "weeks_started": 1
     },
-    "biggest_bust": {
-     "bid": 85,
-     "par_per_dollar": 0.0,
-     "player": "Sean Tucker",
-     "points_above_replacement": 0.0,
-     "points_per_dollar": 0.0,
-     "points_started": 0.0,
-     "pos": "RB",
-     "season": "2026",
-     "week": 14,
-     "weeks_started": 0
-    },
-    "claims_benched_only": 1,
+    "biggest_bust": null,
+    "claims_benched_only": 0,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 85,
     "free_claims": 5,
-    "hit_rate": 0.0,
+    "hit_rate": 1.0,
     "most_points": {
      "bid": 85,
-     "par_per_dollar": 0.0,
+     "par_per_dollar": 0.14,
      "player": "Sean Tucker",
-     "points_above_replacement": 0.0,
-     "points_per_dollar": 0.0,
-     "points_started": 0.0,
+     "points_above_replacement": 11.57,
+     "points_per_dollar": 0.25,
+     "points_started": 21.3,
      "pos": "RB",
      "season": "2026",
      "week": 14,
-     "weeks_started": 0
+     "weeks_started": 1
     },
     "paid_claims": 1,
-    "par_per_dollar": 0.0,
-    "points_above_replacement": 0.0,
-    "points_from_free_claims": 179.3,
-    "points_from_paid_claims": 0.0,
-    "points_per_dollar": 0.0,
+    "par_per_dollar": 0.14,
+    "points_above_replacement": 11.57,
+    "points_from_free_claims": 188.2,
+    "points_from_paid_claims": 21.3,
+    "points_per_dollar": 0.25,
     "worst_par_claim": {
      "bid": 85,
-     "par_per_dollar": 0.0,
+     "par_per_dollar": 0.14,
      "player": "Sean Tucker",
-     "points_above_replacement": 0.0,
-     "points_per_dollar": 0.0,
-     "points_started": 0.0,
+     "points_above_replacement": 11.57,
+     "points_per_dollar": 0.25,
+     "points_started": 21.3,
      "pos": "RB",
      "season": "2026",
      "week": 14,
-     "weeks_started": 0
+     "weeks_started": 1
     }
    }
   },
-  "claims_benched_only": 19,
+  "claims_benched_only": 18,
   "claims_dropped_before_playing": 1,
   "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
   "dollars_spent": 530,
   "free_claims": 32,
-  "hit_rate": 0.683,
-  "league_points_per_dollar": 2.42,
+  "hit_rate": 0.698,
+  "league_points_per_dollar": 2.44,
   "most_points": {
    "bid": 6,
    "par_per_dollar": 8.61,
@@ -659,12 +648,12 @@
   },
   "name": "Bang for Buck",
   "paid_claims": 63,
-  "par_per_dollar": 0.26,
-  "par_rank": 3,
-  "points_above_replacement": 139.41,
-  "points_from_free_claims": 796.88,
-  "points_from_paid_claims": 1077.98,
-  "points_per_dollar": 2.03,
+  "par_per_dollar": 0.28,
+  "par_rank": 2,
+  "points_above_replacement": 150.98,
+  "points_from_free_claims": 805.78,
+  "points_from_paid_claims": 1099.28,
+  "points_per_dollar": 2.07,
   "rank": 8,
   "worst_par_claim": {
    "bid": 12,
@@ -720,10 +709,10 @@
     "wins": 7
    },
    "471345530597797888": {
-    "games": 11,
-    "losses": 6,
-    "points_against": 1129.72,
-    "points_for": 1120.4,
+    "games": 12,
+    "losses": 7,
+    "points_against": 1242.1,
+    "points_for": 1210.0,
     "protected_rivalry": null,
     "ties": 0,
     "wins": 5
@@ -819,14 +808,14 @@
     "championships": 0,
     "division_titles": 0,
     "perfect_seasons": 0,
-    "playoff_appearances": 0,
+    "playoff_appearances": 1,
     "playoff_record": {
-     "losses": 0,
+     "losses": 1,
      "ties": 0,
      "wins": 0
     },
     "record": {
-     "losses": 7,
+     "losses": 8,
      "ties": 0,
      "wins": 7
     },
@@ -867,23 +856,23 @@
    "championships": 200,
    "division_titles": 60,
    "perfect_seasons": 0,
-   "playoff_appearances": 30,
+   "playoff_appearances": 35,
    "playoff_wins": 60,
    "record_bonus": 0,
    "sackos": -80,
    "scoring_bonuses": 15
   },
-  "points": 280,
+  "points": 285,
   "points_ahead_of_next_rank_down": {
    "first_name": "Levi",
    "owner_id": "383681356686950400",
    "points": 30
   },
-  "points_since_snapshot": 0,
+  "points_since_snapshot": 5,
   "points_to_next_rank_up": {
    "first_name": "Kyle",
    "owner_id": "471359444949659648",
-   "points": 225
+   "points": 220
   },
   "published_points": 280,
   "published_rank_change": 0,
@@ -996,12 +985,12 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "7-7",
+     "counted_record": "7-8",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
-     "legacy_points_from_events": 0,
-     "playoff_appearance": false,
+     "legacy_points_from_events": 5,
+     "playoff_appearance": true,
      "playoff_wins": 0,
      "sacko": false,
      "season_complete": false
@@ -1021,14 +1010,14 @@
   "asterisk": "*",
   "note": "2019 and later only; the legacy-inclusive all-time record is in `all_time`. Postseason includes every playoff-week game (consolation and third-place included). Points come from the weekly matchups (commissioner-adjusted where set). Sleeper's own season standings totals differ slightly in a few seasons; each season object carries sleeper_standings_reported for comparison. Win-loss records match Sleeper exactly.",
   "postseason": {
-   "avg_points_against": 101.61,
-   "avg_points_for": 109.16,
-   "games": 15,
-   "losses": 4,
-   "points_against": 1524.18,
-   "points_for": 1637.34,
+   "avg_points_against": 102.28,
+   "avg_points_for": 107.93,
+   "games": 16,
+   "losses": 5,
+   "points_against": 1636.56,
+   "points_for": 1726.94,
    "ties": 0,
-   "win_pct": 0.7333,
+   "win_pct": 0.6875,
    "wins": 11
   },
   "regular_season": {
@@ -1043,14 +1032,14 @@
    "wins": 57
   },
   "total": {
-   "avg_points_against": 104.26,
-   "avg_points_for": 107.36,
-   "games": 125,
-   "losses": 57,
-   "points_against": 13032.92,
-   "points_for": 13419.42,
+   "avg_points_against": 104.33,
+   "avg_points_for": 107.21,
+   "games": 126,
+   "losses": 58,
+   "points_against": 13145.3,
+   "points_for": 13509.02,
    "ties": 0,
-   "win_pct": 0.544,
+   "win_pct": 0.5397,
    "wins": 68
   }
  },
@@ -1949,7 +1938,7 @@
   "2026": {
    "complete": false,
    "division": "Hodag\u2019s Harem",
-   "efficiency": 0.8498,
+   "efficiency": 0.8535,
    "faab": {
     "adds": 15,
     "budget": 100,
@@ -1970,74 +1959,63 @@
    "faab_efficiency": {
     "best_par_claim": {
      "bid": 85,
-     "par_per_dollar": 0.0,
+     "par_per_dollar": 0.14,
      "player": "Sean Tucker",
-     "points_above_replacement": 0.0,
-     "points_per_dollar": 0.0,
-     "points_started": 0.0,
+     "points_above_replacement": 11.57,
+     "points_per_dollar": 0.25,
+     "points_started": 21.3,
      "pos": "RB",
      "season": "2026",
      "week": 14,
-     "weeks_started": 0
+     "weeks_started": 1
     },
     "best_value": {
      "bid": 85,
-     "par_per_dollar": 0.0,
+     "par_per_dollar": 0.14,
      "player": "Sean Tucker",
-     "points_above_replacement": 0.0,
-     "points_per_dollar": 0.0,
-     "points_started": 0.0,
+     "points_above_replacement": 11.57,
+     "points_per_dollar": 0.25,
+     "points_started": 21.3,
      "pos": "RB",
      "season": "2026",
      "week": 14,
-     "weeks_started": 0
+     "weeks_started": 1
     },
-    "biggest_bust": {
-     "bid": 85,
-     "par_per_dollar": 0.0,
-     "player": "Sean Tucker",
-     "points_above_replacement": 0.0,
-     "points_per_dollar": 0.0,
-     "points_started": 0.0,
-     "pos": "RB",
-     "season": "2026",
-     "week": 14,
-     "weeks_started": 0
-    },
-    "claims_benched_only": 1,
+    "biggest_bust": null,
+    "claims_benched_only": 0,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 85,
     "free_claims": 5,
-    "hit_rate": 0.0,
+    "hit_rate": 1.0,
     "most_points": {
      "bid": 85,
-     "par_per_dollar": 0.0,
+     "par_per_dollar": 0.14,
      "player": "Sean Tucker",
-     "points_above_replacement": 0.0,
-     "points_per_dollar": 0.0,
-     "points_started": 0.0,
+     "points_above_replacement": 11.57,
+     "points_per_dollar": 0.25,
+     "points_started": 21.3,
      "pos": "RB",
      "season": "2026",
      "week": 14,
-     "weeks_started": 0
+     "weeks_started": 1
     },
     "paid_claims": 1,
-    "par_per_dollar": 0.0,
-    "points_above_replacement": 0.0,
-    "points_from_free_claims": 179.3,
-    "points_from_paid_claims": 0.0,
-    "points_per_dollar": 0.0,
+    "par_per_dollar": 0.14,
+    "points_above_replacement": 11.57,
+    "points_from_free_claims": 188.2,
+    "points_from_paid_claims": 21.3,
+    "points_per_dollar": 0.25,
     "worst_par_claim": {
      "bid": 85,
-     "par_per_dollar": 0.0,
+     "par_per_dollar": 0.14,
      "player": "Sean Tucker",
-     "points_above_replacement": 0.0,
-     "points_per_dollar": 0.0,
-     "points_started": 0.0,
+     "points_above_replacement": 11.57,
+     "points_per_dollar": 0.25,
+     "points_started": 21.3,
      "pos": "RB",
      "season": "2026",
      "week": 14,
-     "weeks_started": 0
+     "weeks_started": 1
     }
    },
    "final_place": null,
@@ -2050,14 +2028,14 @@
    "made_playoffs": true,
    "playoff_result": null,
    "postseason": {
-    "avg_points_against": null,
-    "avg_points_for": null,
-    "games": 0,
-    "losses": 0,
-    "points_against": 0.0,
-    "points_for": 0.0,
+    "avg_points_against": 112.38,
+    "avg_points_for": 89.6,
+    "games": 1,
+    "losses": 1,
+    "points_against": 112.38,
+    "points_for": 89.6,
     "ties": 0,
-    "win_pct": null,
+    "win_pct": 0.0,
     "wins": 0
    },
    "regular_season": {

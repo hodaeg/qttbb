@@ -9,16 +9,16 @@
   "championships": 0,
   "division_titles": 1,
   "perfect_seasons": 0,
-  "playoff_appearances": 5,
+  "playoff_appearances": 6,
   "playoff_record": {
    "losses": 5,
    "ties": 0,
-   "wins": 1
+   "wins": 2
   },
   "record": {
    "losses": 75,
    "ties": 0,
-   "wins": 77
+   "wins": 78
   },
   "sackos": 1,
   "scope": "ESPN era + Sleeper era (published through 2025, plus Sleeper since)",
@@ -27,7 +27,7 @@
    -15,
    -15
   ],
-  "win_pct": 0.5066
+  "win_pct": 0.5098
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -49,12 +49,12 @@
  "current_team_name": "Angry Beavers",
  "display_name": "Gingivitis",
  "efficiency": {
-  "efficiency": 0.8874,
+  "efficiency": 0.8871,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 14396.08,
-  "points": 12774.82,
-  "points_left_on_bench": 1621.26,
-  "weeks": 127
+  "optimal_points": 14526.56,
+  "points": 12887.2,
+  "points_left_on_bench": 1639.36,
+  "weeks": 128
  },
  "faab_and_transactions": {
   "adds": 248,
@@ -635,21 +635,21 @@
    "2026": {
     "best_par_claim": {
      "bid": 6,
-     "par_per_dollar": 1.63,
-     "player": "Patrick Mahomes",
-     "points_above_replacement": 9.76,
-     "points_per_dollar": 17.86,
-     "points_started": 107.14,
-     "pos": "QB",
+     "par_per_dollar": 2.57,
+     "player": "Pat Bryant",
+     "points_above_replacement": 15.42,
+     "points_per_dollar": 5.63,
+     "points_started": 33.8,
+     "pos": "WR",
      "season": "2026",
-     "week": 8,
-     "weeks_started": 6
+     "week": 13,
+     "weeks_started": 2
     },
     "best_value": {
      "bid": 6,
-     "par_per_dollar": 1.63,
+     "par_per_dollar": 1.51,
      "player": "Patrick Mahomes",
-     "points_above_replacement": 9.76,
+     "points_above_replacement": 9.04,
      "points_per_dollar": 17.86,
      "points_started": 107.14,
      "pos": "QB",
@@ -676,9 +676,9 @@
     "hit_rate": 0.6,
     "most_points": {
      "bid": 6,
-     "par_per_dollar": 1.63,
+     "par_per_dollar": 1.51,
      "player": "Patrick Mahomes",
-     "points_above_replacement": 9.76,
+     "points_above_replacement": 9.04,
      "points_per_dollar": 17.86,
      "points_started": 107.14,
      "pos": "QB",
@@ -687,16 +687,16 @@
      "weeks_started": 6
     },
     "paid_claims": 20,
-    "par_per_dollar": 0.24,
-    "points_above_replacement": 20.12,
-    "points_from_free_claims": 36.58,
-    "points_from_paid_claims": 341.04,
-    "points_per_dollar": 4.11,
+    "par_per_dollar": 0.27,
+    "points_above_replacement": 22.52,
+    "points_from_free_claims": 55.36,
+    "points_from_paid_claims": 358.94,
+    "points_per_dollar": 4.32,
     "worst_par_claim": {
      "bid": 4,
-     "par_per_dollar": -2.79,
+     "par_per_dollar": -3.01,
      "player": "Chig Okonkwo",
-     "points_above_replacement": -11.18,
+     "points_above_replacement": -12.05,
      "points_per_dollar": 2.42,
      "points_started": 9.7,
      "pos": "TE",
@@ -712,7 +712,7 @@
   "dollars_spent": 687,
   "free_claims": 33,
   "hit_rate": 0.697,
-  "league_points_per_dollar": 2.42,
+  "league_points_per_dollar": 2.44,
   "most_points": {
    "bid": 5,
    "par_per_dollar": 2.79,
@@ -729,11 +729,11 @@
   "paid_claims": 109,
   "par_per_dollar": 0.17,
   "par_rank": 5,
-  "points_above_replacement": 115.16,
-  "points_from_free_claims": 228.12,
-  "points_from_paid_claims": 2424.72,
-  "points_per_dollar": 3.53,
-  "rank": 2,
+  "points_above_replacement": 117.56,
+  "points_from_free_claims": 246.9,
+  "points_from_paid_claims": 2442.62,
+  "points_per_dollar": 3.56,
+  "rank": 1,
   "worst_par_claim": {
    "bid": 11,
    "par_per_dollar": -1.58,
@@ -779,13 +779,13 @@
     "wins": 7
    },
    "471074114505797632": {
-    "games": 11,
+    "games": 12,
     "losses": 5,
-    "points_against": 1120.4,
-    "points_for": 1129.72,
+    "points_against": 1210.0,
+    "points_for": 1242.1,
     "protected_rivalry": null,
     "ties": 0,
-    "wins": 6
+    "wins": 7
    },
    "471083964757438464": {
     "games": 12,
@@ -887,16 +887,16 @@
     "championships": 0,
     "division_titles": 0,
     "perfect_seasons": 0,
-    "playoff_appearances": 0,
+    "playoff_appearances": 1,
     "playoff_record": {
      "losses": 0,
      "ties": 0,
-     "wins": 0
+     "wins": 1
     },
     "record": {
      "losses": 7,
      "ties": 0,
-     "wins": 7
+     "wins": 8
     },
     "sackos": 0,
     "scoring_bonuses": []
@@ -936,23 +936,23 @@
    "championships": 0,
    "division_titles": 15,
    "perfect_seasons": 0,
-   "playoff_appearances": 25,
-   "playoff_wins": 10,
+   "playoff_appearances": 30,
+   "playoff_wins": 20,
    "record_bonus": 0,
    "sackos": -80,
    "scoring_bonuses": -45
   },
-  "points": -65,
+  "points": -50,
   "points_ahead_of_next_rank_down": {
    "first_name": "Zaid",
    "owner_id": "471359672478068736",
-   "points": 130
+   "points": 140
   },
-  "points_since_snapshot": 0,
+  "points_since_snapshot": 15,
   "points_to_next_rank_up": {
    "first_name": "Jon",
    "owner_id": "471083964757438464",
-   "points": 35
+   "points": 20
   },
   "published_points": -65,
   "published_rank_change": 1,
@@ -1065,13 +1065,13 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "7-7",
+     "counted_record": "8-7",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
-     "legacy_points_from_events": 0,
-     "playoff_appearance": false,
-     "playoff_wins": 0,
+     "legacy_points_from_events": 15,
+     "playoff_appearance": true,
+     "playoff_wins": 1,
      "sacko": false,
      "season_complete": false
     }
@@ -1090,15 +1090,15 @@
   "asterisk": "*",
   "note": "2019 and later only; the legacy-inclusive all-time record is in `all_time`. Postseason includes every playoff-week game (consolation and third-place included). Points come from the weekly matchups (commissioner-adjusted where set). Sleeper's own season standings totals differ slightly in a few seasons; each season object carries sleeper_standings_reported for comparison. Win-loss records match Sleeper exactly.",
   "postseason": {
-   "avg_points_against": 113.72,
-   "avg_points_for": 106.43,
-   "games": 17,
+   "avg_points_against": 112.38,
+   "avg_points_for": 106.76,
+   "games": 18,
    "losses": 11,
-   "points_against": 1933.24,
-   "points_for": 1809.26,
+   "points_against": 2022.84,
+   "points_for": 1921.64,
    "ties": 0,
-   "win_pct": 0.3529,
-   "wins": 6
+   "win_pct": 0.3889,
+   "wins": 7
   },
   "regular_season": {
    "avg_points_against": 98.22,
@@ -1112,15 +1112,15 @@
    "wins": 54
   },
   "total": {
-   "avg_points_against": 100.29,
-   "avg_points_for": 100.59,
-   "games": 127,
+   "avg_points_against": 100.21,
+   "avg_points_for": 100.68,
+   "games": 128,
    "losses": 67,
-   "points_against": 12737.16,
-   "points_for": 12774.82,
+   "points_against": 12826.76,
+   "points_for": 12887.2,
    "ties": 0,
-   "win_pct": 0.4724,
-   "wins": 60
+   "win_pct": 0.4766,
+   "wins": 61
   }
  },
  "scoring": {
@@ -2084,7 +2084,7 @@
   "2026": {
    "complete": false,
    "division": "Hodag\u2019s Harem",
-   "efficiency": 0.9268,
+   "efficiency": 0.922,
    "faab": {
     "adds": 42,
     "budget": 100,
@@ -2105,21 +2105,21 @@
    "faab_efficiency": {
     "best_par_claim": {
      "bid": 6,
-     "par_per_dollar": 1.63,
-     "player": "Patrick Mahomes",
-     "points_above_replacement": 9.76,
-     "points_per_dollar": 17.86,
-     "points_started": 107.14,
-     "pos": "QB",
+     "par_per_dollar": 2.57,
+     "player": "Pat Bryant",
+     "points_above_replacement": 15.42,
+     "points_per_dollar": 5.63,
+     "points_started": 33.8,
+     "pos": "WR",
      "season": "2026",
-     "week": 8,
-     "weeks_started": 6
+     "week": 13,
+     "weeks_started": 2
     },
     "best_value": {
      "bid": 6,
-     "par_per_dollar": 1.63,
+     "par_per_dollar": 1.51,
      "player": "Patrick Mahomes",
-     "points_above_replacement": 9.76,
+     "points_above_replacement": 9.04,
      "points_per_dollar": 17.86,
      "points_started": 107.14,
      "pos": "QB",
@@ -2146,9 +2146,9 @@
     "hit_rate": 0.6,
     "most_points": {
      "bid": 6,
-     "par_per_dollar": 1.63,
+     "par_per_dollar": 1.51,
      "player": "Patrick Mahomes",
-     "points_above_replacement": 9.76,
+     "points_above_replacement": 9.04,
      "points_per_dollar": 17.86,
      "points_started": 107.14,
      "pos": "QB",
@@ -2157,16 +2157,16 @@
      "weeks_started": 6
     },
     "paid_claims": 20,
-    "par_per_dollar": 0.24,
-    "points_above_replacement": 20.12,
-    "points_from_free_claims": 36.58,
-    "points_from_paid_claims": 341.04,
-    "points_per_dollar": 4.11,
+    "par_per_dollar": 0.27,
+    "points_above_replacement": 22.52,
+    "points_from_free_claims": 55.36,
+    "points_from_paid_claims": 358.94,
+    "points_per_dollar": 4.32,
     "worst_par_claim": {
      "bid": 4,
-     "par_per_dollar": -2.79,
+     "par_per_dollar": -3.01,
      "player": "Chig Okonkwo",
-     "points_above_replacement": -11.18,
+     "points_above_replacement": -12.05,
      "points_per_dollar": 2.42,
      "points_started": 9.7,
      "pos": "TE",
@@ -2185,15 +2185,15 @@
    "made_playoffs": true,
    "playoff_result": null,
    "postseason": {
-    "avg_points_against": null,
-    "avg_points_for": null,
-    "games": 0,
+    "avg_points_against": 89.6,
+    "avg_points_for": 112.38,
+    "games": 1,
     "losses": 0,
-    "points_against": 0.0,
-    "points_for": 0.0,
+    "points_against": 89.6,
+    "points_for": 112.38,
     "ties": 0,
-    "win_pct": null,
-    "wins": 0
+    "win_pct": 1.0,
+    "wins": 1
    },
    "regular_season": {
     "avg_points_against": 97.72,

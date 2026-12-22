@@ -6,7 +6,7 @@
   "team": "LV"
  },
  "10218": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Xavier Hutchinson",
   "pos": "WR",
   "team": "HOU"
@@ -1098,7 +1098,7 @@
   "team": null
  },
  "13968": {
-  "injury_status": null,
+  "injury_status": "IR",
   "name": "Drew Stevens",
   "pos": "K",
   "team": "WAS"
@@ -2208,7 +2208,7 @@
   "team": "WAS"
  },
  "4227": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Harrison Butker",
   "pos": "K",
   "team": "KC"
@@ -2400,7 +2400,7 @@
   "team": null
  },
  "4972": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Mason Rudolph",
   "pos": "QB",
   "team": "PIT"
@@ -3933,7 +3933,7 @@
   "injury_status": null,
   "name": "Riley Patterson",
   "pos": "K",
-  "team": null
+  "team": "WAS"
  },
  "8040": {
   "injury_status": null,
@@ -4044,7 +4044,7 @@
   "team": "BUF"
  },
  "8135": {
-  "injury_status": null,
+  "injury_status": "Doubtful",
   "name": "Treylon Burks",
   "pos": "WR",
   "team": "WAS"
@@ -4446,13 +4446,13 @@
   "team": "KC"
  },
  "9501": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "DeMario Douglas",
   "pos": "WR",
   "team": "NE"
  },
  "9502": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Tank Dell",
   "pos": "WR",
   "team": "HOU"

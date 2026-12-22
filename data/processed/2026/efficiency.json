@@ -16,28 +16,36 @@
   "weeks": 14
  },
  {
-  "efficiency": 0.9268,
-  "optimal_points": 1649.26,
+  "efficiency": 0.922,
+  "optimal_points": 1779.74,
   "owner_id": "471345530597797888",
-  "points": 1528.5,
+  "points": 1640.88,
   "roster_id": 6,
-  "weeks": 14
+  "weeks": 15
  },
  {
-  "efficiency": 0.9229,
-  "optimal_points": 1481.36,
+  "efficiency": 0.9166,
+  "optimal_points": 1580.84,
   "owner_id": "471368473092550656",
-  "points": 1367.16,
+  "points": 1448.94,
   "roster_id": 12,
-  "weeks": 14
+  "weeks": 15
  },
  {
-  "efficiency": 0.9118,
-  "optimal_points": 1664.18,
+  "efficiency": 0.9122,
+  "optimal_points": 1737.64,
   "owner_id": "79761560662589440",
-  "points": 1517.38,
+  "points": 1585.14,
   "roster_id": 4,
-  "weeks": 14
+  "weeks": 15
+ },
+ {
+  "efficiency": 0.9081,
+  "optimal_points": 2037.0,
+  "owner_id": "422102738889867264",
+  "points": 1849.9,
+  "roster_id": 7,
+  "weeks": 15
  },
  {
   "efficiency": 0.9073,
@@ -48,44 +56,36 @@
   "weeks": 14
  },
  {
-  "efficiency": 0.9065,
-  "optimal_points": 1875.56,
-  "owner_id": "422102738889867264",
-  "points": 1700.16,
-  "roster_id": 7,
-  "weeks": 14
- },
- {
-  "efficiency": 0.8997,
-  "optimal_points": 1587.52,
+  "efficiency": 0.9,
+  "optimal_points": 1719.4,
   "owner_id": "471359672478068736",
-  "points": 1428.22,
+  "points": 1547.5,
   "roster_id": 8,
-  "weeks": 14
+  "weeks": 15
  },
  {
-  "efficiency": 0.8916,
-  "optimal_points": 1523.7,
+  "efficiency": 0.8963,
+  "optimal_points": 1656.78,
   "owner_id": "471359444949659648",
-  "points": 1358.54,
+  "points": 1485.02,
   "roster_id": 10,
-  "weeks": 14
+  "weeks": 15
  },
  {
-  "efficiency": 0.8599,
-  "optimal_points": 1548.12,
+  "efficiency": 0.8548,
+  "optimal_points": 1666.68,
   "owner_id": "471360899853053952",
-  "points": 1331.2,
+  "points": 1424.6,
   "roster_id": 9,
-  "weeks": 14
+  "weeks": 15
  },
  {
-  "efficiency": 0.8498,
-  "optimal_points": 1790.62,
+  "efficiency": 0.8535,
+  "optimal_points": 1888.02,
   "owner_id": "471074114505797632",
-  "points": 1521.74,
+  "points": 1611.34,
   "roster_id": 3,
-  "weeks": 14
+  "weeks": 15
  },
  {
   "efficiency": 0.8379,

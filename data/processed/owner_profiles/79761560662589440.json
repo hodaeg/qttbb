@@ -17,7 +17,7 @@
    "wins": 3
   },
   "record": {
-   "losses": 77,
+   "losses": 78,
    "ties": 0,
    "wins": 78
   },
@@ -26,7 +26,7 @@
   "scoring_bonuses": [
    15
   ],
-  "win_pct": 0.5032
+  "win_pct": 0.5
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -48,12 +48,12 @@
  "current_team_name": "G H O S T\u2122",
  "display_name": "gabroni",
  "efficiency": {
-  "efficiency": 0.8927,
+  "efficiency": 0.8928,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 15129.66,
-  "points": 13506.34,
-  "points_left_on_bench": 1623.32,
-  "weeks": 126
+  "optimal_points": 15203.12,
+  "points": 13574.1,
+  "points_left_on_bench": 1629.02,
+  "weeks": 127
  },
  "faab_and_transactions": {
   "adds": 305,
@@ -634,21 +634,21 @@
    "2026": {
     "best_par_claim": {
      "bid": 1,
-     "par_per_dollar": 20.17,
+     "par_per_dollar": 21.22,
      "player": "Cam Ward",
-     "points_above_replacement": 20.17,
-     "points_per_dollar": 68.86,
-     "points_started": 68.86,
+     "points_above_replacement": 21.22,
+     "points_per_dollar": 86.62,
+     "points_started": 86.62,
      "pos": "QB",
      "season": "2026",
      "week": 10,
-     "weeks_started": 3
+     "weeks_started": 4
     },
     "best_value": {
      "bid": 5,
-     "par_per_dollar": 2.22,
+     "par_per_dollar": 1.96,
      "player": "Jacksonville Jaguars",
-     "points_above_replacement": 11.1,
+     "points_above_replacement": 9.8,
      "points_per_dollar": 8.6,
      "points_started": 43.0,
      "pos": "DEF",
@@ -675,27 +675,27 @@
     "hit_rate": 0.867,
     "most_points": {
      "bid": 1,
-     "par_per_dollar": 20.17,
+     "par_per_dollar": 21.22,
      "player": "Cam Ward",
-     "points_above_replacement": 20.17,
-     "points_per_dollar": 68.86,
-     "points_started": 68.86,
+     "points_above_replacement": 21.22,
+     "points_per_dollar": 86.62,
+     "points_started": 86.62,
      "pos": "QB",
      "season": "2026",
      "week": 10,
-     "weeks_started": 3
+     "weeks_started": 4
     },
     "paid_claims": 15,
-    "par_per_dollar": 0.46,
-    "points_above_replacement": 39.33,
+    "par_per_dollar": 0.39,
+    "points_above_replacement": 33.42,
     "points_from_free_claims": 0.0,
-    "points_from_paid_claims": 314.74,
-    "points_per_dollar": 3.7,
+    "points_from_paid_claims": 350.6,
+    "points_per_dollar": 4.12,
     "worst_par_claim": {
      "bid": 9,
-     "par_per_dollar": -1.02,
+     "par_per_dollar": -0.96,
      "player": "Germie Bernard",
-     "points_above_replacement": -9.16,
+     "points_above_replacement": -8.68,
      "points_per_dollar": 1.08,
      "points_started": 9.7,
      "pos": "WR",
@@ -711,7 +711,7 @@
   "dollars_spent": 680,
   "free_claims": 8,
   "hit_rate": 0.792,
-  "league_points_per_dollar": 2.42,
+  "league_points_per_dollar": 2.44,
   "most_points": {
    "bid": 12,
    "par_per_dollar": 1.48,
@@ -726,12 +726,12 @@
   },
   "name": "Bang for Buck",
   "paid_claims": 96,
-  "par_per_dollar": 0.5,
+  "par_per_dollar": 0.49,
   "par_rank": 1,
-  "points_above_replacement": 338.47,
+  "points_above_replacement": 332.56,
   "points_from_free_claims": 50.1,
-  "points_from_paid_claims": 2187.96,
-  "points_per_dollar": 3.22,
+  "points_from_paid_claims": 2223.82,
+  "points_per_dollar": 3.27,
   "rank": 3,
   "worst_par_claim": {
    "bid": 6,
@@ -841,10 +841,10 @@
     "wins": 5
    },
    "471368473092550656": {
-    "games": 11,
-    "losses": 6,
-    "points_against": 1147.48,
-    "points_for": 1210.36,
+    "games": 12,
+    "losses": 7,
+    "points_against": 1229.26,
+    "points_for": 1278.12,
     "protected_rivalry": null,
     "ties": 0,
     "wins": 5
@@ -893,7 +893,7 @@
      "wins": 0
     },
     "record": {
-     "losses": 8,
+     "losses": 9,
      "ties": 0,
      "wins": 6
     },
@@ -1062,7 +1062,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "6-8",
+     "counted_record": "6-9",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1087,14 +1087,14 @@
   "asterisk": "*",
   "note": "2019 and later only; the legacy-inclusive all-time record is in `all_time`. Postseason includes every playoff-week game (consolation and third-place included). Points come from the weekly matchups (commissioner-adjusted where set). Sleeper's own season standings totals differ slightly in a few seasons; each season object carries sleeper_standings_reported for comparison. Win-loss records match Sleeper exactly.",
   "postseason": {
-   "avg_points_against": 103.13,
-   "avg_points_for": 110.77,
-   "games": 16,
-   "losses": 7,
-   "points_against": 1650.02,
-   "points_for": 1772.28,
+   "avg_points_against": 101.87,
+   "avg_points_for": 108.24,
+   "games": 17,
+   "losses": 8,
+   "points_against": 1731.8,
+   "points_for": 1840.04,
    "ties": 0,
-   "win_pct": 0.5625,
+   "win_pct": 0.5294,
    "wins": 9
   },
   "regular_season": {
@@ -1109,14 +1109,14 @@
    "wins": 54
   },
   "total": {
-   "avg_points_against": 105.18,
-   "avg_points_for": 107.19,
-   "games": 126,
-   "losses": 63,
-   "points_against": 13252.9,
-   "points_for": 13506.34,
+   "avg_points_against": 105.0,
+   "avg_points_for": 106.88,
+   "games": 127,
+   "losses": 64,
+   "points_against": 13334.68,
+   "points_for": 13574.1,
    "ties": 0,
-   "win_pct": 0.5,
+   "win_pct": 0.4961,
    "wins": 63
   }
  },
@@ -2081,7 +2081,7 @@
   "2026": {
    "complete": false,
    "division": "The Graveyard",
-   "efficiency": 0.9118,
+   "efficiency": 0.9122,
    "faab": {
     "adds": 40,
     "budget": 100,
@@ -2102,21 +2102,21 @@
    "faab_efficiency": {
     "best_par_claim": {
      "bid": 1,
-     "par_per_dollar": 20.17,
+     "par_per_dollar": 21.22,
      "player": "Cam Ward",
-     "points_above_replacement": 20.17,
-     "points_per_dollar": 68.86,
-     "points_started": 68.86,
+     "points_above_replacement": 21.22,
+     "points_per_dollar": 86.62,
+     "points_started": 86.62,
      "pos": "QB",
      "season": "2026",
      "week": 10,
-     "weeks_started": 3
+     "weeks_started": 4
     },
     "best_value": {
      "bid": 5,
-     "par_per_dollar": 2.22,
+     "par_per_dollar": 1.96,
      "player": "Jacksonville Jaguars",
-     "points_above_replacement": 11.1,
+     "points_above_replacement": 9.8,
      "points_per_dollar": 8.6,
      "points_started": 43.0,
      "pos": "DEF",
@@ -2143,27 +2143,27 @@
     "hit_rate": 0.867,
     "most_points": {
      "bid": 1,
-     "par_per_dollar": 20.17,
+     "par_per_dollar": 21.22,
      "player": "Cam Ward",
-     "points_above_replacement": 20.17,
-     "points_per_dollar": 68.86,
-     "points_started": 68.86,
+     "points_above_replacement": 21.22,
+     "points_per_dollar": 86.62,
+     "points_started": 86.62,
      "pos": "QB",
      "season": "2026",
      "week": 10,
-     "weeks_started": 3
+     "weeks_started": 4
     },
     "paid_claims": 15,
-    "par_per_dollar": 0.46,
-    "points_above_replacement": 39.33,
+    "par_per_dollar": 0.39,
+    "points_above_replacement": 33.42,
     "points_from_free_claims": 0.0,
-    "points_from_paid_claims": 314.74,
-    "points_per_dollar": 3.7,
+    "points_from_paid_claims": 350.6,
+    "points_per_dollar": 4.12,
     "worst_par_claim": {
      "bid": 9,
-     "par_per_dollar": -1.02,
+     "par_per_dollar": -0.96,
      "player": "Germie Bernard",
-     "points_above_replacement": -9.16,
+     "points_above_replacement": -8.68,
      "points_per_dollar": 1.08,
      "points_started": 9.7,
      "pos": "WR",
@@ -2182,14 +2182,14 @@
    "made_playoffs": false,
    "playoff_result": null,
    "postseason": {
-    "avg_points_against": null,
-    "avg_points_for": null,
-    "games": 0,
-    "losses": 0,
-    "points_against": 0.0,
-    "points_for": 0.0,
+    "avg_points_against": 81.78,
+    "avg_points_for": 67.76,
+    "games": 1,
+    "losses": 1,
+    "points_against": 81.78,
+    "points_for": 67.76,
     "ties": 0,
-    "win_pct": null,
+    "win_pct": 0.0,
     "wins": 0
    },
    "regular_season": {

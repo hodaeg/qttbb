@@ -19,7 +19,7 @@
   "record": {
    "losses": 96,
    "ties": 0,
-   "wins": 82
+   "wins": 83
   },
   "sackos": 0,
   "scope": "ESPN era + Sleeper era (published through 2025, plus Sleeper since)",
@@ -27,7 +27,7 @@
    -15,
    -15
   ],
-  "win_pct": 0.4607
+  "win_pct": 0.4637
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -49,12 +49,12 @@
  "current_team_name": "Green and Bowled",
  "display_name": "therealGandB",
  "efficiency": {
-  "efficiency": 0.9041,
+  "efficiency": 0.9036,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 14696.66,
-  "points": 13287.86,
-  "points_left_on_bench": 1408.8,
-  "weeks": 126
+  "optimal_points": 14796.14,
+  "points": 13369.64,
+  "points_left_on_bench": 1426.5,
+  "weeks": 127
  },
  "faab_and_transactions": {
   "adds": 191,
@@ -624,27 +624,27 @@
    "2026": {
     "best_par_claim": {
      "bid": 17,
-     "par_per_dollar": -0.82,
+     "par_per_dollar": -1.18,
      "player": "Omar Cooper Jr.",
-     "points_above_replacement": -13.95,
-     "points_per_dollar": 1.95,
-     "points_started": 33.2,
+     "points_above_replacement": -20.04,
+     "points_per_dollar": 2.06,
+     "points_started": 35.1,
      "pos": "WR",
      "season": "2026",
      "week": 6,
-     "weeks_started": 5
+     "weeks_started": 6
     },
     "best_value": {
      "bid": 17,
-     "par_per_dollar": -0.82,
+     "par_per_dollar": -1.18,
      "player": "Omar Cooper Jr.",
-     "points_above_replacement": -13.95,
-     "points_per_dollar": 1.95,
-     "points_started": 33.2,
+     "points_above_replacement": -20.04,
+     "points_per_dollar": 2.06,
+     "points_started": 35.1,
      "pos": "WR",
      "season": "2026",
      "week": 6,
-     "weeks_started": 5
+     "weeks_started": 6
     },
     "biggest_bust": null,
     "claims_benched_only": 0,
@@ -654,33 +654,33 @@
     "hit_rate": 1.0,
     "most_points": {
      "bid": 17,
-     "par_per_dollar": -0.82,
+     "par_per_dollar": -1.18,
      "player": "Omar Cooper Jr.",
-     "points_above_replacement": -13.95,
-     "points_per_dollar": 1.95,
-     "points_started": 33.2,
+     "points_above_replacement": -20.04,
+     "points_per_dollar": 2.06,
+     "points_started": 35.1,
      "pos": "WR",
      "season": "2026",
      "week": 6,
-     "weeks_started": 5
+     "weeks_started": 6
     },
     "paid_claims": 1,
-    "par_per_dollar": -0.82,
-    "points_above_replacement": -13.95,
+    "par_per_dollar": -1.18,
+    "points_above_replacement": -20.04,
     "points_from_free_claims": 0,
-    "points_from_paid_claims": 33.2,
-    "points_per_dollar": 1.95,
+    "points_from_paid_claims": 35.1,
+    "points_per_dollar": 2.06,
     "worst_par_claim": {
      "bid": 17,
-     "par_per_dollar": -0.82,
+     "par_per_dollar": -1.18,
      "player": "Omar Cooper Jr.",
-     "points_above_replacement": -13.95,
-     "points_per_dollar": 1.95,
-     "points_started": 33.2,
+     "points_above_replacement": -20.04,
+     "points_per_dollar": 2.06,
+     "points_started": 35.1,
      "pos": "WR",
      "season": "2026",
      "week": 6,
-     "weeks_started": 5
+     "weeks_started": 6
     }
    }
   },
@@ -690,7 +690,7 @@
   "dollars_spent": 335,
   "free_claims": 19,
   "hit_rate": 0.594,
-  "league_points_per_dollar": 2.42,
+  "league_points_per_dollar": 2.44,
   "most_points": {
    "bid": 9,
    "par_per_dollar": 1.23,
@@ -705,11 +705,11 @@
   },
   "name": "Bang for Buck",
   "paid_claims": 32,
-  "par_per_dollar": -0.17,
-  "par_rank": 11,
-  "points_above_replacement": -57.32,
+  "par_per_dollar": -0.19,
+  "par_rank": 12,
+  "points_above_replacement": -63.41,
   "points_from_free_claims": 211.2,
-  "points_from_paid_claims": 428.22,
+  "points_from_paid_claims": 430.12,
   "points_per_dollar": 1.28,
   "rank": 11,
   "worst_par_claim": {
@@ -820,13 +820,13 @@
     "wins": 4
    },
    "79761560662589440": {
-    "games": 11,
+    "games": 12,
     "losses": 5,
-    "points_against": 1210.36,
-    "points_for": 1147.48,
+    "points_against": 1278.12,
+    "points_for": 1229.26,
     "protected_rivalry": null,
     "ties": 0,
-    "wins": 6
+    "wins": 7
    }
   },
   "favorite_victim_owner_id": "471359444949659648",
@@ -874,7 +874,7 @@
     "record": {
      "losses": 8,
      "ties": 0,
-     "wins": 6
+     "wins": 7
     },
     "sackos": 0,
     "scoring_bonuses": []
@@ -928,7 +928,7 @@
   "points_to_next_rank_up": {
    "first_name": "Max",
    "owner_id": "423560331814510592",
-   "points": 30
+   "points": 35
   },
   "published_points": 130,
   "published_rank_change": 3,
@@ -1041,7 +1041,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "6-8",
+     "counted_record": "7-8",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1066,15 +1066,15 @@
   "asterisk": "*",
   "note": "2019 and later only; the legacy-inclusive all-time record is in `all_time`. Postseason includes every playoff-week game (consolation and third-place included). Points come from the weekly matchups (commissioner-adjusted where set). Sleeper's own season standings totals differ slightly in a few seasons; each season object carries sleeper_standings_reported for comparison. Win-loss records match Sleeper exactly.",
   "postseason": {
-   "avg_points_against": 111.7,
-   "avg_points_for": 112.35,
-   "games": 16,
+   "avg_points_against": 109.12,
+   "avg_points_for": 110.55,
+   "games": 17,
    "losses": 8,
-   "points_against": 1787.26,
-   "points_for": 1797.56,
+   "points_against": 1855.02,
+   "points_for": 1879.34,
    "ties": 0,
-   "win_pct": 0.5,
-   "wins": 8
+   "win_pct": 0.5294,
+   "wins": 9
   },
   "regular_season": {
    "avg_points_against": 106.24,
@@ -1088,15 +1088,15 @@
    "wins": 54
   },
   "total": {
-   "avg_points_against": 106.93,
-   "avg_points_for": 105.46,
-   "games": 126,
+   "avg_points_against": 106.63,
+   "avg_points_for": 105.27,
+   "games": 127,
    "losses": 64,
-   "points_against": 13473.66,
-   "points_for": 13287.86,
+   "points_against": 13541.42,
+   "points_for": 13369.64,
    "ties": 0,
-   "win_pct": 0.4921,
-   "wins": 62
+   "win_pct": 0.4961,
+   "wins": 63
   }
  },
  "scoring": {
@@ -2049,7 +2049,7 @@
   "2026": {
    "complete": false,
    "division": "The Graveyard",
-   "efficiency": 0.9229,
+   "efficiency": 0.9166,
    "faab": {
     "adds": 17,
     "budget": 100,
@@ -2070,27 +2070,27 @@
    "faab_efficiency": {
     "best_par_claim": {
      "bid": 17,
-     "par_per_dollar": -0.82,
+     "par_per_dollar": -1.18,
      "player": "Omar Cooper Jr.",
-     "points_above_replacement": -13.95,
-     "points_per_dollar": 1.95,
-     "points_started": 33.2,
+     "points_above_replacement": -20.04,
+     "points_per_dollar": 2.06,
+     "points_started": 35.1,
      "pos": "WR",
      "season": "2026",
      "week": 6,
-     "weeks_started": 5
+     "weeks_started": 6
     },
     "best_value": {
      "bid": 17,
-     "par_per_dollar": -0.82,
+     "par_per_dollar": -1.18,
      "player": "Omar Cooper Jr.",
-     "points_above_replacement": -13.95,
-     "points_per_dollar": 1.95,
-     "points_started": 33.2,
+     "points_above_replacement": -20.04,
+     "points_per_dollar": 2.06,
+     "points_started": 35.1,
      "pos": "WR",
      "season": "2026",
      "week": 6,
-     "weeks_started": 5
+     "weeks_started": 6
     },
     "biggest_bust": null,
     "claims_benched_only": 0,
@@ -2100,33 +2100,33 @@
     "hit_rate": 1.0,
     "most_points": {
      "bid": 17,
-     "par_per_dollar": -0.82,
+     "par_per_dollar": -1.18,
      "player": "Omar Cooper Jr.",
-     "points_above_replacement": -13.95,
-     "points_per_dollar": 1.95,
-     "points_started": 33.2,
+     "points_above_replacement": -20.04,
+     "points_per_dollar": 2.06,
+     "points_started": 35.1,
      "pos": "WR",
      "season": "2026",
      "week": 6,
-     "weeks_started": 5
+     "weeks_started": 6
     },
     "paid_claims": 1,
-    "par_per_dollar": -0.82,
-    "points_above_replacement": -13.95,
+    "par_per_dollar": -1.18,
+    "points_above_replacement": -20.04,
     "points_from_free_claims": 0,
-    "points_from_paid_claims": 33.2,
-    "points_per_dollar": 1.95,
+    "points_from_paid_claims": 35.1,
+    "points_per_dollar": 2.06,
     "worst_par_claim": {
      "bid": 17,
-     "par_per_dollar": -0.82,
+     "par_per_dollar": -1.18,
      "player": "Omar Cooper Jr.",
-     "points_above_replacement": -13.95,
-     "points_per_dollar": 1.95,
-     "points_started": 33.2,
+     "points_above_replacement": -20.04,
+     "points_per_dollar": 2.06,
+     "points_started": 35.1,
      "pos": "WR",
      "season": "2026",
      "week": 6,
-     "weeks_started": 5
+     "weeks_started": 6
     }
    },
    "final_place": null,
@@ -2139,15 +2139,15 @@
    "made_playoffs": false,
    "playoff_result": null,
    "postseason": {
-    "avg_points_against": null,
-    "avg_points_for": null,
-    "games": 0,
+    "avg_points_against": 67.76,
+    "avg_points_for": 81.78,
+    "games": 1,
     "losses": 0,
-    "points_against": 0.0,
-    "points_for": 0.0,
+    "points_against": 67.76,
+    "points_for": 81.78,
     "ties": 0,
-    "win_pct": null,
-    "wins": 0
+    "win_pct": 1.0,
+    "wins": 1
    },
    "regular_season": {
     "avg_points_against": 101.82,
