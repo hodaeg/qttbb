@@ -58,7 +58,7 @@
   "weeks": 130
  },
  "faab_and_transactions": {
-  "adds": 342,
+  "adds": 343,
   "biggest_bid": {
    "amount": 45,
    "player": "Michael Carter",
@@ -66,9 +66,9 @@
    "week": 7
   },
   "budget_per_season": 100,
-  "drops": 337,
+  "drops": 338,
   "faab_taken_as_penalty": 50,
-  "free_agent_adds": 261,
+  "free_agent_adds": 262,
   "most_frequent_trade_partner": {
    "owner_id": "79761560662589440",
    "trades": 2
@@ -658,7 +658,7 @@
   "dollars_spent": 371,
   "free_claims": 41,
   "hit_rate": 0.65,
-  "league_points_per_dollar": 2.44,
+  "league_points_per_dollar": 2.42,
   "most_points": {
    "bid": 26,
    "par_per_dollar": 0.56,
@@ -1986,11 +1986,11 @@
    "division": "The Graveyard",
    "efficiency": 0.9,
    "faab": {
-    "adds": 37,
+    "adds": 38,
     "budget": 100,
-    "drops": 36,
+    "drops": 37,
     "faab_taken_as_penalty": 0,
-    "free_agent_adds": 25,
+    "free_agent_adds": 26,
     "refunded": 0,
     "remaining_unexplained": 0,
     "sleeper_reported_used": 62,
