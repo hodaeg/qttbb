@@ -438,13 +438,13 @@
   "team": "MIA"
  },
  "11646": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Jalen Coker",
   "pos": "WR",
   "team": "CAR"
  },
  "11647": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Kimani Vidal",
   "pos": "RB",
   "team": "LAC"
@@ -1302,7 +1302,7 @@
   "team": "CIN"
  },
  "1945": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Chris Boswell",
   "pos": "K",
   "team": "PIT"
@@ -1608,7 +1608,7 @@
   "team": null
  },
  "2505": {
-  "injury_status": "Doubtful",
+  "injury_status": "Out",
   "name": "Darren Waller",
   "pos": "TE",
   "team": "CAR"
@@ -1680,7 +1680,7 @@
   "team": null
  },
  "3161": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Carson Wentz",
   "pos": "QB",
   "team": "MIN"
@@ -1716,7 +1716,7 @@
   "team": "NYJ"
  },
  "3202": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Austin Hooper",
   "pos": "TE",
   "team": "ATL"
@@ -1980,7 +1980,7 @@
   "team": null
  },
  "4033": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "David Njoku",
   "pos": "TE",
   "team": "LAC"
@@ -2262,7 +2262,7 @@
   "team": null
  },
  "4351": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Tim Patrick",
   "pos": "WR",
   "team": "NYJ"
@@ -3078,7 +3078,7 @@
   "team": null
  },
  "6111": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Jake Browning",
   "pos": "QB",
   "team": "LAC"
@@ -3348,7 +3348,7 @@
   "team": "CIN"
  },
  "6803": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Brandon Aiyuk",
   "pos": "WR",
   "team": "WAS"
@@ -3630,7 +3630,7 @@
   "team": "BAL"
  },
  "7090": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Darnell Mooney",
   "pos": "WR",
   "team": "NYG"
@@ -3828,7 +3828,7 @@
   "team": null
  },
  "7600": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Pat Freiermuth",
   "pos": "TE",
   "team": "PIT"
@@ -3870,7 +3870,7 @@
   "team": "LAC"
  },
  "7611": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Rhamondre Stevenson",
   "pos": "RB",
   "team": "NE"
@@ -4230,7 +4230,7 @@
   "team": "DET"
  },
  "8207": {
-  "injury_status": "IR",
+  "injury_status": "Questionable",
   "name": "Tyler Goodson",
   "pos": "RB",
   "team": "DAL"
@@ -4242,7 +4242,7 @@
   "team": "WAS"
  },
  "8219": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Jelani Woods",
   "pos": "TE",
   "team": "NYJ"
@@ -4350,7 +4350,7 @@
   "team": null
  },
  "9224": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Chase Brown",
   "pos": "RB",
   "team": "CIN"
@@ -4374,7 +4374,7 @@
   "team": "CAR"
  },
  "9229": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Anthony Richardson Sr.",
   "pos": "QB",
   "team": "IND"

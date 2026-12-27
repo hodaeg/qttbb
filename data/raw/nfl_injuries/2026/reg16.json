@@ -488,14 +488,6 @@
   "team": "Panthers"
  },
  {
-  "game": "Questionable",
-  "injury": "Back",
-  "name": "Chris Boswell",
-  "pos": "K",
-  "practice": "Full Participation in Practice",
-  "team": "Steelers"
- },
- {
   "game": "Out",
   "injury": "Quadricep",
   "name": "Sean Murphy-Bunting",
@@ -504,19 +496,11 @@
   "team": "Steelers"
  },
  {
-  "game": "Questionable",
+  "game": "Out",
   "injury": "Knee, Hamstring",
   "name": "Pat Freiermuth",
   "pos": "TE",
   "practice": "Did Not Participate In Practice",
-  "team": "Steelers"
- },
- {
-  "game": "Questionable",
-  "injury": "Ribs",
-  "name": "Nick Herbig",
-  "pos": "LB",
-  "practice": "Full Participation in Practice",
   "team": "Steelers"
  },
  {
@@ -632,14 +616,6 @@
   "team": "Browns"
  },
  {
-  "game": "Questionable",
-  "injury": "Concussion",
-  "name": "Quincy Williams",
-  "pos": "LB",
-  "practice": "Limited Participation in Practice",
-  "team": "Browns"
- },
- {
   "game": "Out",
   "injury": "Foot",
   "name": "Mike Green",
@@ -653,6 +629,14 @@
   "name": "Kyle Hamilton",
   "pos": "S",
   "practice": "Limited Participation in Practice",
+  "team": "Ravens"
+ },
+ {
+  "game": "Out",
+  "injury": "Back",
+  "name": "Jaylinn Hawkins",
+  "pos": "S",
+  "practice": "Full Participation in Practice",
   "team": "Ravens"
  },
  {
@@ -712,6 +696,14 @@
   "team": "Patriots"
  },
  {
+  "game": "Questionable",
+  "injury": "Illness",
+  "name": "Christian Gonzalez",
+  "pos": "CB",
+  "practice": "",
+  "team": "Patriots"
+ },
+ {
   "game": "Out",
   "injury": "Illness",
   "name": "TreVeyon Henderson",
@@ -760,7 +752,7 @@
   "team": "Jets"
  },
  {
-  "game": "Questionable",
+  "game": "Doubtful",
   "injury": "Knee",
   "name": "Dylan Parham",
   "pos": "G",
@@ -821,6 +813,14 @@
   "name": "Barion Brown",
   "pos": "WR",
   "practice": "Did Not Participate In Practice",
+  "team": "Saints"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Illness",
+  "name": "Vernon Broughton",
+  "pos": "DT",
+  "practice": "",
   "team": "Saints"
  },
  {
@@ -1126,5 +1126,101 @@
   "pos": "DE",
   "practice": "Limited Participation in Practice",
   "team": "Cowboys"
+ },
+ {
+  "game": "Out",
+  "injury": "Shoulder",
+  "name": "Paulson Adebo",
+  "pos": "CB",
+  "practice": "Did Not Participate In Practice",
+  "team": "Giants"
+ },
+ {
+  "game": "Out",
+  "injury": "Concussion",
+  "name": "Deonte Banks",
+  "pos": "CB",
+  "practice": "Did Not Participate In Practice",
+  "team": "Giants"
+ },
+ {
+  "game": "Out",
+  "injury": "Knee",
+  "name": "Darnell Mooney",
+  "pos": "WR",
+  "practice": "Limited Participation in Practice",
+  "team": "Giants"
+ },
+ {
+  "game": "Out",
+  "injury": "Knee",
+  "name": "Jon Runyan",
+  "pos": "G",
+  "practice": "Did Not Participate In Practice",
+  "team": "Giants"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Knee",
+  "name": "Devin Cochran",
+  "pos": "T",
+  "practice": "Limited Participation in Practice",
+  "team": "Lions"
+ },
+ {
+  "game": "Out",
+  "injury": "Ankle",
+  "name": "Thomas Harper",
+  "pos": "S",
+  "practice": "Did Not Participate In Practice",
+  "team": "Lions"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Shoulder",
+  "name": "Tyler Lacy",
+  "pos": "DE",
+  "practice": "Limited Participation in Practice",
+  "team": "Lions"
+ },
+ {
+  "game": "Out",
+  "injury": "Achilles",
+  "name": "Giovanni Manu",
+  "pos": "T",
+  "practice": "Full Participation in Practice",
+  "team": "Lions"
+ },
+ {
+  "game": "Out",
+  "injury": "Knee",
+  "name": "Blake Miller",
+  "pos": "T",
+  "practice": "Did Not Participate In Practice",
+  "team": "Lions"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Illness",
+  "name": "Trevor Nowaske",
+  "pos": "LB",
+  "practice": "Did Not Participate In Practice",
+  "team": "Lions"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Ankle",
+  "name": "Isiah Pacheco",
+  "pos": "RB",
+  "practice": "Limited Participation in Practice",
+  "team": "Lions"
+ },
+ {
+  "game": "Questionable",
+  "injury": "Ribs",
+  "name": "Amon-Ra St. Brown",
+  "pos": "WR",
+  "practice": "Limited Participation in Practice",
+  "team": "Lions"
  }
 ]
