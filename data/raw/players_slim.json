@@ -108,7 +108,7 @@
   "team": "DET"
  },
  "10871": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Luke Schoonmaker",
   "pos": "TE",
   "team": "DAL"
@@ -402,7 +402,7 @@
   "team": "PIT"
  },
  "11631": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Brian Thomas Jr.",
   "pos": "WR",
   "team": "JAX"
@@ -774,7 +774,7 @@
   "team": "NE"
  },
  "12530": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Travis Hunter",
   "pos": "DB",
   "team": "JAX"
@@ -960,7 +960,7 @@
   "team": "WAS"
  },
  "13305": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Mike Washington Jr.",
   "pos": "RB",
   "team": "LV"
@@ -1002,7 +1002,7 @@
   "team": "DEN"
  },
  "13346": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Denzel Boston",
   "pos": "WR",
   "team": "CLE"
@@ -1014,7 +1014,7 @@
   "team": "PHI"
  },
  "13394": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Josh Cameron",
   "pos": "WR",
   "team": "JAX"
@@ -1080,7 +1080,7 @@
   "team": "ARI"
  },
  "1373": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Geno Smith",
   "pos": "QB",
   "team": "NYJ"
@@ -2226,7 +2226,7 @@
   "team": "WAS"
  },
  "4227": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Harrison Butker",
   "pos": "K",
   "team": "KC"
@@ -2478,7 +2478,7 @@
   "team": null
  },
  "4995": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Ian Thomas",
   "pos": "TE",
   "team": "LV"
@@ -3306,7 +3306,7 @@
   "team": "CLE"
  },
  "6786": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "CeeDee Lamb",
   "pos": "WR",
   "team": "DAL"
@@ -3609,7 +3609,7 @@
   "injury_status": null,
   "name": "Jauan Jennings",
   "pos": "WR",
-  "team": null
+  "team": "WAS"
  },
  "7062": {
   "injury_status": null,
@@ -4110,7 +4110,7 @@
   "team": "NO"
  },
  "8146": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Garrett Wilson",
   "pos": "WR",
   "team": "NYJ"
@@ -4170,7 +4170,7 @@
   "team": "CAR"
  },
  "8161": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Malik Willis",
   "pos": "QB",
   "team": "MIA"
@@ -4230,7 +4230,7 @@
   "team": "DET"
  },
  "8207": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Tyler Goodson",
   "pos": "RB",
   "team": "DAL"
