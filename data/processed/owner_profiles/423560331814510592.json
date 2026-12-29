@@ -12,12 +12,12 @@
   "perfect_seasons": 0,
   "playoff_appearances": 7,
   "playoff_record": {
-   "losses": 4,
+   "losses": 5,
    "ties": 1,
    "wins": 6
   },
   "record": {
-   "losses": 102,
+   "losses": 103,
    "ties": 1,
    "wins": 106
   },
@@ -26,7 +26,7 @@
   "scoring_bonuses": [
    -15
   ],
-  "win_pct": 0.5096
+  "win_pct": 0.5071
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -48,12 +48,12 @@
  "current_team_name": "Gotham Rogues",
  "display_name": "MrSeeYou",
  "efficiency": {
-  "efficiency": 0.9032,
+  "efficiency": 0.9036,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 13986.34,
-  "points": 12632.48,
-  "points_left_on_bench": 1353.86,
-  "weeks": 125
+  "optimal_points": 14107.08,
+  "points": 12747.12,
+  "points_left_on_bench": 1359.96,
+  "weeks": 126
  },
  "faab_and_transactions": {
   "adds": 251,
@@ -645,27 +645,27 @@
    "2026": {
     "best_par_claim": {
      "bid": 6,
-     "par_per_dollar": 3.38,
+     "par_per_dollar": 3.58,
      "player": "T.J. Hockenson",
-     "points_above_replacement": 20.25,
-     "points_per_dollar": 11.83,
-     "points_started": 71.0,
+     "points_above_replacement": 21.48,
+     "points_per_dollar": 12.9,
+     "points_started": 77.4,
      "pos": "TE",
      "season": "2026",
      "week": 4,
-     "weeks_started": 7
+     "weeks_started": 8
     },
     "best_value": {
      "bid": 6,
-     "par_per_dollar": 3.38,
+     "par_per_dollar": 3.58,
      "player": "T.J. Hockenson",
-     "points_above_replacement": 20.25,
-     "points_per_dollar": 11.83,
-     "points_started": 71.0,
+     "points_above_replacement": 21.48,
+     "points_per_dollar": 12.9,
+     "points_started": 77.4,
      "pos": "TE",
      "season": "2026",
      "week": 4,
-     "weeks_started": 7
+     "weeks_started": 8
     },
     "biggest_bust": {
      "bid": 17,
@@ -679,34 +679,34 @@
      "week": 1,
      "weeks_started": 0
     },
-    "claims_benched_only": 4,
+    "claims_benched_only": 3,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 59,
     "free_claims": 2,
-    "hit_rate": 0.6,
+    "hit_rate": 0.7,
     "most_points": {
      "bid": 6,
-     "par_per_dollar": 3.38,
+     "par_per_dollar": 3.58,
      "player": "T.J. Hockenson",
-     "points_above_replacement": 20.25,
-     "points_per_dollar": 11.83,
-     "points_started": 71.0,
+     "points_above_replacement": 21.48,
+     "points_per_dollar": 12.9,
+     "points_started": 77.4,
      "pos": "TE",
      "season": "2026",
      "week": 4,
-     "weeks_started": 7
+     "weeks_started": 8
     },
     "paid_claims": 10,
-    "par_per_dollar": -0.16,
-    "points_above_replacement": -9.44,
+    "par_per_dollar": -0.21,
+    "points_above_replacement": -12.67,
     "points_from_free_claims": 64.0,
-    "points_from_paid_claims": 115.2,
-    "points_per_dollar": 1.95,
+    "points_from_paid_claims": 124.6,
+    "points_per_dollar": 2.11,
     "worst_par_claim": {
      "bid": 12,
-     "par_per_dollar": -1.18,
+     "par_per_dollar": -1.19,
      "player": "Corey Kiner",
-     "points_above_replacement": -14.16,
+     "points_above_replacement": -14.24,
      "points_per_dollar": 0.44,
      "points_started": 5.3,
      "pos": "RB",
@@ -716,13 +716,13 @@
     }
    }
   },
-  "claims_benched_only": 21,
+  "claims_benched_only": 20,
   "claims_dropped_before_playing": 10,
   "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
   "dollars_spent": 644,
   "free_claims": 22,
-  "hit_rate": 0.622,
-  "league_points_per_dollar": 2.42,
+  "hit_rate": 0.634,
+  "league_points_per_dollar": 2.45,
   "most_points": {
    "bid": 7,
    "par_per_dollar": 8.37,
@@ -738,11 +738,11 @@
   "name": "Bang for Buck",
   "paid_claims": 82,
   "par_per_dollar": -0.18,
-  "par_rank": 11,
-  "points_above_replacement": -115.03,
+  "par_rank": 12,
+  "points_above_replacement": -118.26,
   "points_from_free_claims": 473.6,
-  "points_from_paid_claims": 1593.12,
-  "points_per_dollar": 2.47,
+  "points_from_paid_claims": 1602.52,
+  "points_per_dollar": 2.49,
   "rank": 5,
   "worst_par_claim": {
    "bid": 4,
@@ -798,10 +798,10 @@
     "wins": 8
    },
    "471345530597797888": {
-    "games": 13,
-    "losses": 7,
-    "points_against": 1247.44,
-    "points_for": 1191.22,
+    "games": 14,
+    "losses": 8,
+    "points_against": 1396.98,
+    "points_for": 1305.86,
     "protected_rivalry": null,
     "ties": 0,
     "wins": 6
@@ -899,12 +899,12 @@
     "perfect_seasons": 0,
     "playoff_appearances": 1,
     "playoff_record": {
-     "losses": 0,
+     "losses": 1,
      "ties": 0,
      "wins": 0
     },
     "record": {
-     "losses": 4,
+     "losses": 5,
      "ties": 0,
      "wins": 10
     },
@@ -1071,7 +1071,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "10-4",
+     "counted_record": "10-5",
      "division_title": true,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1096,14 +1096,14 @@
   "asterisk": "*",
   "note": "2019 and later only; the legacy-inclusive all-time record is in `all_time`. Postseason includes every playoff-week game (consolation and third-place included). Points come from the weekly matchups (commissioner-adjusted where set). Sleeper's own season standings totals differ slightly in a few seasons; each season object carries sleeper_standings_reported for comparison. Win-loss records match Sleeper exactly.",
   "postseason": {
-   "avg_points_against": 109.93,
-   "avg_points_for": 103.42,
-   "games": 15,
-   "losses": 8,
-   "points_against": 1648.92,
-   "points_for": 1551.28,
+   "avg_points_against": 112.4,
+   "avg_points_for": 104.12,
+   "games": 16,
+   "losses": 9,
+   "points_against": 1798.46,
+   "points_for": 1665.92,
    "ties": 0,
-   "win_pct": 0.4667,
+   "win_pct": 0.4375,
    "wins": 7
   },
   "regular_season": {
@@ -1118,14 +1118,14 @@
    "wins": 51
   },
   "total": {
-   "avg_points_against": 103.8,
-   "avg_points_for": 101.06,
-   "games": 125,
-   "losses": 67,
-   "points_against": 12975.3,
-   "points_for": 12632.48,
+   "avg_points_against": 104.17,
+   "avg_points_for": 101.17,
+   "games": 126,
+   "losses": 68,
+   "points_against": 13124.84,
+   "points_for": 12747.12,
    "ties": 0,
-   "win_pct": 0.464,
+   "win_pct": 0.4603,
    "wins": 58
   }
  },
@@ -2101,7 +2101,7 @@
   "2026": {
    "complete": false,
    "division": "The Graveyard",
-   "efficiency": 0.9312,
+   "efficiency": 0.9325,
    "faab": {
     "adds": 23,
     "budget": 100,
@@ -2122,27 +2122,27 @@
    "faab_efficiency": {
     "best_par_claim": {
      "bid": 6,
-     "par_per_dollar": 3.38,
+     "par_per_dollar": 3.58,
      "player": "T.J. Hockenson",
-     "points_above_replacement": 20.25,
-     "points_per_dollar": 11.83,
-     "points_started": 71.0,
+     "points_above_replacement": 21.48,
+     "points_per_dollar": 12.9,
+     "points_started": 77.4,
      "pos": "TE",
      "season": "2026",
      "week": 4,
-     "weeks_started": 7
+     "weeks_started": 8
     },
     "best_value": {
      "bid": 6,
-     "par_per_dollar": 3.38,
+     "par_per_dollar": 3.58,
      "player": "T.J. Hockenson",
-     "points_above_replacement": 20.25,
-     "points_per_dollar": 11.83,
-     "points_started": 71.0,
+     "points_above_replacement": 21.48,
+     "points_per_dollar": 12.9,
+     "points_started": 77.4,
      "pos": "TE",
      "season": "2026",
      "week": 4,
-     "weeks_started": 7
+     "weeks_started": 8
     },
     "biggest_bust": {
      "bid": 17,
@@ -2156,34 +2156,34 @@
      "week": 1,
      "weeks_started": 0
     },
-    "claims_benched_only": 4,
+    "claims_benched_only": 3,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 59,
     "free_claims": 2,
-    "hit_rate": 0.6,
+    "hit_rate": 0.7,
     "most_points": {
      "bid": 6,
-     "par_per_dollar": 3.38,
+     "par_per_dollar": 3.58,
      "player": "T.J. Hockenson",
-     "points_above_replacement": 20.25,
-     "points_per_dollar": 11.83,
-     "points_started": 71.0,
+     "points_above_replacement": 21.48,
+     "points_per_dollar": 12.9,
+     "points_started": 77.4,
      "pos": "TE",
      "season": "2026",
      "week": 4,
-     "weeks_started": 7
+     "weeks_started": 8
     },
     "paid_claims": 10,
-    "par_per_dollar": -0.16,
-    "points_above_replacement": -9.44,
+    "par_per_dollar": -0.21,
+    "points_above_replacement": -12.67,
     "points_from_free_claims": 64.0,
-    "points_from_paid_claims": 115.2,
-    "points_per_dollar": 1.95,
+    "points_from_paid_claims": 124.6,
+    "points_per_dollar": 2.11,
     "worst_par_claim": {
      "bid": 12,
-     "par_per_dollar": -1.18,
+     "par_per_dollar": -1.19,
      "player": "Corey Kiner",
-     "points_above_replacement": -14.16,
+     "points_above_replacement": -14.24,
      "points_per_dollar": 0.44,
      "points_started": 5.3,
      "pos": "RB",
@@ -2202,14 +2202,14 @@
    "made_playoffs": true,
    "playoff_result": null,
    "postseason": {
-    "avg_points_against": null,
-    "avg_points_for": null,
-    "games": 0,
-    "losses": 0,
-    "points_against": 0.0,
-    "points_for": 0.0,
+    "avg_points_against": 149.54,
+    "avg_points_for": 114.64,
+    "games": 1,
+    "losses": 1,
+    "points_against": 149.54,
+    "points_for": 114.64,
     "ties": 0,
-    "win_pct": null,
+    "win_pct": 0.0,
     "wins": 0
    },
    "regular_season": {

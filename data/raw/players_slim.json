@@ -792,7 +792,7 @@
   "team": "CHI"
  },
  "12535": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Isaac TeSlaa",
   "pos": "WR",
   "team": "DET"
@@ -1092,7 +1092,7 @@
   "team": "PIT"
  },
  "13833": {
-  "injury_status": null,
+  "injury_status": "Out",
   "name": "Dominic Zvada",
   "pos": "K",
   "team": "NYG"
@@ -2112,7 +2112,7 @@
   "team": null
  },
  "4147": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Samaje Perine",
   "pos": "RB",
   "team": "CIN"
@@ -3450,7 +3450,7 @@
   "team": "WAS"
  },
  "6865": {
-  "injury_status": null,
+  "injury_status": "Questionable",
   "name": "Colby Parkinson",
   "pos": "TE",
   "team": "LAR"
@@ -3720,7 +3720,7 @@
   "team": "NO"
  },
  "7547": {
-  "injury_status": "Questionable",
+  "injury_status": null,
   "name": "Amon-Ra St. Brown",
   "pos": "WR",
   "team": "DET"
@@ -4170,7 +4170,7 @@
   "team": "CAR"
  },
  "8161": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Malik Willis",
   "pos": "QB",
   "team": "MIA"
@@ -4224,7 +4224,7 @@
   "team": null
  },
  "8205": {
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "name": "Isiah Pacheco",
   "pos": "RB",
   "team": "DET"

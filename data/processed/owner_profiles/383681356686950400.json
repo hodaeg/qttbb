@@ -12,12 +12,12 @@
   "perfect_seasons": 0,
   "playoff_appearances": 11,
   "playoff_record": {
-   "losses": 10,
+   "losses": 11,
    "ties": 0,
    "wins": 6
   },
   "record": {
-   "losses": 94,
+   "losses": 95,
    "ties": 0,
    "wins": 117
   },
@@ -28,7 +28,7 @@
    15,
    15
   ],
-  "win_pct": 0.5545
+  "win_pct": 0.5519
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -50,12 +50,12 @@
  "current_team_name": "Hodag Forest Lurkers",
  "display_name": "Hodaeg",
  "efficiency": {
-  "efficiency": 0.8809,
+  "efficiency": 0.8813,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 15271.06,
-  "points": 13452.58,
-  "points_left_on_bench": 1818.48,
-  "weeks": 127
+  "optimal_points": 15382.56,
+  "points": 13556.58,
+  "points_left_on_bench": 1825.98,
+  "weeks": 128
  },
  "faab_and_transactions": {
   "adds": 267,
@@ -625,27 +625,27 @@
    "2026": {
     "best_par_claim": {
      "bid": 3,
-     "par_per_dollar": 13.65,
+     "par_per_dollar": 13.85,
      "player": "Jordan Love",
-     "points_above_replacement": 40.94,
-     "points_per_dollar": 68.15,
-     "points_started": 204.44,
+     "points_above_replacement": 41.55,
+     "points_per_dollar": 73.21,
+     "points_started": 219.64,
      "pos": "QB",
      "season": "2026",
      "week": 1,
-     "weeks_started": 10
+     "weeks_started": 11
     },
     "best_value": {
      "bid": 18,
-     "par_per_dollar": 0.23,
+     "par_per_dollar": 0.41,
      "player": "Houston Texans",
-     "points_above_replacement": 4.16,
-     "points_per_dollar": 2.44,
-     "points_started": 44.0,
+     "points_above_replacement": 7.31,
+     "points_per_dollar": 3.0,
+     "points_started": 54.0,
      "pos": "DEF",
      "season": "2026",
      "week": 8,
-     "weeks_started": 6
+     "weeks_started": 7
     },
     "biggest_bust": {
      "bid": 14,
@@ -666,27 +666,27 @@
     "hit_rate": 0.8,
     "most_points": {
      "bid": 3,
-     "par_per_dollar": 13.65,
+     "par_per_dollar": 13.85,
      "player": "Jordan Love",
-     "points_above_replacement": 40.94,
-     "points_per_dollar": 68.15,
-     "points_started": 204.44,
+     "points_above_replacement": 41.55,
+     "points_per_dollar": 73.21,
+     "points_started": 219.64,
      "pos": "QB",
      "season": "2026",
      "week": 1,
-     "weeks_started": 10
+     "weeks_started": 11
     },
     "paid_claims": 5,
-    "par_per_dollar": 0.46,
-    "points_above_replacement": 41.52,
-    "points_from_free_claims": 0.0,
-    "points_from_paid_claims": 303.1,
-    "points_per_dollar": 3.33,
+    "par_per_dollar": 0.5,
+    "points_above_replacement": 45.55,
+    "points_from_free_claims": -0.1,
+    "points_from_paid_claims": 328.3,
+    "points_per_dollar": 3.61,
     "worst_par_claim": {
      "bid": 32,
-     "par_per_dollar": -0.17,
+     "par_per_dollar": -0.18,
      "player": "Tank Dell",
-     "points_above_replacement": -5.59,
+     "points_above_replacement": -5.8,
      "points_per_dollar": 0.11,
      "points_started": 3.6,
      "pos": "WR",
@@ -702,27 +702,27 @@
   "dollars_spent": 741,
   "free_claims": 37,
   "hit_rate": 0.789,
-  "league_points_per_dollar": 2.42,
+  "league_points_per_dollar": 2.45,
   "most_points": {
    "bid": 3,
-   "par_per_dollar": 13.65,
+   "par_per_dollar": 13.85,
    "player": "Jordan Love",
-   "points_above_replacement": 40.94,
-   "points_per_dollar": 68.15,
-   "points_started": 204.44,
+   "points_above_replacement": 41.55,
+   "points_per_dollar": 73.21,
+   "points_started": 219.64,
    "pos": "QB",
    "season": "2026",
    "week": 1,
-   "weeks_started": 10
+   "weeks_started": 11
   },
   "name": "Bang for Buck",
   "paid_claims": 57,
-  "par_per_dollar": -0.02,
+  "par_per_dollar": -0.01,
   "par_rank": 10,
-  "points_above_replacement": -11.26,
-  "points_from_free_claims": 450.52,
-  "points_from_paid_claims": 1153.36,
-  "points_per_dollar": 1.56,
+  "points_above_replacement": -7.23,
+  "points_from_free_claims": 450.42,
+  "points_from_paid_claims": 1178.56,
+  "points_per_dollar": 1.59,
   "rank": 10,
   "worst_par_claim": {
    "bid": 26,
@@ -742,10 +742,10 @@
  "head_to_head": {
   "by_opponent": {
    "422102738889867264": {
-    "games": 11,
-    "losses": 3,
-    "points_against": 1130.36,
-    "points_for": 1282.32,
+    "games": 12,
+    "losses": 4,
+    "points_against": 1256.34,
+    "points_for": 1386.32,
     "protected_rivalry": null,
     "ties": 0,
     "wins": 8
@@ -879,12 +879,12 @@
     "perfect_seasons": 0,
     "playoff_appearances": 1,
     "playoff_record": {
-     "losses": 0,
+     "losses": 1,
      "ties": 0,
      "wins": 0
     },
     "record": {
-     "losses": 5,
+     "losses": 6,
      "ties": 0,
      "wins": 9
     },
@@ -1054,7 +1054,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "9-5",
+     "counted_record": "9-6",
      "division_title": true,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1079,14 +1079,14 @@
   "asterisk": "*",
   "note": "2019 and later only; the legacy-inclusive all-time record is in `all_time`. Postseason includes every playoff-week game (consolation and third-place included). Points come from the weekly matchups (commissioner-adjusted where set). Sleeper's own season standings totals differ slightly in a few seasons; each season object carries sleeper_standings_reported for comparison. Win-loss records match Sleeper exactly.",
   "postseason": {
-   "avg_points_against": 112.13,
-   "avg_points_for": 103.93,
-   "games": 17,
-   "losses": 9,
-   "points_against": 1906.24,
-   "points_for": 1766.88,
+   "avg_points_against": 112.9,
+   "avg_points_for": 103.94,
+   "games": 18,
+   "losses": 10,
+   "points_against": 2032.22,
+   "points_for": 1870.88,
    "ties": 0,
-   "win_pct": 0.4706,
+   "win_pct": 0.4444,
    "wins": 8
   },
   "regular_season": {
@@ -1101,14 +1101,14 @@
    "wins": 67
   },
   "total": {
-   "avg_points_against": 103.03,
-   "avg_points_for": 105.93,
-   "games": 127,
-   "losses": 52,
-   "points_against": 13084.82,
-   "points_for": 13452.58,
+   "avg_points_against": 103.21,
+   "avg_points_for": 105.91,
+   "games": 128,
+   "losses": 53,
+   "points_against": 13210.8,
+   "points_for": 13556.58,
    "ties": 0,
-   "win_pct": 0.5906,
+   "win_pct": 0.5859,
    "wins": 75
   }
  },
@@ -2062,7 +2062,7 @@
   "2026": {
    "complete": false,
    "division": "Hodag\u2019s Harem",
-   "efficiency": 0.9366,
+   "efficiency": 0.9364,
    "faab": {
     "adds": 22,
     "budget": 100,
@@ -2083,27 +2083,27 @@
    "faab_efficiency": {
     "best_par_claim": {
      "bid": 3,
-     "par_per_dollar": 13.65,
+     "par_per_dollar": 13.85,
      "player": "Jordan Love",
-     "points_above_replacement": 40.94,
-     "points_per_dollar": 68.15,
-     "points_started": 204.44,
+     "points_above_replacement": 41.55,
+     "points_per_dollar": 73.21,
+     "points_started": 219.64,
      "pos": "QB",
      "season": "2026",
      "week": 1,
-     "weeks_started": 10
+     "weeks_started": 11
     },
     "best_value": {
      "bid": 18,
-     "par_per_dollar": 0.23,
+     "par_per_dollar": 0.41,
      "player": "Houston Texans",
-     "points_above_replacement": 4.16,
-     "points_per_dollar": 2.44,
-     "points_started": 44.0,
+     "points_above_replacement": 7.31,
+     "points_per_dollar": 3.0,
+     "points_started": 54.0,
      "pos": "DEF",
      "season": "2026",
      "week": 8,
-     "weeks_started": 6
+     "weeks_started": 7
     },
     "biggest_bust": {
      "bid": 14,
@@ -2124,27 +2124,27 @@
     "hit_rate": 0.8,
     "most_points": {
      "bid": 3,
-     "par_per_dollar": 13.65,
+     "par_per_dollar": 13.85,
      "player": "Jordan Love",
-     "points_above_replacement": 40.94,
-     "points_per_dollar": 68.15,
-     "points_started": 204.44,
+     "points_above_replacement": 41.55,
+     "points_per_dollar": 73.21,
+     "points_started": 219.64,
      "pos": "QB",
      "season": "2026",
      "week": 1,
-     "weeks_started": 10
+     "weeks_started": 11
     },
     "paid_claims": 5,
-    "par_per_dollar": 0.46,
-    "points_above_replacement": 41.52,
-    "points_from_free_claims": 0.0,
-    "points_from_paid_claims": 303.1,
-    "points_per_dollar": 3.33,
+    "par_per_dollar": 0.5,
+    "points_above_replacement": 45.55,
+    "points_from_free_claims": -0.1,
+    "points_from_paid_claims": 328.3,
+    "points_per_dollar": 3.61,
     "worst_par_claim": {
      "bid": 32,
-     "par_per_dollar": -0.17,
+     "par_per_dollar": -0.18,
      "player": "Tank Dell",
-     "points_above_replacement": -5.59,
+     "points_above_replacement": -5.8,
      "points_per_dollar": 0.11,
      "points_started": 3.6,
      "pos": "WR",
@@ -2163,14 +2163,14 @@
    "made_playoffs": true,
    "playoff_result": null,
    "postseason": {
-    "avg_points_against": null,
-    "avg_points_for": null,
-    "games": 0,
-    "losses": 0,
-    "points_against": 0.0,
-    "points_for": 0.0,
+    "avg_points_against": 125.98,
+    "avg_points_for": 104.0,
+    "games": 1,
+    "losses": 1,
+    "points_against": 125.98,
+    "points_for": 104.0,
     "ties": 0,
-    "win_pct": null,
+    "win_pct": 0.0,
     "wins": 0
    },
    "regular_season": {

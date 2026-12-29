@@ -37488,80 +37488,86 @@
    "first_week": 2,
    "outcome": "started",
    "owner_id": "383681356686950400",
-   "par_per_dollar": 13.65,
+   "par_per_dollar": 13.85,
    "player": "Jordan Love",
    "player_id": "6804",
-   "points_above_replacement": 40.94,
-   "points_per_dollar": 68.15,
-   "points_started": 204.44,
+   "points_above_replacement": 41.55,
+   "points_per_dollar": 73.21,
+   "points_started": 219.64,
    "pos": "QB",
    "roster_id": 1,
    "season": "2026",
    "week": 1,
    "weekly": [
     {
-     "above_replacement": -3.55,
+     "above_replacement": -3.39,
      "points": 12.8,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 2
     },
     {
-     "above_replacement": 7.93,
+     "above_replacement": 8.09,
      "points": 24.28,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 5
     },
     {
-     "above_replacement": 3.89,
+     "above_replacement": 4.05,
      "points": 20.24,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 6
     },
     {
-     "above_replacement": 0.61,
+     "above_replacement": 0.77,
      "points": 16.96,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 7
     },
     {
-     "above_replacement": 5.17,
+     "above_replacement": 5.33,
      "points": 21.52,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 8
     },
     {
-     "above_replacement": 19.83,
+     "above_replacement": 19.99,
      "points": 36.18,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 9
     },
     {
-     "above_replacement": -5.55,
+     "above_replacement": -5.39,
      "points": 10.8,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 10
     },
     {
-     "above_replacement": -7.73,
+     "above_replacement": -7.57,
      "points": 8.62,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 12
     },
     {
-     "above_replacement": 7.41,
+     "above_replacement": 7.57,
      "points": 23.76,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 13
     },
     {
-     "above_replacement": 12.93,
+     "above_replacement": 13.09,
      "points": 29.28,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 14
+    },
+    {
+     "above_replacement": -0.99,
+     "points": 15.2,
+     "replacement_level": 16.19,
+     "week": 16
     }
    ],
    "weeks_rostered": 17,
-   "weeks_started": 10
+   "weeks_started": 11
   },
   {
    "bid": 17,
@@ -37591,10 +37597,10 @@
    "first_week": 2,
    "outcome": "started",
    "owner_id": "79761560662589440",
-   "par_per_dollar": -1.09,
+   "par_per_dollar": -1.11,
    "player": "San Francisco 49ers",
    "player_id": "SF",
-   "points_above_replacement": -3.28,
+   "points_above_replacement": -3.34,
    "points_per_dollar": 3.33,
    "points_started": 10.0,
    "pos": "DEF",
@@ -37603,15 +37609,15 @@
    "week": 1,
    "weekly": [
     {
-     "above_replacement": 3.36,
+     "above_replacement": 3.33,
      "points": 10.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 2
     },
     {
-     "above_replacement": -6.64,
+     "above_replacement": -6.67,
      "points": 0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 3
     }
    ],
@@ -37651,7 +37657,7 @@
    "par_per_dollar": null,
    "player": "Brock Purdy",
    "player_id": "8183",
-   "points_above_replacement": 28.07,
+   "points_above_replacement": 28.55,
    "points_per_dollar": null,
    "points_started": 77.12,
    "pos": "QB",
@@ -37660,21 +37666,21 @@
    "week": 1,
    "weekly": [
     {
-     "above_replacement": 12.13,
+     "above_replacement": 12.29,
      "points": 28.48,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 2
     },
     {
-     "above_replacement": 14.93,
+     "above_replacement": 15.09,
      "points": 31.28,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 3
     },
     {
-     "above_replacement": 1.01,
+     "above_replacement": 1.17,
      "points": 17.36,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 6
     }
    ],
@@ -37689,10 +37695,10 @@
    "first_week": 2,
    "outcome": "started",
    "owner_id": "471359672478068736",
-   "par_per_dollar": -0.44,
+   "par_per_dollar": -0.45,
    "player": "Tampa Bay Buccaneers",
    "player_id": "TB",
-   "points_above_replacement": -2.64,
+   "points_above_replacement": -2.67,
    "points_per_dollar": 0.67,
    "points_started": 4.0,
    "pos": "DEF",
@@ -37701,9 +37707,9 @@
    "week": 1,
    "weekly": [
     {
-     "above_replacement": -2.64,
+     "above_replacement": -2.67,
      "points": 4.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 2
     }
    ],
@@ -37718,10 +37724,10 @@
    "first_week": 2,
    "outcome": "started",
    "owner_id": "471359444949659648",
-   "par_per_dollar": -0.37,
+   "par_per_dollar": -0.32,
    "player": "Pat Freiermuth",
    "player_id": "7600",
-   "points_above_replacement": -1.85,
+   "points_above_replacement": -1.59,
    "points_per_dollar": 1.08,
    "points_started": 5.4,
    "pos": "TE",
@@ -37730,9 +37736,9 @@
    "week": 1,
    "weekly": [
     {
-     "above_replacement": -1.85,
+     "above_replacement": -1.59,
      "points": 5.4,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 2
     }
    ],
@@ -37747,10 +37753,10 @@
    "first_week": 2,
    "outcome": "started",
    "owner_id": "471359444949659648",
-   "par_per_dollar": -2.73,
+   "par_per_dollar": -2.75,
    "player": "Kansas City Chiefs",
    "player_id": "KC",
-   "points_above_replacement": -10.92,
+   "points_above_replacement": -11.01,
    "points_per_dollar": 2.25,
    "points_started": 9.0,
    "pos": "DEF",
@@ -37759,21 +37765,21 @@
    "week": 1,
    "weekly": [
     {
-     "above_replacement": -5.64,
+     "above_replacement": -5.67,
      "points": 1.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 2
     },
     {
-     "above_replacement": 0.36,
+     "above_replacement": 0.33,
      "points": 7.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 3
     },
     {
-     "above_replacement": -5.64,
+     "above_replacement": -5.67,
      "points": 1.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 4
     }
    ],
@@ -37788,10 +37794,10 @@
    "first_week": 3,
    "outcome": "started",
    "owner_id": "383681356686950400",
-   "par_per_dollar": 0.08,
+   "par_per_dollar": 0.1,
    "player": "Bryce Young",
    "player_id": "9228",
-   "points_above_replacement": 2.01,
+   "points_above_replacement": 2.49,
    "points_per_dollar": 2.13,
    "points_started": 51.06,
    "pos": "QB",
@@ -37800,21 +37806,21 @@
    "week": 2,
    "weekly": [
     {
-     "above_replacement": -2.71,
+     "above_replacement": -2.55,
      "points": 13.64,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 3
     },
     {
-     "above_replacement": 5.11,
+     "above_replacement": 5.27,
      "points": 21.46,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 4
     },
     {
-     "above_replacement": -0.39,
+     "above_replacement": -0.23,
      "points": 15.96,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 11
     }
    ],
@@ -37849,10 +37855,10 @@
    "first_week": 3,
    "outcome": "started",
    "owner_id": "423560331814510592",
-   "par_per_dollar": -4.58,
+   "par_per_dollar": -4.37,
    "player": "Chase McLaughlin",
    "player_id": "6650",
-   "points_above_replacement": -4.58,
+   "points_above_replacement": -4.37,
    "points_per_dollar": 19.0,
    "points_started": 19.0,
    "pos": "K",
@@ -37861,21 +37867,21 @@
    "week": 2,
    "weekly": [
     {
-     "above_replacement": 3.14,
+     "above_replacement": 3.21,
      "points": 11.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 3
     },
     {
-     "above_replacement": -5.86,
+     "above_replacement": -5.79,
      "points": 2.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 4
     },
     {
-     "above_replacement": -1.86,
+     "above_replacement": -1.79,
      "points": 6.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 5
     }
    ],
@@ -37890,10 +37896,10 @@
    "first_week": 3,
    "outcome": "started",
    "owner_id": "79761560662589440",
-   "par_per_dollar": 1.56,
+   "par_per_dollar": 1.6,
    "player": "Jared Goff",
    "player_id": "3163",
-   "points_above_replacement": 18.73,
+   "points_above_replacement": 19.21,
    "points_per_dollar": 5.65,
    "points_started": 67.78,
    "pos": "QB",
@@ -37902,21 +37908,21 @@
    "week": 2,
    "weekly": [
     {
-     "above_replacement": 3.01,
+     "above_replacement": 3.17,
      "points": 19.36,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 3
     },
     {
-     "above_replacement": 4.13,
+     "above_replacement": 4.29,
      "points": 20.48,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 4
     },
     {
-     "above_replacement": 11.59,
+     "above_replacement": 11.75,
      "points": 27.94,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 5
     }
    ],
@@ -37931,10 +37937,10 @@
    "first_week": 3,
    "outcome": "started",
    "owner_id": "471345530597797888",
-   "par_per_dollar": -4.64,
+   "par_per_dollar": -4.67,
    "player": "New Orleans Saints",
    "player_id": "NO",
-   "points_above_replacement": -4.64,
+   "points_above_replacement": -4.67,
    "points_per_dollar": 2.0,
    "points_started": 2.0,
    "pos": "DEF",
@@ -37943,9 +37949,9 @@
    "week": 2,
    "weekly": [
     {
-     "above_replacement": -4.64,
+     "above_replacement": -4.67,
      "points": 2.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 3
     }
    ],
@@ -37980,10 +37986,10 @@
    "first_week": 3,
    "outcome": "started",
    "owner_id": "471345530597797888",
-   "par_per_dollar": -1.08,
+   "par_per_dollar": -0.65,
    "player": "Juwan Johnson",
    "player_id": "7002",
-   "points_above_replacement": -3.25,
+   "points_above_replacement": -1.95,
    "points_per_dollar": 11.0,
    "points_started": 33.0,
    "pos": "TE",
@@ -37992,33 +37998,33 @@
    "week": 2,
    "weekly": [
     {
-     "above_replacement": 12.05,
+     "above_replacement": 12.31,
      "points": 19.3,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 3
     },
     {
-     "above_replacement": 1.65,
+     "above_replacement": 1.91,
      "points": 8.9,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 4
     },
     {
-     "above_replacement": -3.65,
+     "above_replacement": -3.39,
      "points": 3.6,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 5
     },
     {
-     "above_replacement": -7.25,
+     "above_replacement": -6.99,
      "points": 0,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 6
     },
     {
-     "above_replacement": -6.05,
+     "above_replacement": -5.79,
      "points": 1.2,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 7
     }
    ],
@@ -38033,10 +38039,10 @@
    "first_week": 3,
    "outcome": "started",
    "owner_id": "422102738889867264",
-   "par_per_dollar": -6.82,
+   "par_per_dollar": -6.83,
    "player": "Green Bay Packers",
    "player_id": "GB",
-   "points_above_replacement": -13.64,
+   "points_above_replacement": -13.67,
    "points_per_dollar": -3.5,
    "points_started": -7.0,
    "pos": "DEF",
@@ -38045,9 +38051,9 @@
    "week": 2,
    "weekly": [
     {
-     "above_replacement": -13.64,
+     "above_replacement": -13.67,
      "points": -7.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 3
     }
    ],
@@ -38062,10 +38068,10 @@
    "first_week": 3,
    "outcome": "started",
    "owner_id": "422102738889867264",
-   "par_per_dollar": -0.29,
+   "par_per_dollar": -0.31,
    "player": "Emanuel Wilson",
    "player_id": "11435",
-   "points_above_replacement": -2.06,
+   "points_above_replacement": -2.14,
    "points_per_dollar": 2.49,
    "points_started": 17.4,
    "pos": "RB",
@@ -38074,15 +38080,15 @@
    "week": 2,
    "weekly": [
     {
-     "above_replacement": 2.47,
+     "above_replacement": 2.43,
      "points": 12.2,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 5
     },
     {
-     "above_replacement": -4.53,
+     "above_replacement": -4.57,
      "points": 5.2,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 6
     }
    ],
@@ -38100,7 +38106,7 @@
    "par_per_dollar": null,
    "player": "Tyler Bass",
    "player_id": "7042",
-   "points_above_replacement": -1.86,
+   "points_above_replacement": -1.79,
    "points_per_dollar": null,
    "points_started": 6.0,
    "pos": "K",
@@ -38109,9 +38115,9 @@
    "week": 2,
    "weekly": [
     {
-     "above_replacement": -1.86,
+     "above_replacement": -1.79,
      "points": 6.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 3
     }
    ],
@@ -38129,7 +38135,7 @@
    "par_per_dollar": -0.13,
    "player": "Carolina Panthers",
    "player_id": "CAR",
-   "points_above_replacement": -0.64,
+   "points_above_replacement": -0.67,
    "points_per_dollar": 1.2,
    "points_started": 6.0,
    "pos": "DEF",
@@ -38138,9 +38144,9 @@
    "week": 2,
    "weekly": [
     {
-     "above_replacement": -0.64,
+     "above_replacement": -0.67,
      "points": 6.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 3
     }
    ],
@@ -38158,89 +38164,95 @@
    "par_per_dollar": null,
    "player": "Evan McPherson",
    "player_id": "7839",
-   "points_above_replacement": -3.32,
+   "points_above_replacement": 1.73,
    "points_per_dollar": null,
-   "points_started": 91.0,
+   "points_started": 103.0,
    "pos": "K",
    "roster_id": 9,
    "season": "2026",
    "week": 2,
    "weekly": [
     {
-     "above_replacement": 2.14,
+     "above_replacement": 2.21,
      "points": 10.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 3
     },
     {
-     "above_replacement": -2.86,
+     "above_replacement": -2.79,
      "points": 5.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 4
     },
     {
-     "above_replacement": -0.86,
+     "above_replacement": -0.79,
      "points": 7.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 5
     },
     {
-     "above_replacement": -2.86,
+     "above_replacement": -2.79,
      "points": 5.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 7
     },
     {
-     "above_replacement": -2.86,
+     "above_replacement": -2.79,
      "points": 5.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 8
     },
     {
-     "above_replacement": 3.14,
+     "above_replacement": 3.21,
      "points": 11.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 9
     },
     {
-     "above_replacement": -0.86,
+     "above_replacement": -0.79,
      "points": 7.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 10
     },
     {
-     "above_replacement": 1.14,
+     "above_replacement": 1.21,
      "points": 9.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 11
     },
     {
-     "above_replacement": -0.86,
+     "above_replacement": -0.79,
      "points": 7.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 12
     },
     {
-     "above_replacement": -3.86,
+     "above_replacement": -3.79,
      "points": 4.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 13
     },
     {
-     "above_replacement": 5.14,
+     "above_replacement": 5.21,
      "points": 13.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 14
     },
     {
-     "above_replacement": 0.14,
+     "above_replacement": 0.21,
      "points": 8.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 15
+    },
+    {
+     "above_replacement": 4.21,
+     "points": 12.0,
+     "replacement_level": 7.79,
+     "week": 16
     }
    ],
    "weeks_rostered": 16,
-   "weeks_started": 12
+   "weeks_started": 13
   },
   {
    "bid": 25,
@@ -38250,62 +38262,68 @@
    "first_week": 3,
    "outcome": "started",
    "owner_id": "471360899853053952",
-   "par_per_dollar": 2.14,
+   "par_per_dollar": 2.01,
    "player": "Jonah Coleman",
    "player_id": "13345",
-   "points_above_replacement": 53.59,
-   "points_per_dollar": 4.87,
-   "points_started": 121.7,
+   "points_above_replacement": 50.24,
+   "points_per_dollar": 5.14,
+   "points_started": 128.4,
    "pos": "RB",
    "roster_id": 9,
    "season": "2026",
    "week": 2,
    "weekly": [
     {
-     "above_replacement": 8.67,
+     "above_replacement": 8.63,
      "points": 18.4,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 8
     },
     {
-     "above_replacement": 7.07,
+     "above_replacement": 7.03,
      "points": 16.8,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 9
     },
     {
-     "above_replacement": 23.17,
+     "above_replacement": 23.13,
      "points": 32.9,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 11
     },
     {
-     "above_replacement": 1.47,
+     "above_replacement": 1.43,
      "points": 11.2,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 12
     },
     {
-     "above_replacement": 6.07,
+     "above_replacement": 6.03,
      "points": 15.8,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 13
     },
     {
-     "above_replacement": 0.67,
+     "above_replacement": 0.63,
      "points": 10.4,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 14
     },
     {
-     "above_replacement": 6.47,
+     "above_replacement": 6.43,
      "points": 16.2,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 15
+    },
+    {
+     "above_replacement": -3.07,
+     "points": 6.7,
+     "replacement_level": 9.77,
+     "week": 16
     }
    ],
    "weeks_rostered": 16,
-   "weeks_started": 7
+   "weeks_started": 8
   },
   {
    "bid": 0,
@@ -38355,10 +38373,10 @@
    "first_week": 4,
    "outcome": "started",
    "owner_id": "471083964757438464",
-   "par_per_dollar": -0.78,
+   "par_per_dollar": -0.75,
    "player": "Kenyon Sadiq",
    "player_id": "13330",
-   "points_above_replacement": -11.7,
+   "points_above_replacement": -11.18,
    "points_per_dollar": 0.19,
    "points_started": 2.8,
    "pos": "TE",
@@ -38367,15 +38385,15 @@
    "week": 3,
    "weekly": [
     {
-     "above_replacement": -5.55,
+     "above_replacement": -5.29,
      "points": 1.7,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 6
     },
     {
-     "above_replacement": -6.15,
+     "above_replacement": -5.89,
      "points": 1.1,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 7
     }
    ],
@@ -38434,10 +38452,10 @@
    "first_week": 4,
    "outcome": "started",
    "owner_id": "471345530597797888",
-   "par_per_dollar": 0.37,
+   "par_per_dollar": 0.36,
    "player": "Ollie Gordon II",
    "player_id": "12495",
-   "points_above_replacement": 8.16,
+   "points_above_replacement": 7.84,
    "points_per_dollar": 3.91,
    "points_started": 86.0,
    "pos": "RB",
@@ -38446,51 +38464,51 @@
    "week": 3,
    "weekly": [
     {
-     "above_replacement": 5.07,
+     "above_replacement": 5.03,
      "points": 14.8,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 5
     },
     {
-     "above_replacement": 7.07,
+     "above_replacement": 7.03,
      "points": 16.8,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 7
     },
     {
-     "above_replacement": -2.83,
+     "above_replacement": -2.87,
      "points": 6.9,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 8
     },
     {
-     "above_replacement": -2.83,
+     "above_replacement": -2.87,
      "points": 6.9,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 9
     },
     {
-     "above_replacement": 3.77,
+     "above_replacement": 3.73,
      "points": 13.5,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 10
     },
     {
-     "above_replacement": -2.03,
+     "above_replacement": -2.07,
      "points": 7.7,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 11
     },
     {
-     "above_replacement": 5.07,
+     "above_replacement": 5.03,
      "points": 14.8,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 12
     },
     {
-     "above_replacement": -5.13,
+     "above_replacement": -5.17,
      "points": 4.6,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 13
     }
    ],
@@ -38523,62 +38541,68 @@
    "first_week": 4,
    "outcome": "started",
    "owner_id": "471359444949659648",
-   "par_per_dollar": 1.26,
+   "par_per_dollar": 1.66,
    "player": "Braelon Allen",
    "player_id": "11576",
-   "points_above_replacement": 30.29,
-   "points_per_dollar": 4.1,
-   "points_started": 98.4,
+   "points_above_replacement": 39.74,
+   "points_per_dollar": 4.91,
+   "points_started": 117.9,
    "pos": "RB",
    "roster_id": 10,
    "season": "2026",
    "week": 3,
    "weekly": [
     {
-     "above_replacement": -2.03,
+     "above_replacement": -2.07,
      "points": 7.7,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 4
     },
     {
-     "above_replacement": 7.37,
+     "above_replacement": 7.33,
      "points": 17.1,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 5
     },
     {
-     "above_replacement": 1.67,
+     "above_replacement": 1.63,
      "points": 11.4,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 6
     },
     {
-     "above_replacement": 6.67,
+     "above_replacement": 6.63,
      "points": 16.4,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 7
     },
     {
-     "above_replacement": 12.57,
+     "above_replacement": 12.53,
      "points": 22.3,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 8
     },
     {
-     "above_replacement": -5.33,
+     "above_replacement": -5.37,
      "points": 4.4,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 9
     },
     {
-     "above_replacement": 9.37,
+     "above_replacement": 9.33,
      "points": 19.1,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 15
+    },
+    {
+     "above_replacement": 9.73,
+     "points": 19.5,
+     "replacement_level": 9.77,
+     "week": 16
     }
    ],
    "weeks_rostered": 15,
-   "weeks_started": 7
+   "weeks_started": 8
   },
   {
    "bid": 6,
@@ -38588,62 +38612,68 @@
    "first_week": 5,
    "outcome": "started",
    "owner_id": "423560331814510592",
-   "par_per_dollar": 3.38,
+   "par_per_dollar": 3.58,
    "player": "T.J. Hockenson",
    "player_id": "5844",
-   "points_above_replacement": 20.25,
-   "points_per_dollar": 11.83,
-   "points_started": 71.0,
+   "points_above_replacement": 21.48,
+   "points_per_dollar": 12.9,
+   "points_started": 77.4,
    "pos": "TE",
    "roster_id": 2,
    "season": "2026",
    "week": 4,
    "weekly": [
     {
-     "above_replacement": 4.25,
+     "above_replacement": 4.51,
      "points": 11.5,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 7
     },
     {
-     "above_replacement": 6.55,
+     "above_replacement": 6.81,
      "points": 13.8,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 8
     },
     {
-     "above_replacement": -1.95,
+     "above_replacement": -1.69,
      "points": 5.3,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 9
     },
     {
-     "above_replacement": 1.25,
+     "above_replacement": 1.51,
      "points": 8.5,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 11
     },
     {
-     "above_replacement": 8.55,
+     "above_replacement": 8.81,
      "points": 15.8,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 12
     },
     {
-     "above_replacement": 1.55,
+     "above_replacement": 1.81,
      "points": 8.8,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 13
     },
     {
-     "above_replacement": 0.05,
+     "above_replacement": 0.31,
      "points": 7.3,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 14
+    },
+    {
+     "above_replacement": -0.59,
+     "points": 6.4,
+     "replacement_level": 6.99,
+     "week": 16
     }
    ],
    "weeks_rostered": 14,
-   "weeks_started": 7
+   "weeks_started": 8
   },
   {
    "bid": 0,
@@ -38654,7 +38684,7 @@
    "par_per_dollar": null,
    "player": "Mark Andrews",
    "player_id": "5012",
-   "points_above_replacement": -4.45,
+   "points_above_replacement": -4.19,
    "points_per_dollar": null,
    "points_started": 2.8,
    "pos": "TE",
@@ -38663,9 +38693,9 @@
    "week": 4,
    "weekly": [
     {
-     "above_replacement": -4.45,
+     "above_replacement": -4.19,
      "points": 2.8,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 5
     }
    ],
@@ -38724,10 +38754,10 @@
    "first_week": 5,
    "outcome": "started",
    "owner_id": "471345530597797888",
-   "par_per_dollar": 4.21,
+   "par_per_dollar": 4.29,
    "player": "Jacoby Brissett",
    "player_id": "3257",
-   "points_above_replacement": 8.43,
+   "points_above_replacement": 8.59,
    "points_per_dollar": 12.39,
    "points_started": 24.78,
    "pos": "QB",
@@ -38736,9 +38766,9 @@
    "week": 4,
    "weekly": [
     {
-     "above_replacement": 8.43,
+     "above_replacement": 8.59,
      "points": 24.78,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 5
     }
    ],
@@ -38753,10 +38783,10 @@
    "first_week": 5,
    "outcome": "started",
    "owner_id": "422102738889867264",
-   "par_per_dollar": 1.18,
+   "par_per_dollar": 1.17,
    "player": "Cincinnati Bengals",
    "player_id": "CIN",
-   "points_above_replacement": 2.36,
+   "points_above_replacement": 2.33,
    "points_per_dollar": 4.5,
    "points_started": 9.0,
    "pos": "DEF",
@@ -38765,9 +38795,9 @@
    "week": 4,
    "weekly": [
     {
-     "above_replacement": 2.36,
+     "above_replacement": 2.33,
      "points": 9.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 5
     }
    ],
@@ -38785,7 +38815,7 @@
    "par_per_dollar": null,
    "player": "Jake Bates",
    "player_id": "11539",
-   "points_above_replacement": 1.14,
+   "points_above_replacement": 1.21,
    "points_per_dollar": null,
    "points_started": 9.0,
    "pos": "K",
@@ -38794,9 +38824,9 @@
    "week": 4,
    "weekly": [
     {
-     "above_replacement": 1.14,
+     "above_replacement": 1.21,
      "points": 9.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 5
     }
    ],
@@ -38811,10 +38841,10 @@
    "first_week": 5,
    "outcome": "started",
    "owner_id": "471359672478068736",
-   "par_per_dollar": -1.41,
+   "par_per_dollar": -1.42,
    "player": "Jacksonville Jaguars",
    "player_id": "JAX",
-   "points_above_replacement": -11.28,
+   "points_above_replacement": -11.34,
    "points_per_dollar": 0.25,
    "points_started": 2.0,
    "pos": "DEF",
@@ -38823,15 +38853,15 @@
    "week": 4,
    "weekly": [
     {
-     "above_replacement": -2.64,
+     "above_replacement": -2.67,
      "points": 4.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 5
     },
     {
-     "above_replacement": -8.64,
+     "above_replacement": -8.67,
      "points": -2.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 6
     }
    ],
@@ -38844,10 +38874,10 @@
    "first_week": 5,
    "outcome": "started",
    "owner_id": "471360899853053952",
-   "par_per_dollar": -0.13,
+   "par_per_dollar": -0.15,
    "player": "Keon Coleman",
    "player_id": "11637",
-   "points_above_replacement": -1.99,
+   "points_above_replacement": -2.2,
    "points_per_dollar": 0.48,
    "points_started": 7.2,
    "pos": "WR",
@@ -38856,9 +38886,9 @@
    "week": 4,
    "weekly": [
     {
-     "above_replacement": -1.99,
+     "above_replacement": -2.2,
      "points": 7.2,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 5
     }
    ],
@@ -38873,10 +38903,10 @@
    "first_week": 5,
    "outcome": "started",
    "owner_id": "471359444949659648",
-   "par_per_dollar": 1.79,
+   "par_per_dollar": 1.88,
    "player": "C.J. Stroud",
    "player_id": "9758",
-   "points_above_replacement": 3.59,
+   "points_above_replacement": 3.75,
    "points_per_dollar": 9.97,
    "points_started": 19.94,
    "pos": "QB",
@@ -38885,9 +38915,9 @@
    "week": 4,
    "weekly": [
     {
-     "above_replacement": 3.59,
+     "above_replacement": 3.75,
      "points": 19.94,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 5
     }
    ],
@@ -38920,10 +38950,10 @@
    "first_week": 5,
    "outcome": "started",
    "owner_id": "471366618241298432",
-   "par_per_dollar": -0.79,
+   "par_per_dollar": -0.81,
    "player": "Romeo Doubs",
    "player_id": "8121",
-   "points_above_replacement": -7.09,
+   "points_above_replacement": -7.3,
    "points_per_dollar": 0.23,
    "points_started": 2.1,
    "pos": "WR",
@@ -38932,9 +38962,9 @@
    "week": 4,
    "weekly": [
     {
-     "above_replacement": -7.09,
+     "above_replacement": -7.3,
      "points": 2.1,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 5
     }
    ],
@@ -38949,10 +38979,10 @@
    "first_week": 6,
    "outcome": "started",
    "owner_id": "423560331814510592",
-   "par_per_dollar": -6.86,
+   "par_per_dollar": -6.79,
    "player": "Nick Folk",
    "player_id": "650",
-   "points_above_replacement": -6.86,
+   "points_above_replacement": -6.79,
    "points_per_dollar": 1.0,
    "points_started": 1.0,
    "pos": "K",
@@ -38961,9 +38991,9 @@
    "week": 5,
    "weekly": [
     {
-     "above_replacement": -6.86,
+     "above_replacement": -6.79,
      "points": 1.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 6
     }
    ],
@@ -38978,10 +39008,10 @@
    "first_week": 6,
    "outcome": "started",
    "owner_id": "79761560662589440",
-   "par_per_dollar": -0.96,
+   "par_per_dollar": -1.01,
    "player": "Germie Bernard",
    "player_id": "13274",
-   "points_above_replacement": -8.68,
+   "points_above_replacement": -9.1,
    "points_per_dollar": 1.08,
    "points_started": 9.7,
    "pos": "WR",
@@ -38990,15 +39020,15 @@
    "week": 5,
    "weekly": [
     {
-     "above_replacement": -4.99,
+     "above_replacement": -5.2,
      "points": 4.2,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 7
     },
     {
-     "above_replacement": -3.69,
+     "above_replacement": -3.9,
      "points": 5.5,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 8
     }
    ],
@@ -39013,10 +39043,10 @@
    "first_week": 6,
    "outcome": "started",
    "owner_id": "79761560662589440",
-   "par_per_dollar": 0.84,
+   "par_per_dollar": 0.83,
    "player": "Baltimore Ravens",
    "player_id": "BAL",
-   "points_above_replacement": 3.36,
+   "points_above_replacement": 3.33,
    "points_per_dollar": 2.5,
    "points_started": 10.0,
    "pos": "DEF",
@@ -39025,9 +39055,9 @@
    "week": 5,
    "weekly": [
     {
-     "above_replacement": 3.36,
+     "above_replacement": 3.33,
      "points": 10.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 6
     }
    ],
@@ -39067,7 +39097,7 @@
    "par_per_dollar": 0.65,
    "player": "Dameon Pierce",
    "player_id": "8129",
-   "points_above_replacement": 3.27,
+   "points_above_replacement": 3.23,
    "points_per_dollar": 2.6,
    "points_started": 13.0,
    "pos": "RB",
@@ -39076,9 +39106,9 @@
    "week": 5,
    "weekly": [
     {
-     "above_replacement": 3.27,
+     "above_replacement": 3.23,
      "points": 13.0,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 6
     }
    ],
@@ -39093,10 +39123,10 @@
    "first_week": 6,
    "outcome": "started",
    "owner_id": "471345530597797888",
-   "par_per_dollar": 2.17,
+   "par_per_dollar": 2.33,
    "player": "Kirk Cousins",
    "player_id": "1166",
-   "points_above_replacement": 2.17,
+   "points_above_replacement": 2.33,
    "points_per_dollar": 18.52,
    "points_started": 18.52,
    "pos": "QB",
@@ -39105,9 +39135,9 @@
    "week": 5,
    "weekly": [
     {
-     "above_replacement": 2.17,
+     "above_replacement": 2.33,
      "points": 18.52,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 6
     }
    ],
@@ -39147,7 +39177,7 @@
    "par_per_dollar": null,
    "player": "New England Patriots",
    "player_id": "NE",
-   "points_above_replacement": 2.72,
+   "points_above_replacement": 2.66,
    "points_per_dollar": null,
    "points_started": 16.0,
    "pos": "DEF",
@@ -39156,15 +39186,15 @@
    "week": 5,
    "weekly": [
     {
-     "above_replacement": -0.64,
+     "above_replacement": -0.67,
      "points": 6.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 6
     },
     {
-     "above_replacement": 3.36,
+     "above_replacement": 3.33,
      "points": 10.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 8
     }
    ],
@@ -39182,7 +39212,7 @@
    "par_per_dollar": null,
    "player": "Spencer Shrader",
    "player_id": "12185",
-   "points_above_replacement": 1.84,
+   "points_above_replacement": 2.26,
    "points_per_dollar": null,
    "points_started": 49.0,
    "pos": "K",
@@ -39191,39 +39221,39 @@
    "week": 5,
    "weekly": [
     {
-     "above_replacement": 10.14,
+     "above_replacement": 10.21,
      "points": 18.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 5
     },
     {
-     "above_replacement": 0.14,
+     "above_replacement": 0.21,
      "points": 8.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 6
     },
     {
-     "above_replacement": -5.86,
+     "above_replacement": -5.79,
      "points": 2.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 7
     },
     {
-     "above_replacement": -6.86,
+     "above_replacement": -6.79,
      "points": 1.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 8
     },
     {
-     "above_replacement": 5.14,
+     "above_replacement": 5.21,
      "points": 13.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 9
     },
     {
-     "above_replacement": -0.86,
+     "above_replacement": -0.79,
      "points": 7.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 10
     }
    ],
@@ -39239,7 +39269,7 @@
    "par_per_dollar": null,
    "player": "Dominic Zvada",
    "player_id": "13833",
-   "points_above_replacement": -0.86,
+   "points_above_replacement": -0.79,
    "points_per_dollar": null,
    "points_started": 7.0,
    "pos": "K",
@@ -39248,9 +39278,9 @@
    "week": 5,
    "weekly": [
     {
-     "above_replacement": -0.86,
+     "above_replacement": -0.79,
      "points": 7.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 6
     }
    ],
@@ -39312,7 +39342,7 @@
    "par_per_dollar": null,
    "player": "Chicago Bears",
    "player_id": "CHI",
-   "points_above_replacement": -7.64,
+   "points_above_replacement": -7.67,
    "points_per_dollar": null,
    "points_started": -1.0,
    "pos": "DEF",
@@ -39321,9 +39351,9 @@
    "week": 5,
    "weekly": [
     {
-     "above_replacement": -7.64,
+     "above_replacement": -7.67,
      "points": -1.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 5
     }
    ],
@@ -39341,7 +39371,7 @@
    "par_per_dollar": null,
    "player": "Jake Bates",
    "player_id": "11539",
-   "points_above_replacement": -0.16,
+   "points_above_replacement": 0.26,
    "points_per_dollar": null,
    "points_started": 47.0,
    "pos": "K",
@@ -39350,39 +39380,39 @@
    "week": 6,
    "weekly": [
     {
-     "above_replacement": 0.14,
+     "above_replacement": 0.21,
      "points": 8.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 7
     },
     {
-     "above_replacement": -1.86,
+     "above_replacement": -1.79,
      "points": 6.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 8
     },
     {
-     "above_replacement": 5.14,
+     "above_replacement": 5.21,
      "points": 13.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 9
     },
     {
-     "above_replacement": -2.86,
+     "above_replacement": -2.79,
      "points": 5.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 10
     },
     {
-     "above_replacement": -0.86,
+     "above_replacement": -0.79,
      "points": 7.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 11
     },
     {
-     "above_replacement": 0.14,
+     "above_replacement": 0.21,
      "points": 8.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 12
     }
    ],
@@ -39395,10 +39425,10 @@
    "first_week": 6,
    "outcome": "started",
    "owner_id": "423560331814510592",
-   "par_per_dollar": -0.41,
+   "par_per_dollar": -0.38,
    "player": "Kyler Murray",
    "player_id": "5849",
-   "points_above_replacement": -2.45,
+   "points_above_replacement": -2.29,
    "points_per_dollar": 2.32,
    "points_started": 13.9,
    "pos": "QB",
@@ -39407,9 +39437,9 @@
    "week": 6,
    "weekly": [
     {
-     "above_replacement": -2.45,
+     "above_replacement": -2.29,
      "points": 13.9,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 7
     }
    ],
@@ -39422,10 +39452,10 @@
    "first_week": 6,
    "outcome": "started",
    "owner_id": "423560331814510592",
-   "par_per_dollar": -0.41,
+   "par_per_dollar": -0.42,
    "player": "San Francisco 49ers",
    "player_id": "SF",
-   "points_above_replacement": -1.64,
+   "points_above_replacement": -1.67,
    "points_per_dollar": 1.25,
    "points_started": 5.0,
    "pos": "DEF",
@@ -39434,9 +39464,9 @@
    "week": 6,
    "weekly": [
     {
-     "above_replacement": -1.64,
+     "above_replacement": -1.67,
      "points": 5.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 6
     }
    ],
@@ -39452,7 +39482,7 @@
    "par_per_dollar": null,
    "player": "C.J. Stroud",
    "player_id": "9758",
-   "points_above_replacement": 10.65,
+   "points_above_replacement": 11.45,
    "points_per_dollar": null,
    "points_started": 92.4,
    "pos": "QB",
@@ -39461,33 +39491,33 @@
    "week": 6,
    "weekly": [
     {
-     "above_replacement": 6.63,
+     "above_replacement": 6.79,
      "points": 22.98,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 6
     },
     {
-     "above_replacement": 0.17,
+     "above_replacement": 0.33,
      "points": 16.52,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 7
     },
     {
-     "above_replacement": 4.11,
+     "above_replacement": 4.27,
      "points": 20.46,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 11
     },
     {
-     "above_replacement": 7.19,
+     "above_replacement": 7.35,
      "points": 23.54,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 12
     },
     {
-     "above_replacement": -7.45,
+     "above_replacement": -7.29,
      "points": 8.9,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 15
     }
    ],
@@ -39527,7 +39557,7 @@
    "par_per_dollar": null,
    "player": "Bo Nix",
    "player_id": "11563",
-   "points_above_replacement": 8.83,
+   "points_above_replacement": 8.99,
    "points_per_dollar": null,
    "points_started": 25.18,
    "pos": "QB",
@@ -39536,9 +39566,9 @@
    "week": 6,
    "weekly": [
     {
-     "above_replacement": 8.83,
+     "above_replacement": 8.99,
      "points": 25.18,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 7
     }
    ],
@@ -39576,7 +39606,7 @@
    "par_per_dollar": -1.11,
    "player": "New York Jets",
    "player_id": "NYJ",
-   "points_above_replacement": -6.64,
+   "points_above_replacement": -6.67,
    "points_per_dollar": 0.0,
    "points_started": 0.0,
    "pos": "DEF",
@@ -39585,9 +39615,9 @@
    "week": 6,
    "weekly": [
     {
-     "above_replacement": -6.64,
+     "above_replacement": -6.67,
      "points": 0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 7
     }
    ],
@@ -39620,10 +39650,10 @@
    "first_week": 7,
    "outcome": "started",
    "owner_id": "471359444949659648",
-   "par_per_dollar": -4.21,
+   "par_per_dollar": -4.24,
    "player": "Roschon Johnson",
    "player_id": "10235",
-   "points_above_replacement": -8.43,
+   "points_above_replacement": -8.47,
    "points_per_dollar": 0.65,
    "points_started": 1.3,
    "pos": "RB",
@@ -39632,9 +39662,9 @@
    "week": 6,
    "weekly": [
     {
-     "above_replacement": -8.43,
+     "above_replacement": -8.47,
      "points": 1.3,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 7
     }
    ],
@@ -39649,10 +39679,10 @@
    "first_week": 7,
    "outcome": "started",
    "owner_id": "471366618241298432",
-   "par_per_dollar": -0.88,
+   "par_per_dollar": -0.84,
    "player": "Tyler Shough",
    "player_id": "12545",
-   "points_above_replacement": -3.53,
+   "points_above_replacement": -3.37,
    "points_per_dollar": 3.21,
    "points_started": 12.82,
    "pos": "QB",
@@ -39661,9 +39691,9 @@
    "week": 6,
    "weekly": [
     {
-     "above_replacement": -3.53,
+     "above_replacement": -3.37,
      "points": 12.82,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 7
     }
    ],
@@ -39678,10 +39708,10 @@
    "first_week": 7,
    "outcome": "started",
    "owner_id": "471366618241298432",
-   "par_per_dollar": -2.75,
+   "par_per_dollar": -2.63,
    "player": "Chase McLaughlin",
    "player_id": "6650",
-   "points_above_replacement": -11.02,
+   "points_above_replacement": -10.53,
    "points_per_dollar": 11.0,
    "points_started": 44.0,
    "pos": "K",
@@ -39690,45 +39720,45 @@
    "week": 6,
    "weekly": [
     {
-     "above_replacement": 3.14,
+     "above_replacement": 3.21,
      "points": 11.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 7
     },
     {
-     "above_replacement": 2.14,
+     "above_replacement": 2.21,
      "points": 10.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 8
     },
     {
-     "above_replacement": 2.14,
+     "above_replacement": 2.21,
      "points": 10.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 9
     },
     {
-     "above_replacement": -4.86,
+     "above_replacement": -4.79,
      "points": 3.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 11
     },
     {
-     "above_replacement": -7.86,
+     "above_replacement": -7.79,
      "points": 0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 12
     },
     {
-     "above_replacement": 0.14,
+     "above_replacement": 0.21,
      "points": 8.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 13
     },
     {
-     "above_replacement": -5.86,
+     "above_replacement": -5.79,
      "points": 2.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 14
     }
    ],
@@ -39741,56 +39771,62 @@
    "first_week": 7,
    "outcome": "started",
    "owner_id": "471368473092550656",
-   "par_per_dollar": -1.18,
+   "par_per_dollar": -0.97,
    "player": "Omar Cooper Jr.",
    "player_id": "13276",
-   "points_above_replacement": -20.04,
-   "points_per_dollar": 2.06,
-   "points_started": 35.1,
+   "points_above_replacement": -16.5,
+   "points_per_dollar": 2.9,
+   "points_started": 49.3,
    "pos": "WR",
    "roster_id": 12,
    "season": "2026",
    "week": 6,
    "weekly": [
     {
-     "above_replacement": 10.81,
+     "above_replacement": 10.6,
      "points": 20.0,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 7
     },
     {
-     "above_replacement": -9.19,
+     "above_replacement": -9.4,
      "points": 0,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 8
     },
     {
-     "above_replacement": 0.61,
+     "above_replacement": 0.4,
      "points": 9.8,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 9
     },
     {
-     "above_replacement": -9.19,
+     "above_replacement": -9.4,
      "points": 0,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 10
     },
     {
-     "above_replacement": -5.79,
+     "above_replacement": -6.0,
      "points": 3.4,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 14
     },
     {
-     "above_replacement": -7.29,
+     "above_replacement": -7.5,
      "points": 1.9,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 15
+    },
+    {
+     "above_replacement": 4.8,
+     "points": 14.2,
+     "replacement_level": 9.4,
+     "week": 16
     }
    ],
    "weeks_rostered": 12,
-   "weeks_started": 6
+   "weeks_started": 7
   },
   {
    "bid": 3,
@@ -39823,7 +39859,7 @@
    "par_per_dollar": null,
    "player": "Cam Little",
    "player_id": "11786",
-   "points_above_replacement": 18.98,
+   "points_above_replacement": 19.47,
    "points_per_dollar": null,
    "points_started": 74.0,
    "pos": "K",
@@ -39832,45 +39868,45 @@
    "week": 7,
    "weekly": [
     {
-     "above_replacement": -1.86,
+     "above_replacement": -1.79,
      "points": 6.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 8
     },
     {
-     "above_replacement": 7.14,
+     "above_replacement": 7.21,
      "points": 15.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 9
     },
     {
-     "above_replacement": 8.14,
+     "above_replacement": 8.21,
      "points": 16.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 10
     },
     {
-     "above_replacement": 4.14,
+     "above_replacement": 4.21,
      "points": 12.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 11
     },
     {
-     "above_replacement": 6.14,
+     "above_replacement": 6.21,
      "points": 14.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 12
     },
     {
-     "above_replacement": -5.86,
+     "above_replacement": -5.79,
      "points": 2.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 13
     },
     {
-     "above_replacement": 1.14,
+     "above_replacement": 1.21,
      "points": 9.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 14
     }
    ],
@@ -39885,38 +39921,44 @@
    "first_week": 8,
    "outcome": "started",
    "owner_id": "79761560662589440",
-   "par_per_dollar": -0.51,
+   "par_per_dollar": 1.2,
    "player": "Caleb Douglas",
    "player_id": "13296",
-   "points_above_replacement": -3.57,
-   "points_per_dollar": 3.43,
-   "points_started": 24.0,
+   "points_above_replacement": 8.4,
+   "points_per_dollar": 6.57,
+   "points_started": 46.0,
    "pos": "WR",
    "roster_id": 4,
    "season": "2026",
    "week": 7,
    "weekly": [
     {
-     "above_replacement": 0.81,
+     "above_replacement": 0.6,
      "points": 10.0,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 9
     },
     {
-     "above_replacement": 1.71,
+     "above_replacement": 1.5,
      "points": 10.9,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 14
     },
     {
-     "above_replacement": -6.09,
+     "above_replacement": -6.3,
      "points": 3.1,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 15
+    },
+    {
+     "above_replacement": 12.6,
+     "points": 22.0,
+     "replacement_level": 9.4,
+     "week": 16
     }
    ],
    "weeks_rostered": 11,
-   "weeks_started": 3
+   "weeks_started": 4
   },
   {
    "bid": 5,
@@ -39924,10 +39966,10 @@
    "first_week": 7,
    "outcome": "started",
    "owner_id": "79761560662589440",
-   "par_per_dollar": 1.96,
+   "par_per_dollar": 1.93,
    "player": "Jacksonville Jaguars",
    "player_id": "JAX",
-   "points_above_replacement": 9.8,
+   "points_above_replacement": 9.65,
    "points_per_dollar": 8.6,
    "points_started": 43.0,
    "pos": "DEF",
@@ -39936,33 +39978,33 @@
    "week": 7,
    "weekly": [
     {
-     "above_replacement": 13.36,
+     "above_replacement": 13.33,
      "points": 20.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 8
     },
     {
-     "above_replacement": 5.36,
+     "above_replacement": 5.33,
      "points": 12.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 9
     },
     {
-     "above_replacement": -3.64,
+     "above_replacement": -3.67,
      "points": 3.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 10
     },
     {
-     "above_replacement": -1.64,
+     "above_replacement": -1.67,
      "points": 5.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 11
     },
     {
-     "above_replacement": -3.64,
+     "above_replacement": -3.67,
      "points": 3.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 12
     }
    ],
@@ -39999,10 +40041,10 @@
    "first_week": 8,
    "outcome": "started",
    "owner_id": "471345530597797888",
-   "par_per_dollar": -0.95,
+   "par_per_dollar": -0.79,
    "player": "Dallas Goedert",
    "player_id": "5022",
-   "points_above_replacement": -4.75,
+   "points_above_replacement": -3.97,
    "points_per_dollar": 3.4,
    "points_started": 17.0,
    "pos": "TE",
@@ -40011,21 +40053,21 @@
    "week": 7,
    "weekly": [
     {
-     "above_replacement": -2.05,
+     "above_replacement": -1.79,
      "points": 5.2,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 8
     },
     {
-     "above_replacement": 0.25,
+     "above_replacement": 0.51,
      "points": 7.5,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 9
     },
     {
-     "above_replacement": -2.95,
+     "above_replacement": -2.69,
      "points": 4.3,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 11
     }
    ],
@@ -40060,56 +40102,62 @@
    "first_week": 8,
    "outcome": "started",
    "owner_id": "383681356686950400",
-   "par_per_dollar": 0.23,
+   "par_per_dollar": 0.41,
    "player": "Houston Texans",
    "player_id": "HOU",
-   "points_above_replacement": 4.16,
-   "points_per_dollar": 2.44,
-   "points_started": 44.0,
+   "points_above_replacement": 7.31,
+   "points_per_dollar": 3.0,
+   "points_started": 54.0,
    "pos": "DEF",
    "roster_id": 1,
    "season": "2026",
    "week": 8,
    "weekly": [
     {
-     "above_replacement": 5.36,
+     "above_replacement": 5.33,
      "points": 12.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 9
     },
     {
-     "above_replacement": -0.64,
+     "above_replacement": -0.67,
      "points": 6.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 10
     },
     {
-     "above_replacement": 8.36,
+     "above_replacement": 8.33,
      "points": 15.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 11
     },
     {
-     "above_replacement": -4.64,
+     "above_replacement": -4.67,
      "points": 2.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 12
     },
     {
-     "above_replacement": -2.64,
+     "above_replacement": -2.67,
      "points": 4.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 13
     },
     {
-     "above_replacement": -1.64,
+     "above_replacement": -1.67,
      "points": 5.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 14
+    },
+    {
+     "above_replacement": 3.33,
+     "points": 10.0,
+     "replacement_level": 6.67,
+     "week": 16
     }
    ],
    "weeks_rostered": 11,
-   "weeks_started": 6
+   "weeks_started": 7
   },
   {
    "bid": 4,
@@ -40119,10 +40167,10 @@
    "first_week": 8,
    "outcome": "started",
    "owner_id": "79761560662589440",
-   "par_per_dollar": 2.0,
+   "par_per_dollar": 2.12,
    "player": "Ka'imi Fairbairn",
    "player_id": "3451",
-   "points_above_replacement": 7.98,
+   "points_above_replacement": 8.47,
    "points_per_dollar": 15.75,
    "points_started": 63.0,
    "pos": "K",
@@ -40131,45 +40179,45 @@
    "week": 8,
    "weekly": [
     {
-     "above_replacement": 7.14,
+     "above_replacement": 7.21,
      "points": 15.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 9
     },
     {
-     "above_replacement": -1.86,
+     "above_replacement": -1.79,
      "points": 6.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 10
     },
     {
-     "above_replacement": -1.86,
+     "above_replacement": -1.79,
      "points": 6.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 11
     },
     {
-     "above_replacement": 6.14,
+     "above_replacement": 6.21,
      "points": 14.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 12
     },
     {
-     "above_replacement": -4.86,
+     "above_replacement": -4.79,
      "points": 3.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 13
     },
     {
-     "above_replacement": 6.14,
+     "above_replacement": 6.21,
      "points": 14.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 14
     },
     {
-     "above_replacement": -2.86,
+     "above_replacement": -2.79,
      "points": 5.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 15
     }
    ],
@@ -40187,41 +40235,47 @@
    "par_per_dollar": null,
    "player": "Cleveland Browns",
    "player_id": "CLE",
-   "points_above_replacement": -1.56,
+   "points_above_replacement": 9.65,
    "points_per_dollar": null,
-   "points_started": 25.0,
+   "points_started": 43.0,
    "pos": "DEF",
    "roster_id": 5,
    "season": "2026",
    "week": 8,
    "weekly": [
     {
-     "above_replacement": -2.64,
+     "above_replacement": -2.67,
      "points": 4.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 8
     },
     {
-     "above_replacement": 1.36,
+     "above_replacement": 1.33,
      "points": 8.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 9
     },
     {
-     "above_replacement": -1.64,
+     "above_replacement": -1.67,
      "points": 5.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 10
     },
     {
-     "above_replacement": 1.36,
+     "above_replacement": 1.33,
      "points": 8.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 14
+    },
+    {
+     "above_replacement": 11.33,
+     "points": 18.0,
+     "replacement_level": 6.67,
+     "week": 16
     }
    ],
    "weeks_rostered": 11,
-   "weeks_started": 4
+   "weeks_started": 5
   },
   {
    "bid": 1,
@@ -40229,10 +40283,10 @@
    "first_week": 8,
    "outcome": "started",
    "owner_id": "471345530597797888",
-   "par_per_dollar": 7.36,
+   "par_per_dollar": 7.33,
    "player": "New York Giants",
    "player_id": "NYG",
-   "points_above_replacement": 7.36,
+   "points_above_replacement": 7.33,
    "points_per_dollar": 14.0,
    "points_started": 14.0,
    "pos": "DEF",
@@ -40241,9 +40295,9 @@
    "week": 8,
    "weekly": [
     {
-     "above_replacement": 7.36,
+     "above_replacement": 7.33,
      "points": 14.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 9
     }
    ],
@@ -40276,10 +40330,10 @@
    "first_week": 9,
    "outcome": "started",
    "owner_id": "471345530597797888",
-   "par_per_dollar": 1.51,
+   "par_per_dollar": 1.67,
    "player": "Patrick Mahomes",
    "player_id": "4046",
-   "points_above_replacement": 9.04,
+   "points_above_replacement": 10.0,
    "points_per_dollar": 17.86,
    "points_started": 107.14,
    "pos": "QB",
@@ -40288,39 +40342,39 @@
    "week": 8,
    "weekly": [
     {
-     "above_replacement": -0.87,
+     "above_replacement": -0.71,
      "points": 15.48,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 9
     },
     {
-     "above_replacement": 19.07,
+     "above_replacement": 19.23,
      "points": 35.42,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 10
     },
     {
-     "above_replacement": 8.61,
+     "above_replacement": 8.77,
      "points": 24.96,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 11
     },
     {
-     "above_replacement": -11.19,
+     "above_replacement": -11.03,
      "points": 5.16,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 12
     },
     {
-     "above_replacement": -3.15,
+     "above_replacement": -2.99,
      "points": 13.2,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 13
     },
     {
-     "above_replacement": -3.43,
+     "above_replacement": -3.27,
      "points": 12.92,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 14
     }
    ],
@@ -40360,7 +40414,7 @@
    "par_per_dollar": null,
    "player": "Kansas City Chiefs",
    "player_id": "KC",
-   "points_above_replacement": 5.36,
+   "points_above_replacement": 5.33,
    "points_per_dollar": null,
    "points_started": 12.0,
    "pos": "DEF",
@@ -40369,9 +40423,9 @@
    "week": 8,
    "weekly": [
     {
-     "above_replacement": 5.36,
+     "above_replacement": 5.33,
      "points": 12.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 9
     }
    ],
@@ -40386,44 +40440,50 @@
    "first_week": 8,
    "outcome": "started",
    "owner_id": "471359444949659648",
-   "par_per_dollar": -0.68,
+   "par_per_dollar": -1.34,
    "player": "Kyle Monangai",
    "player_id": "12534",
-   "points_above_replacement": -2.72,
-   "points_per_dollar": 9.05,
-   "points_started": 36.2,
+   "points_above_replacement": -5.35,
+   "points_per_dollar": 10.88,
+   "points_started": 43.5,
    "pos": "RB",
    "roster_id": 10,
    "season": "2026",
    "week": 8,
    "weekly": [
     {
-     "above_replacement": -7.93,
+     "above_replacement": -7.97,
      "points": 1.8,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 11
     },
     {
-     "above_replacement": -3.43,
+     "above_replacement": -3.47,
      "points": 6.3,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 13
     },
     {
-     "above_replacement": 5.97,
+     "above_replacement": 5.93,
      "points": 15.7,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 14
     },
     {
-     "above_replacement": 2.67,
+     "above_replacement": 2.63,
      "points": 12.4,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 15
+    },
+    {
+     "above_replacement": -2.47,
+     "points": 7.3,
+     "replacement_level": 9.77,
+     "week": 16
     }
    ],
    "weeks_rostered": 11,
-   "weeks_started": 4
+   "weeks_started": 5
   },
   {
    "bid": 32,
@@ -40433,10 +40493,10 @@
    "first_week": 10,
    "outcome": "started",
    "owner_id": "383681356686950400",
-   "par_per_dollar": -0.17,
+   "par_per_dollar": -0.18,
    "player": "Tank Dell",
    "player_id": "9502",
-   "points_above_replacement": -5.59,
+   "points_above_replacement": -5.8,
    "points_per_dollar": 0.11,
    "points_started": 3.6,
    "pos": "WR",
@@ -40445,9 +40505,9 @@
    "week": 9,
    "weekly": [
     {
-     "above_replacement": -5.59,
+     "above_replacement": -5.8,
      "points": 3.6,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 10
     }
    ],
@@ -40462,10 +40522,10 @@
    "first_week": 10,
    "outcome": "started",
    "owner_id": "423560331814510592",
-   "par_per_dollar": -1.18,
+   "par_per_dollar": -1.19,
    "player": "Corey Kiner",
    "player_id": "12491",
-   "points_above_replacement": -14.16,
+   "points_above_replacement": -14.24,
    "points_per_dollar": 0.44,
    "points_started": 5.3,
    "pos": "RB",
@@ -40474,15 +40534,15 @@
    "week": 9,
    "weekly": [
     {
-     "above_replacement": -7.23,
+     "above_replacement": -7.27,
      "points": 2.5,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 10
     },
     {
-     "above_replacement": -6.93,
+     "above_replacement": -6.97,
      "points": 2.8,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 12
     }
    ],
@@ -40497,10 +40557,10 @@
    "first_week": 9,
    "outcome": "started",
    "owner_id": "471083964757438464",
-   "par_per_dollar": -0.85,
+   "par_per_dollar": -0.92,
    "player": "Germie Bernard",
    "player_id": "13274",
-   "points_above_replacement": -5.08,
+   "points_above_replacement": -5.5,
    "points_per_dollar": 2.22,
    "points_started": 13.3,
    "pos": "WR",
@@ -40509,15 +40569,15 @@
    "week": 9,
    "weekly": [
     {
-     "above_replacement": -2.19,
+     "above_replacement": -2.4,
      "points": 7.0,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 11
     },
     {
-     "above_replacement": -2.89,
+     "above_replacement": -3.1,
      "points": 6.3,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 12
     }
    ],
@@ -40535,7 +40595,7 @@
    "par_per_dollar": null,
    "player": "Chris Boswell",
    "player_id": "1945",
-   "points_above_replacement": 1.7,
+   "points_above_replacement": 2.05,
    "points_per_dollar": null,
    "points_started": 41.0,
    "pos": "K",
@@ -40544,33 +40604,33 @@
    "week": 9,
    "weekly": [
     {
-     "above_replacement": -3.86,
+     "above_replacement": -3.79,
      "points": 4.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 10
     },
     {
-     "above_replacement": 3.14,
+     "above_replacement": 3.21,
      "points": 11.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 11
     },
     {
-     "above_replacement": 1.14,
+     "above_replacement": 1.21,
      "points": 9.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 12
     },
     {
-     "above_replacement": -0.86,
+     "above_replacement": -0.79,
      "points": 7.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 13
     },
     {
-     "above_replacement": 2.14,
+     "above_replacement": 2.21,
      "points": 10.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 14
     }
    ],
@@ -40608,7 +40668,7 @@
    "par_per_dollar": null,
    "player": "Darren Waller",
    "player_id": "2505",
-   "points_above_replacement": -3.85,
+   "points_above_replacement": -3.59,
    "points_per_dollar": null,
    "points_started": 3.4,
    "pos": "TE",
@@ -40617,9 +40677,9 @@
    "week": 9,
    "weekly": [
     {
-     "above_replacement": -3.85,
+     "above_replacement": -3.59,
      "points": 3.4,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 10
     }
    ],
@@ -40655,7 +40715,7 @@
    "par_per_dollar": null,
    "player": "Chimere Dike",
    "player_id": "12540",
-   "points_above_replacement": -6.09,
+   "points_above_replacement": -6.3,
    "points_per_dollar": null,
    "points_started": 3.1,
    "pos": "WR",
@@ -40664,9 +40724,9 @@
    "week": 9,
    "weekly": [
     {
-     "above_replacement": -6.09,
+     "above_replacement": -6.3,
      "points": 3.1,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 10
     }
    ],
@@ -40681,10 +40741,10 @@
    "first_week": 10,
    "outcome": "started",
    "owner_id": "471359444949659648",
-   "par_per_dollar": -2.21,
+   "par_per_dollar": -2.22,
    "player": "San Francisco 49ers",
    "player_id": "SF",
-   "points_above_replacement": -6.64,
+   "points_above_replacement": -6.67,
    "points_per_dollar": 0.0,
    "points_started": 0.0,
    "pos": "DEF",
@@ -40693,9 +40753,9 @@
    "week": 9,
    "weekly": [
     {
-     "above_replacement": -6.64,
+     "above_replacement": -6.67,
      "points": 0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 10
     }
    ],
@@ -40708,10 +40768,10 @@
    "first_week": 10,
    "outcome": "started",
    "owner_id": "471359444949659648",
-   "par_per_dollar": -3.48,
+   "par_per_dollar": -3.42,
    "player": "Geno Smith",
    "player_id": "1373",
-   "points_above_replacement": -10.43,
+   "points_above_replacement": -10.27,
    "points_per_dollar": 1.97,
    "points_started": 5.92,
    "pos": "QB",
@@ -40720,9 +40780,9 @@
    "week": 9,
    "weekly": [
     {
-     "above_replacement": -10.43,
+     "above_replacement": -10.27,
      "points": 5.92,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 10
     }
    ],
@@ -40737,10 +40797,10 @@
    "first_week": 10,
    "outcome": "started",
    "owner_id": "471366618241298432",
-   "par_per_dollar": 0.05,
+   "par_per_dollar": 0.07,
    "player": "Eddy Pineiro",
    "player_id": "5189",
-   "points_above_replacement": 0.14,
+   "points_above_replacement": 0.21,
    "points_per_dollar": 2.67,
    "points_started": 8.0,
    "pos": "K",
@@ -40749,9 +40809,9 @@
    "week": 9,
    "weekly": [
     {
-     "above_replacement": 0.14,
+     "above_replacement": 0.21,
      "points": 8.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 10
     }
    ],
@@ -40769,7 +40829,7 @@
    "par_per_dollar": -0.53,
    "player": "Green Bay Packers",
    "player_id": "GB",
-   "points_above_replacement": -2.64,
+   "points_above_replacement": -2.67,
    "points_per_dollar": 0.8,
    "points_started": 4.0,
    "pos": "DEF",
@@ -40778,9 +40838,9 @@
    "week": 9,
    "weekly": [
     {
-     "above_replacement": -2.64,
+     "above_replacement": -2.67,
      "points": 4.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 10
     }
    ],
@@ -40793,44 +40853,50 @@
    "first_week": 11,
    "outcome": "started",
    "owner_id": "79761560662589440",
-   "par_per_dollar": 21.22,
+   "par_per_dollar": 12.17,
    "player": "Cam Ward",
    "player_id": "12522",
-   "points_above_replacement": 21.22,
-   "points_per_dollar": 86.62,
-   "points_started": 86.62,
+   "points_above_replacement": 12.17,
+   "points_per_dollar": 93.12,
+   "points_started": 93.12,
    "pos": "QB",
    "roster_id": 4,
    "season": "2026",
    "week": 10,
    "weekly": [
     {
-     "above_replacement": 5.87,
+     "above_replacement": 6.03,
      "points": 22.22,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 11
     },
     {
-     "above_replacement": 9.75,
+     "above_replacement": 9.91,
      "points": 26.1,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 13
     },
     {
-     "above_replacement": 4.19,
+     "above_replacement": 4.35,
      "points": 20.54,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 14
     },
     {
-     "above_replacement": 1.41,
+     "above_replacement": 1.57,
      "points": 17.76,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 15
+    },
+    {
+     "above_replacement": -9.69,
+     "points": 6.5,
+     "replacement_level": 16.19,
+     "week": 16
     }
    ],
    "weeks_rostered": 8,
-   "weeks_started": 4
+   "weeks_started": 5
   },
   {
    "bid": 0,
@@ -40865,7 +40931,7 @@
    "par_per_dollar": null,
    "player": "Xavier Hutchinson",
    "player_id": "10218",
-   "points_above_replacement": -6.89,
+   "points_above_replacement": -7.1,
    "points_per_dollar": null,
    "points_started": 2.3,
    "pos": "WR",
@@ -40874,9 +40940,9 @@
    "week": 10,
    "weekly": [
     {
-     "above_replacement": -6.89,
+     "above_replacement": -7.1,
      "points": 2.3,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 11
     }
    ],
@@ -40891,10 +40957,10 @@
    "first_week": 10,
    "outcome": "started",
    "owner_id": "471359444949659648",
-   "par_per_dollar": -0.44,
+   "par_per_dollar": -0.43,
    "player": "Bo Nix",
    "player_id": "11563",
-   "points_above_replacement": -4.85,
+   "points_above_replacement": -4.69,
    "points_per_dollar": 1.05,
    "points_started": 11.5,
    "pos": "QB",
@@ -40903,9 +40969,9 @@
    "week": 10,
    "weekly": [
     {
-     "above_replacement": -4.85,
+     "above_replacement": -4.69,
      "points": 11.5,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 11
     }
    ],
@@ -40918,10 +40984,10 @@
    "first_week": 11,
    "outcome": "started",
    "owner_id": "471359444949659648",
-   "par_per_dollar": -0.19,
+   "par_per_dollar": -0.12,
    "player": "Pat Freiermuth",
    "player_id": "7600",
-   "points_above_replacement": -0.75,
+   "points_above_replacement": -0.49,
    "points_per_dollar": 1.62,
    "points_started": 6.5,
    "pos": "TE",
@@ -40930,9 +40996,9 @@
    "week": 10,
    "weekly": [
     {
-     "above_replacement": -0.75,
+     "above_replacement": -0.49,
      "points": 6.5,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 11
     }
    ],
@@ -40947,38 +41013,44 @@
    "first_week": 10,
    "outcome": "started",
    "owner_id": "471366618241298432",
-   "par_per_dollar": -1.23,
+   "par_per_dollar": 0.08,
    "player": "Tampa Bay Buccaneers",
    "player_id": "TB",
-   "points_above_replacement": -4.92,
-   "points_per_dollar": 3.75,
-   "points_started": 15.0,
+   "points_above_replacement": 0.32,
+   "points_per_dollar": 6.75,
+   "points_started": 27.0,
    "pos": "DEF",
    "roster_id": 11,
    "season": "2026",
    "week": 10,
    "weekly": [
     {
-     "above_replacement": -11.64,
+     "above_replacement": -11.67,
      "points": -5.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 12
     },
     {
-     "above_replacement": 4.36,
+     "above_replacement": 4.33,
      "points": 11.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 13
     },
     {
-     "above_replacement": 2.36,
+     "above_replacement": 2.33,
      "points": 9.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 14
+    },
+    {
+     "above_replacement": 5.33,
+     "points": 12.0,
+     "replacement_level": 6.67,
+     "week": 16
     }
    ],
    "weeks_rostered": 9,
-   "weeks_started": 3
+   "weeks_started": 4
   },
   {
    "bid": 5,
@@ -40991,7 +41063,7 @@
    "par_per_dollar": 0.47,
    "player": "Kansas City Chiefs",
    "player_id": "KC",
-   "points_above_replacement": 2.36,
+   "points_above_replacement": 2.33,
    "points_per_dollar": 1.8,
    "points_started": 9.0,
    "pos": "DEF",
@@ -41000,9 +41072,9 @@
    "week": 10,
    "weekly": [
     {
-     "above_replacement": 2.36,
+     "above_replacement": 2.33,
      "points": 9.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 11
     }
    ],
@@ -41017,10 +41089,10 @@
    "first_week": 10,
    "outcome": "started",
    "owner_id": "471366618241298432",
-   "par_per_dollar": 6.62,
+   "par_per_dollar": 6.3,
    "player": "Khalil Shakir",
    "player_id": "8134",
-   "points_above_replacement": 13.23,
+   "points_above_replacement": 12.6,
    "points_per_dollar": 20.4,
    "points_started": 40.8,
    "pos": "WR",
@@ -41029,21 +41101,21 @@
    "week": 10,
    "weekly": [
     {
-     "above_replacement": -2.69,
+     "above_replacement": -2.9,
      "points": 6.5,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 10
     },
     {
-     "above_replacement": 8.31,
+     "above_replacement": 8.1,
      "points": 17.5,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 13
     },
     {
-     "above_replacement": 7.61,
+     "above_replacement": 7.4,
      "points": 16.8,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 14
     }
    ],
@@ -41061,7 +41133,7 @@
    "par_per_dollar": null,
    "player": "Washington Commanders",
    "player_id": "WAS",
-   "points_above_replacement": 5.72,
+   "points_above_replacement": 5.66,
    "points_per_dollar": null,
    "points_started": 19.0,
    "pos": "DEF",
@@ -41070,15 +41142,15 @@
    "week": 11,
    "weekly": [
     {
-     "above_replacement": 12.36,
+     "above_replacement": 12.33,
      "points": 19.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 12
     },
     {
-     "above_replacement": -6.64,
+     "above_replacement": -6.67,
      "points": 0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 13
     }
    ],
@@ -41093,10 +41165,10 @@
    "first_week": 12,
    "outcome": "started",
    "owner_id": "79761560662589440",
-   "par_per_dollar": -0.67,
+   "par_per_dollar": -0.7,
    "player": "Antonio Williams",
    "player_id": "13301",
-   "points_above_replacement": -3.99,
+   "points_above_replacement": -4.2,
    "points_per_dollar": 0.87,
    "points_started": 5.2,
    "pos": "WR",
@@ -41105,9 +41177,9 @@
    "week": 11,
    "weekly": [
     {
-     "above_replacement": -3.99,
+     "above_replacement": -4.2,
      "points": 5.2,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 12
     }
    ],
@@ -41144,10 +41216,10 @@
    "first_week": 12,
    "outcome": "started",
    "owner_id": "471345530597797888",
-   "par_per_dollar": -3.01,
+   "par_per_dollar": -2.82,
    "player": "Chig Okonkwo",
    "player_id": "8210",
-   "points_above_replacement": -12.05,
+   "points_above_replacement": -11.27,
    "points_per_dollar": 2.42,
    "points_started": 9.7,
    "pos": "TE",
@@ -41156,21 +41228,21 @@
    "week": 11,
    "weekly": [
     {
-     "above_replacement": -2.45,
+     "above_replacement": -2.19,
      "points": 4.8,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 12
     },
     {
-     "above_replacement": -5.05,
+     "above_replacement": -4.79,
      "points": 2.2,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 13
     },
     {
-     "above_replacement": -4.55,
+     "above_replacement": -4.29,
      "points": 2.7,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 14
     }
    ],
@@ -41188,7 +41260,7 @@
    "par_per_dollar": 1.47,
    "player": "New York Jets",
    "player_id": "NYJ",
-   "points_above_replacement": 7.36,
+   "points_above_replacement": 7.33,
    "points_per_dollar": 2.8,
    "points_started": 14.0,
    "pos": "DEF",
@@ -41197,9 +41269,9 @@
    "week": 11,
    "weekly": [
     {
-     "above_replacement": 7.36,
+     "above_replacement": 7.33,
      "points": 14.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 12
     }
    ],
@@ -41214,10 +41286,10 @@
    "first_week": 12,
    "outcome": "started",
    "owner_id": "471366618241298432",
-   "par_per_dollar": 10.57,
+   "par_per_dollar": 10.53,
    "player": "Tyler Allgeier",
    "player_id": "8132",
-   "points_above_replacement": 10.57,
+   "points_above_replacement": 10.53,
    "points_per_dollar": 20.3,
    "points_started": 20.3,
    "pos": "RB",
@@ -41226,9 +41298,9 @@
    "week": 11,
    "weekly": [
     {
-     "above_replacement": 10.57,
+     "above_replacement": 10.53,
      "points": 20.3,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 13
     }
    ],
@@ -41246,7 +41318,7 @@
    "par_per_dollar": null,
    "player": "Drew Stevens",
    "player_id": "13968",
-   "points_above_replacement": 1.28,
+   "points_above_replacement": 1.42,
    "points_per_dollar": null,
    "points_started": 17.0,
    "pos": "K",
@@ -41255,15 +41327,15 @@
    "week": 12,
    "weekly": [
     {
-     "above_replacement": 0.14,
+     "above_replacement": 0.21,
      "points": 8.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 13
     },
     {
-     "above_replacement": 1.14,
+     "above_replacement": 1.21,
      "points": 9.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 14
     }
    ],
@@ -41278,10 +41350,10 @@
    "first_week": 13,
    "outcome": "started",
    "owner_id": "79761560662589440",
-   "par_per_dollar": -0.83,
+   "par_per_dollar": -0.86,
    "player": "Malachi Fields",
    "player_id": "13285",
-   "points_above_replacement": -5.79,
+   "points_above_replacement": -6.0,
    "points_per_dollar": 0.49,
    "points_started": 3.4,
    "pos": "WR",
@@ -41290,9 +41362,9 @@
    "week": 12,
    "weekly": [
     {
-     "above_replacement": -5.79,
+     "above_replacement": -6.0,
      "points": 3.4,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 13
     }
    ],
@@ -41307,10 +41379,10 @@
    "first_week": 13,
    "outcome": "started",
    "owner_id": "79761560662589440",
-   "par_per_dollar": 1.54,
+   "par_per_dollar": 1.53,
    "player": "Green Bay Packers",
    "player_id": "GB",
-   "points_above_replacement": 7.72,
+   "points_above_replacement": 7.66,
    "points_per_dollar": 4.2,
    "points_started": 21.0,
    "pos": "DEF",
@@ -41319,15 +41391,15 @@
    "week": 12,
    "weekly": [
     {
-     "above_replacement": 4.36,
+     "above_replacement": 4.33,
      "points": 11.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 13
     },
     {
-     "above_replacement": 3.36,
+     "above_replacement": 3.33,
      "points": 10.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 15
     }
    ],
@@ -41389,7 +41461,7 @@
    "par_per_dollar": null,
    "player": "Cincinnati Bengals",
    "player_id": "CIN",
-   "points_above_replacement": -4.64,
+   "points_above_replacement": -4.67,
    "points_per_dollar": null,
    "points_started": 2.0,
    "pos": "DEF",
@@ -41398,9 +41470,9 @@
    "week": 12,
    "weekly": [
     {
-     "above_replacement": -4.64,
+     "above_replacement": -4.67,
      "points": 2.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 13
     }
    ],
@@ -41484,7 +41556,7 @@
    "par_per_dollar": -0.62,
    "player": "Sione Vaki",
    "player_id": "11729",
-   "points_above_replacement": -4.33,
+   "points_above_replacement": -4.37,
    "points_per_dollar": 0.77,
    "points_started": 5.4,
    "pos": "RB",
@@ -41493,9 +41565,9 @@
    "week": 13,
    "weekly": [
     {
-     "above_replacement": -4.33,
+     "above_replacement": -4.37,
      "points": 5.4,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 14
     }
    ],
@@ -41510,10 +41582,10 @@
    "first_week": 14,
    "outcome": "started",
    "owner_id": "79761560662589440",
-   "par_per_dollar": -0.96,
+   "par_per_dollar": -0.92,
    "player": "AJ Barner",
    "player_id": "11603",
-   "points_above_replacement": -5.75,
+   "points_above_replacement": -5.49,
    "points_per_dollar": 0.25,
    "points_started": 1.5,
    "pos": "TE",
@@ -41522,9 +41594,9 @@
    "week": 13,
    "weekly": [
     {
-     "above_replacement": -5.75,
+     "above_replacement": -5.49,
      "points": 1.5,
-     "replacement_level": 7.25,
+     "replacement_level": 6.99,
      "week": 14
     }
    ],
@@ -41539,32 +41611,38 @@
    "first_week": 14,
    "outcome": "started",
    "owner_id": "471345530597797888",
-   "par_per_dollar": 2.57,
+   "par_per_dollar": 4.62,
    "player": "Pat Bryant",
    "player_id": "12492",
-   "points_above_replacement": 15.42,
-   "points_per_dollar": 5.63,
-   "points_started": 33.8,
+   "points_above_replacement": 27.7,
+   "points_per_dollar": 9.32,
+   "points_started": 55.9,
    "pos": "WR",
    "roster_id": 6,
    "season": "2026",
    "week": 13,
    "weekly": [
     {
-     "above_replacement": 6.71,
+     "above_replacement": 6.5,
      "points": 15.9,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 14
     },
     {
-     "above_replacement": 8.71,
+     "above_replacement": 8.5,
      "points": 17.9,
-     "replacement_level": 9.19,
+     "replacement_level": 9.4,
      "week": 15
+    },
+    {
+     "above_replacement": 12.7,
+     "points": 22.1,
+     "replacement_level": 9.4,
+     "week": 16
     }
    ],
    "weeks_rostered": 5,
-   "weeks_started": 2
+   "weeks_started": 3
   },
   {
    "bid": 0,
@@ -41577,7 +41655,7 @@
    "par_per_dollar": null,
    "player": "Jason Myers",
    "player_id": "2747",
-   "points_above_replacement": 0.14,
+   "points_above_replacement": 0.21,
    "points_per_dollar": null,
    "points_started": 8.0,
    "pos": "K",
@@ -41586,9 +41664,9 @@
    "week": 13,
    "weekly": [
     {
-     "above_replacement": 0.14,
+     "above_replacement": 0.21,
      "points": 8.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 14
     }
    ],
@@ -41603,10 +41681,10 @@
    "first_week": 13,
    "outcome": "started",
    "owner_id": "471345530597797888",
-   "par_per_dollar": -6.64,
+   "par_per_dollar": -6.67,
    "player": "Chicago Bears",
    "player_id": "CHI",
-   "points_above_replacement": -6.64,
+   "points_above_replacement": -6.67,
    "points_per_dollar": 0.0,
    "points_started": 0.0,
    "pos": "DEF",
@@ -41615,9 +41693,9 @@
    "week": 13,
    "weekly": [
     {
-     "above_replacement": -6.64,
+     "above_replacement": -6.67,
      "points": 0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 14
     }
    ],
@@ -41654,26 +41732,32 @@
    "first_week": 14,
    "outcome": "started",
    "owner_id": "471359672478068736",
-   "par_per_dollar": -0.26,
+   "par_per_dollar": -0.03,
    "player": "Detroit Lions",
    "player_id": "DET",
-   "points_above_replacement": -2.64,
-   "points_per_dollar": 0.4,
-   "points_started": 4.0,
+   "points_above_replacement": -0.34,
+   "points_per_dollar": 1.3,
+   "points_started": 13.0,
    "pos": "DEF",
    "roster_id": 8,
    "season": "2026",
    "week": 13,
    "weekly": [
     {
-     "above_replacement": -2.64,
+     "above_replacement": -2.67,
      "points": 4.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 14
+    },
+    {
+     "above_replacement": 2.33,
+     "points": 9.0,
+     "replacement_level": 6.67,
+     "week": 16
     }
    ],
    "weeks_rostered": 5,
-   "weeks_started": 1
+   "weeks_started": 2
   },
   {
    "bid": 0,
@@ -41686,7 +41770,7 @@
    "par_per_dollar": null,
    "player": "Jake Bates",
    "player_id": "11539",
-   "points_above_replacement": -0.86,
+   "points_above_replacement": -0.79,
    "points_per_dollar": null,
    "points_started": 7.0,
    "pos": "K",
@@ -41695,9 +41779,9 @@
    "week": 13,
    "weekly": [
     {
-     "above_replacement": -0.86,
+     "above_replacement": -0.79,
      "points": 7.0,
-     "replacement_level": 7.86,
+     "replacement_level": 7.79,
      "week": 13
     }
    ],
@@ -41750,32 +41834,38 @@
    "first_week": 13,
    "outcome": "started",
    "owner_id": "471359444949659648",
-   "par_per_dollar": -0.28,
+   "par_per_dollar": 7.99,
    "player": "New York Jets",
    "player_id": "NYJ",
-   "points_above_replacement": -0.28,
-   "points_per_dollar": 13.0,
-   "points_started": 13.0,
+   "points_above_replacement": 7.99,
+   "points_per_dollar": 28.0,
+   "points_started": 28.0,
    "pos": "DEF",
    "roster_id": 10,
    "season": "2026",
    "week": 13,
    "weekly": [
     {
-     "above_replacement": -2.64,
+     "above_replacement": -2.67,
      "points": 4.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 14
     },
     {
-     "above_replacement": 2.36,
+     "above_replacement": 2.33,
      "points": 9.0,
-     "replacement_level": 6.64,
+     "replacement_level": 6.67,
      "week": 15
+    },
+    {
+     "above_replacement": 8.33,
+     "points": 15.0,
+     "replacement_level": 6.67,
+     "week": 16
     }
    ],
    "weeks_rostered": 6,
-   "weeks_started": 2
+   "weeks_started": 3
   },
   {
    "bid": 0,
@@ -41783,21 +41873,28 @@
     "Tucker Kraft"
    ],
    "first_week": 15,
-   "outcome": "never_started",
+   "outcome": "started",
    "owner_id": "383681356686950400",
    "par_per_dollar": null,
    "player": "Tommy Tremble",
    "player_id": "7694",
-   "points_above_replacement": 0.0,
+   "points_above_replacement": -7.09,
    "points_per_dollar": null,
-   "points_started": 0.0,
+   "points_started": -0.1,
    "pos": "TE",
    "roster_id": 1,
    "season": "2026",
    "week": 14,
-   "weekly": [],
+   "weekly": [
+    {
+     "above_replacement": -7.09,
+     "points": -0.1,
+     "replacement_level": 6.99,
+     "week": 16
+    }
+   ],
    "weeks_rostered": 4,
-   "weeks_started": 0
+   "weeks_started": 1
   },
   {
    "bid": 85,
@@ -41807,26 +41904,32 @@
    "first_week": 15,
    "outcome": "started",
    "owner_id": "471074114505797632",
-   "par_per_dollar": 0.14,
+   "par_per_dollar": 0.26,
    "player": "Sean Tucker",
    "player_id": "9506",
-   "points_above_replacement": 11.57,
-   "points_per_dollar": 0.25,
-   "points_started": 21.3,
+   "points_above_replacement": 22.16,
+   "points_per_dollar": 0.49,
+   "points_started": 41.7,
    "pos": "RB",
    "roster_id": 3,
    "season": "2026",
    "week": 14,
    "weekly": [
     {
-     "above_replacement": 11.57,
+     "above_replacement": 11.53,
      "points": 21.3,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 15
+    },
+    {
+     "above_replacement": 10.63,
+     "points": 20.4,
+     "replacement_level": 9.77,
+     "week": 16
     }
    ],
    "weeks_rostered": 4,
-   "weeks_started": 1
+   "weeks_started": 2
   },
   {
    "bid": 0,
@@ -41858,10 +41961,10 @@
    "first_week": 14,
    "outcome": "started",
    "owner_id": "471359672478068736",
-   "par_per_dollar": -0.12,
+   "par_per_dollar": -0.13,
    "player": "Woody Marks",
    "player_id": "12474",
-   "points_above_replacement": -2.73,
+   "points_above_replacement": -2.77,
    "points_per_dollar": 0.32,
    "points_started": 7.0,
    "pos": "RB",
@@ -41870,9 +41973,9 @@
    "week": 14,
    "weekly": [
     {
-     "above_replacement": -2.73,
+     "above_replacement": -2.77,
      "points": 7.0,
-     "replacement_level": 9.73,
+     "replacement_level": 9.77,
      "week": 14
     }
    ],
@@ -41910,7 +42013,7 @@
    "par_per_dollar": null,
    "player": "Anthony Richardson Sr.",
    "player_id": "9229",
-   "points_above_replacement": -0.95,
+   "points_above_replacement": -0.79,
    "points_per_dollar": null,
    "points_started": 15.4,
    "pos": "QB",
@@ -41919,9 +42022,9 @@
    "week": 14,
    "weekly": [
     {
-     "above_replacement": -0.95,
+     "above_replacement": -0.79,
      "points": 15.4,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 15
     }
    ],
@@ -41934,21 +42037,28 @@
     "Chase McLaughlin"
    ],
    "first_week": 15,
-   "outcome": "never_started",
+   "outcome": "started",
    "owner_id": "471366618241298432",
-   "par_per_dollar": 0.0,
+   "par_per_dollar": -0.54,
    "player": "Spencer Shrader",
    "player_id": "12185",
-   "points_above_replacement": 0.0,
-   "points_per_dollar": 0.0,
-   "points_started": 0.0,
+   "points_above_replacement": -3.79,
+   "points_per_dollar": 0.57,
+   "points_started": 4.0,
    "pos": "K",
    "roster_id": 11,
    "season": "2026",
    "week": 14,
-   "weekly": [],
+   "weekly": [
+    {
+     "above_replacement": -3.79,
+     "points": 4.0,
+     "replacement_level": 7.79,
+     "week": 16
+    }
+   ],
    "weeks_rostered": 4,
-   "weeks_started": 0
+   "weeks_started": 1
   },
   {
    "bid": 8,
@@ -41967,7 +42077,7 @@
    "season": "2026",
    "week": 14,
    "weekly": [],
-   "weeks_rostered": 4,
+   "weeks_rostered": 2,
    "weeks_started": 0
   },
   {
@@ -41998,21 +42108,28 @@
     "Drew Stevens"
    ],
    "first_week": 16,
-   "outcome": "never_started",
+   "outcome": "started",
    "owner_id": "423560331814510592",
-   "par_per_dollar": 0.0,
+   "par_per_dollar": -0.8,
    "player": "Ryan Fitzgerald",
    "player_id": "12961",
-   "points_above_replacement": 0.0,
-   "points_per_dollar": 0.0,
-   "points_started": 0.0,
+   "points_above_replacement": -4.79,
+   "points_per_dollar": 0.5,
+   "points_started": 3.0,
    "pos": "K",
    "roster_id": 2,
    "season": "2026",
    "week": 15,
-   "weekly": [],
+   "weekly": [
+    {
+     "above_replacement": -4.79,
+     "points": 3.0,
+     "replacement_level": 7.79,
+     "week": 16
+    }
+   ],
    "weeks_rostered": 3,
-   "weeks_started": 0
+   "weeks_started": 1
   },
   {
    "bid": 0,
@@ -42020,41 +42137,55 @@
     "Chris Boswell"
    ],
    "first_week": 16,
-   "outcome": "never_started",
+   "outcome": "started",
    "owner_id": "471083964757438464",
    "par_per_dollar": null,
    "player": "Jason Myers",
    "player_id": "2747",
-   "points_above_replacement": 0.0,
+   "points_above_replacement": 1.21,
    "points_per_dollar": null,
-   "points_started": 0.0,
+   "points_started": 9.0,
    "pos": "K",
    "roster_id": 5,
    "season": "2026",
    "week": 15,
-   "weekly": [],
+   "weekly": [
+    {
+     "above_replacement": 1.21,
+     "points": 9.0,
+     "replacement_level": 7.79,
+     "week": 16
+    }
+   ],
    "weeks_rostered": 3,
-   "weeks_started": 0
+   "weeks_started": 1
   },
   {
    "bid": 1,
    "dropped": [],
    "first_week": 16,
-   "outcome": "never_started",
+   "outcome": "started",
    "owner_id": "471345530597797888",
-   "par_per_dollar": 0.0,
+   "par_per_dollar": 6.33,
    "player": "New Orleans Saints",
    "player_id": "NO",
-   "points_above_replacement": 0.0,
-   "points_per_dollar": 0.0,
-   "points_started": 0.0,
+   "points_above_replacement": 6.33,
+   "points_per_dollar": 13.0,
+   "points_started": 13.0,
    "pos": "DEF",
    "roster_id": 6,
    "season": "2026",
    "week": 15,
-   "weekly": [],
+   "weekly": [
+    {
+     "above_replacement": 6.33,
+     "points": 13.0,
+     "replacement_level": 6.67,
+     "week": 16
+    }
+   ],
    "weeks_rostered": 3,
-   "weeks_started": 0
+   "weeks_started": 1
   },
   {
    "bid": 2,
@@ -42062,21 +42193,28 @@
     "Tyler Higbee"
    ],
    "first_week": 16,
-   "outcome": "never_started",
+   "outcome": "started",
    "owner_id": "471345530597797888",
-   "par_per_dollar": 0.0,
+   "par_per_dollar": 1.85,
    "player": "Juwan Johnson",
    "player_id": "7002",
-   "points_above_replacement": 0.0,
-   "points_per_dollar": 0.0,
-   "points_started": 0.0,
+   "points_above_replacement": 3.71,
+   "points_per_dollar": 5.35,
+   "points_started": 10.7,
    "pos": "TE",
    "roster_id": 6,
    "season": "2026",
    "week": 15,
-   "weekly": [],
+   "weekly": [
+    {
+     "above_replacement": 3.71,
+     "points": 10.7,
+     "replacement_level": 6.99,
+     "week": 16
+    }
+   ],
    "weeks_rostered": 3,
-   "weeks_started": 0
+   "weeks_started": 1
   },
   {
    "bid": 0,
@@ -42084,21 +42222,28 @@
     "Jason Myers"
    ],
    "first_week": 15,
-   "outcome": "never_started",
+   "outcome": "started",
    "owner_id": "471345530597797888",
    "par_per_dollar": null,
    "player": "Cam Little",
    "player_id": "11786",
-   "points_above_replacement": 0.0,
+   "points_above_replacement": 7.21,
    "points_per_dollar": null,
-   "points_started": 0.0,
+   "points_started": 15.0,
    "pos": "K",
    "roster_id": 6,
    "season": "2026",
    "week": 15,
-   "weekly": [],
+   "weekly": [
+    {
+     "above_replacement": 7.21,
+     "points": 15.0,
+     "replacement_level": 7.79,
+     "week": 16
+    }
+   ],
    "weeks_rostered": 4,
-   "weeks_started": 0
+   "weeks_started": 1
   },
   {
    "bid": 0,
@@ -42111,23 +42256,29 @@
    "par_per_dollar": null,
    "player": "Kirk Cousins",
    "player_id": "1166",
-   "points_above_replacement": 2.43,
+   "points_above_replacement": -0.26,
    "points_per_dollar": null,
-   "points_started": 18.78,
+   "points_started": 32.12,
    "pos": "QB",
    "roster_id": 6,
    "season": "2026",
    "week": 15,
    "weekly": [
     {
-     "above_replacement": 2.43,
+     "above_replacement": 2.59,
      "points": 18.78,
-     "replacement_level": 16.35,
+     "replacement_level": 16.19,
      "week": 15
+    },
+    {
+     "above_replacement": -2.85,
+     "points": 13.34,
+     "replacement_level": 16.19,
+     "week": 16
     }
    ],
    "weeks_rostered": 4,
-   "weeks_started": 1
+   "weeks_started": 2
   },
   {
    "bid": 22,
@@ -42135,21 +42286,28 @@
     "Buffalo Bills"
    ],
    "first_week": 16,
-   "outcome": "never_started",
+   "outcome": "started",
    "owner_id": "422102738889867264",
-   "par_per_dollar": 0.0,
+   "par_per_dollar": -0.11,
    "player": "Harrison Wallace III",
    "player_id": "13670",
-   "points_above_replacement": 0.0,
-   "points_per_dollar": 0.0,
-   "points_started": 0.0,
+   "points_above_replacement": -2.4,
+   "points_per_dollar": 0.32,
+   "points_started": 7.0,
    "pos": "WR",
    "roster_id": 7,
    "season": "2026",
    "week": 15,
-   "weekly": [],
+   "weekly": [
+    {
+     "above_replacement": -2.4,
+     "points": 7.0,
+     "replacement_level": 9.4,
+     "week": 16
+    }
+   ],
    "weeks_rostered": 3,
-   "weeks_started": 0
+   "weeks_started": 1
   },
   {
    "bid": 0,
@@ -42157,21 +42315,28 @@
     "Wil Lutz"
    ],
    "first_week": 16,
-   "outcome": "never_started",
+   "outcome": "started",
    "owner_id": "422102738889867264",
    "par_per_dollar": null,
    "player": "Chase McLaughlin",
    "player_id": "6650",
-   "points_above_replacement": 0.0,
+   "points_above_replacement": 6.21,
    "points_per_dollar": null,
-   "points_started": 0.0,
+   "points_started": 14.0,
    "pos": "K",
    "roster_id": 7,
    "season": "2026",
    "week": 15,
-   "weekly": [],
+   "weekly": [
+    {
+     "above_replacement": 6.21,
+     "points": 14.0,
+     "replacement_level": 7.79,
+     "week": 16
+    }
+   ],
    "weeks_rostered": 3,
-   "weeks_started": 0
+   "weeks_started": 1
   },
   {
    "bid": 47,
@@ -42179,21 +42344,28 @@
     "Washington Commanders"
    ],
    "first_week": 16,
-   "outcome": "never_started",
+   "outcome": "started",
    "owner_id": "422102738889867264",
-   "par_per_dollar": 0.0,
+   "par_per_dollar": 0.09,
    "player": "Los Angeles Chargers",
    "player_id": "LAC",
-   "points_above_replacement": 0.0,
-   "points_per_dollar": 0.0,
-   "points_started": 0.0,
+   "points_above_replacement": 4.33,
+   "points_per_dollar": 0.23,
+   "points_started": 11.0,
    "pos": "DEF",
    "roster_id": 7,
    "season": "2026",
    "week": 15,
-   "weekly": [],
+   "weekly": [
+    {
+     "above_replacement": 4.33,
+     "points": 11.0,
+     "replacement_level": 6.67,
+     "week": 16
+    }
+   ],
    "weeks_rostered": 3,
-   "weeks_started": 0
+   "weeks_started": 1
   }
  ],
  "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
@@ -42223,22 +42395,22 @@
    "weeks_started": 14
   },
   "biggest_bust": {
-   "bid": 47,
+   "bid": 42,
    "par_per_dollar": 0.0,
-   "player": "Los Angeles Chargers",
+   "player": "Jaylen Wright",
    "points_above_replacement": 0.0,
    "points_per_dollar": 0.0,
    "points_started": 0.0,
-   "pos": "DEF",
+   "pos": "RB",
    "season": "2026",
-   "week": 15,
+   "week": 3,
    "weeks_started": 0
   },
-  "claims_benched_only": 213,
+  "claims_benched_only": 207,
   "claims_dropped_before_playing": 51,
   "dollars_spent": 7273,
   "free_claims": 393,
-  "hit_rate": 0.7,
+  "hit_rate": 0.706,
   "most_points": {
    "bid": 33,
    "par_per_dollar": 1.72,
@@ -42252,11 +42424,11 @@
    "weeks_started": 12
   },
   "paid_claims": 879,
-  "par_per_dollar": 0.13,
-  "points_above_replacement": 945.15,
-  "points_from_free_claims": 5273.04,
-  "points_from_paid_claims": 17578.74,
-  "points_per_dollar": 2.42,
+  "par_per_dollar": 0.14,
+  "points_above_replacement": 1006.63,
+  "points_from_free_claims": 5354.28,
+  "points_from_paid_claims": 17813.74,
+  "points_per_dollar": 2.45,
   "worst_par_claim": {
    "bid": 4,
    "par_per_dollar": -8.38,
@@ -42802,27 +42974,27 @@
     "2026": {
      "best_par_claim": {
       "bid": 3,
-      "par_per_dollar": 13.65,
+      "par_per_dollar": 13.85,
       "player": "Jordan Love",
-      "points_above_replacement": 40.94,
-      "points_per_dollar": 68.15,
-      "points_started": 204.44,
+      "points_above_replacement": 41.55,
+      "points_per_dollar": 73.21,
+      "points_started": 219.64,
       "pos": "QB",
       "season": "2026",
       "week": 1,
-      "weeks_started": 10
+      "weeks_started": 11
      },
      "best_value": {
       "bid": 18,
-      "par_per_dollar": 0.23,
+      "par_per_dollar": 0.41,
       "player": "Houston Texans",
-      "points_above_replacement": 4.16,
-      "points_per_dollar": 2.44,
-      "points_started": 44.0,
+      "points_above_replacement": 7.31,
+      "points_per_dollar": 3.0,
+      "points_started": 54.0,
       "pos": "DEF",
       "season": "2026",
       "week": 8,
-      "weeks_started": 6
+      "weeks_started": 7
      },
      "biggest_bust": {
       "bid": 14,
@@ -42843,27 +43015,27 @@
      "hit_rate": 0.8,
      "most_points": {
       "bid": 3,
-      "par_per_dollar": 13.65,
+      "par_per_dollar": 13.85,
       "player": "Jordan Love",
-      "points_above_replacement": 40.94,
-      "points_per_dollar": 68.15,
-      "points_started": 204.44,
+      "points_above_replacement": 41.55,
+      "points_per_dollar": 73.21,
+      "points_started": 219.64,
       "pos": "QB",
       "season": "2026",
       "week": 1,
-      "weeks_started": 10
+      "weeks_started": 11
      },
      "paid_claims": 5,
-     "par_per_dollar": 0.46,
-     "points_above_replacement": 41.52,
-     "points_from_free_claims": 0.0,
-     "points_from_paid_claims": 303.1,
-     "points_per_dollar": 3.33,
+     "par_per_dollar": 0.5,
+     "points_above_replacement": 45.55,
+     "points_from_free_claims": -0.1,
+     "points_from_paid_claims": 328.3,
+     "points_per_dollar": 3.61,
      "worst_par_claim": {
       "bid": 32,
-      "par_per_dollar": -0.17,
+      "par_per_dollar": -0.18,
       "player": "Tank Dell",
-      "points_above_replacement": -5.59,
+      "points_above_replacement": -5.8,
       "points_per_dollar": 0.11,
       "points_started": 3.6,
       "pos": "WR",
@@ -42880,23 +43052,23 @@
    "hit_rate": 0.789,
    "most_points": {
     "bid": 3,
-    "par_per_dollar": 13.65,
+    "par_per_dollar": 13.85,
     "player": "Jordan Love",
-    "points_above_replacement": 40.94,
-    "points_per_dollar": 68.15,
-    "points_started": 204.44,
+    "points_above_replacement": 41.55,
+    "points_per_dollar": 73.21,
+    "points_started": 219.64,
     "pos": "QB",
     "season": "2026",
     "week": 1,
-    "weeks_started": 10
+    "weeks_started": 11
    },
    "paid_claims": 57,
-   "par_per_dollar": -0.02,
+   "par_per_dollar": -0.01,
    "par_rank": 10,
-   "points_above_replacement": -11.26,
-   "points_from_free_claims": 450.52,
-   "points_from_paid_claims": 1153.36,
-   "points_per_dollar": 1.56,
+   "points_above_replacement": -7.23,
+   "points_from_free_claims": 450.42,
+   "points_from_paid_claims": 1178.56,
+   "points_per_dollar": 1.59,
    "rank": 10,
    "worst_par_claim": {
     "bid": 26,
@@ -42937,15 +43109,15 @@
     "weeks_started": 8
    },
    "biggest_bust": {
-    "bid": 47,
+    "bid": 34,
     "par_per_dollar": 0.0,
-    "player": "Los Angeles Chargers",
+    "player": "Patrick Taylor",
     "points_above_replacement": 0.0,
     "points_per_dollar": 0.0,
     "points_started": 0.0,
-    "pos": "DEF",
-    "season": "2026",
-    "week": 15,
+    "pos": "RB",
+    "season": "2024",
+    "week": 14,
     "weeks_started": 0
    },
    "by_season": {
@@ -43462,22 +43634,22 @@
     },
     "2026": {
      "best_par_claim": {
-      "bid": 2,
-      "par_per_dollar": 1.18,
-      "player": "Cincinnati Bengals",
-      "points_above_replacement": 2.36,
-      "points_per_dollar": 4.5,
-      "points_started": 9.0,
+      "bid": 47,
+      "par_per_dollar": 0.09,
+      "player": "Los Angeles Chargers",
+      "points_above_replacement": 4.33,
+      "points_per_dollar": 0.23,
+      "points_started": 11.0,
       "pos": "DEF",
       "season": "2026",
-      "week": 4,
+      "week": 15,
       "weeks_started": 1
      },
      "best_value": {
       "bid": 7,
-      "par_per_dollar": -0.29,
+      "par_per_dollar": -0.31,
       "player": "Emanuel Wilson",
-      "points_above_replacement": -2.06,
+      "points_above_replacement": -2.14,
       "points_per_dollar": 2.49,
       "points_started": 17.4,
       "pos": "RB",
@@ -43486,27 +43658,27 @@
       "weeks_started": 2
      },
      "biggest_bust": {
-      "bid": 47,
+      "bid": 2,
       "par_per_dollar": 0.0,
-      "player": "Los Angeles Chargers",
+      "player": "Wan'Dale Robinson",
       "points_above_replacement": 0.0,
       "points_per_dollar": 0.0,
       "points_started": 0.0,
-      "pos": "DEF",
+      "pos": "WR",
       "season": "2026",
-      "week": 15,
+      "week": 5,
       "weeks_started": 0
      },
-     "claims_benched_only": 4,
+     "claims_benched_only": 2,
      "claims_dropped_before_playing": 0,
      "dollars_spent": 84,
      "free_claims": 9,
-     "hit_rate": 0.429,
+     "hit_rate": 0.714,
      "most_points": {
       "bid": 7,
-      "par_per_dollar": -0.29,
+      "par_per_dollar": -0.31,
       "player": "Emanuel Wilson",
-      "points_above_replacement": -2.06,
+      "points_above_replacement": -2.14,
       "points_per_dollar": 2.49,
       "points_started": 17.4,
       "pos": "RB",
@@ -43515,16 +43687,16 @@
       "weeks_started": 2
      },
      "paid_claims": 7,
-     "par_per_dollar": -0.16,
-     "points_above_replacement": -13.34,
-     "points_from_free_claims": 79.3,
-     "points_from_paid_claims": 19.4,
-     "points_per_dollar": 0.23,
+     "par_per_dollar": -0.14,
+     "points_above_replacement": -11.55,
+     "points_from_free_claims": 93.3,
+     "points_from_paid_claims": 37.4,
+     "points_per_dollar": 0.45,
      "worst_par_claim": {
       "bid": 2,
-      "par_per_dollar": -6.82,
+      "par_per_dollar": -6.83,
       "player": "Green Bay Packers",
-      "points_above_replacement": -13.64,
+      "points_above_replacement": -13.67,
       "points_per_dollar": -3.5,
       "points_started": -7.0,
       "pos": "DEF",
@@ -43534,11 +43706,11 @@
      }
     }
    },
-   "claims_benched_only": 22,
+   "claims_benched_only": 20,
    "claims_dropped_before_playing": 17,
    "dollars_spent": 695,
    "free_claims": 68,
-   "hit_rate": 0.585,
+   "hit_rate": 0.606,
    "most_points": {
     "bid": 2,
     "par_per_dollar": 6.1,
@@ -43552,12 +43724,12 @@
     "weeks_started": 10
    },
    "paid_claims": 94,
-   "par_per_dollar": 0.07,
+   "par_per_dollar": 0.08,
    "par_rank": 8,
-   "points_above_replacement": 50.94,
-   "points_from_free_claims": 466.3,
-   "points_from_paid_claims": 1330.26,
-   "points_per_dollar": 1.91,
+   "points_above_replacement": 52.73,
+   "points_from_free_claims": 480.3,
+   "points_from_paid_claims": 1348.26,
+   "points_per_dollar": 1.94,
    "rank": 8,
    "worst_par_claim": {
     "bid": 2,
@@ -44124,27 +44296,27 @@
     "2026": {
      "best_par_claim": {
       "bid": 6,
-      "par_per_dollar": 3.38,
+      "par_per_dollar": 3.58,
       "player": "T.J. Hockenson",
-      "points_above_replacement": 20.25,
-      "points_per_dollar": 11.83,
-      "points_started": 71.0,
+      "points_above_replacement": 21.48,
+      "points_per_dollar": 12.9,
+      "points_started": 77.4,
       "pos": "TE",
       "season": "2026",
       "week": 4,
-      "weeks_started": 7
+      "weeks_started": 8
      },
      "best_value": {
       "bid": 6,
-      "par_per_dollar": 3.38,
+      "par_per_dollar": 3.58,
       "player": "T.J. Hockenson",
-      "points_above_replacement": 20.25,
-      "points_per_dollar": 11.83,
-      "points_started": 71.0,
+      "points_above_replacement": 21.48,
+      "points_per_dollar": 12.9,
+      "points_started": 77.4,
       "pos": "TE",
       "season": "2026",
       "week": 4,
-      "weeks_started": 7
+      "weeks_started": 8
      },
      "biggest_bust": {
       "bid": 17,
@@ -44158,34 +44330,34 @@
       "week": 1,
       "weeks_started": 0
      },
-     "claims_benched_only": 4,
+     "claims_benched_only": 3,
      "claims_dropped_before_playing": 0,
      "dollars_spent": 59,
      "free_claims": 2,
-     "hit_rate": 0.6,
+     "hit_rate": 0.7,
      "most_points": {
       "bid": 6,
-      "par_per_dollar": 3.38,
+      "par_per_dollar": 3.58,
       "player": "T.J. Hockenson",
-      "points_above_replacement": 20.25,
-      "points_per_dollar": 11.83,
-      "points_started": 71.0,
+      "points_above_replacement": 21.48,
+      "points_per_dollar": 12.9,
+      "points_started": 77.4,
       "pos": "TE",
       "season": "2026",
       "week": 4,
-      "weeks_started": 7
+      "weeks_started": 8
      },
      "paid_claims": 10,
-     "par_per_dollar": -0.16,
-     "points_above_replacement": -9.44,
+     "par_per_dollar": -0.21,
+     "points_above_replacement": -12.67,
      "points_from_free_claims": 64.0,
-     "points_from_paid_claims": 115.2,
-     "points_per_dollar": 1.95,
+     "points_from_paid_claims": 124.6,
+     "points_per_dollar": 2.11,
      "worst_par_claim": {
       "bid": 12,
-      "par_per_dollar": -1.18,
+      "par_per_dollar": -1.19,
       "player": "Corey Kiner",
-      "points_above_replacement": -14.16,
+      "points_above_replacement": -14.24,
       "points_per_dollar": 0.44,
       "points_started": 5.3,
       "pos": "RB",
@@ -44195,11 +44367,11 @@
      }
     }
    },
-   "claims_benched_only": 21,
+   "claims_benched_only": 20,
    "claims_dropped_before_playing": 10,
    "dollars_spent": 644,
    "free_claims": 22,
-   "hit_rate": 0.622,
+   "hit_rate": 0.634,
    "most_points": {
     "bid": 7,
     "par_per_dollar": 8.37,
@@ -44214,11 +44386,11 @@
    },
    "paid_claims": 82,
    "par_per_dollar": -0.18,
-   "par_rank": 11,
-   "points_above_replacement": -115.03,
+   "par_rank": 12,
+   "points_above_replacement": -118.26,
    "points_from_free_claims": 473.6,
-   "points_from_paid_claims": 1593.12,
-   "points_per_dollar": 2.47,
+   "points_from_paid_claims": 1602.52,
+   "points_per_dollar": 2.49,
    "rank": 5,
    "worst_par_claim": {
     "bid": 4,
@@ -44708,27 +44880,27 @@
     "2026": {
      "best_par_claim": {
       "bid": 85,
-      "par_per_dollar": 0.14,
+      "par_per_dollar": 0.26,
       "player": "Sean Tucker",
-      "points_above_replacement": 11.57,
-      "points_per_dollar": 0.25,
-      "points_started": 21.3,
+      "points_above_replacement": 22.16,
+      "points_per_dollar": 0.49,
+      "points_started": 41.7,
       "pos": "RB",
       "season": "2026",
       "week": 14,
-      "weeks_started": 1
+      "weeks_started": 2
      },
      "best_value": {
       "bid": 85,
-      "par_per_dollar": 0.14,
+      "par_per_dollar": 0.26,
       "player": "Sean Tucker",
-      "points_above_replacement": 11.57,
-      "points_per_dollar": 0.25,
-      "points_started": 21.3,
+      "points_above_replacement": 22.16,
+      "points_per_dollar": 0.49,
+      "points_started": 41.7,
       "pos": "RB",
       "season": "2026",
       "week": 14,
-      "weeks_started": 1
+      "weeks_started": 2
      },
      "biggest_bust": null,
      "claims_benched_only": 0,
@@ -44738,33 +44910,33 @@
      "hit_rate": 1.0,
      "most_points": {
       "bid": 85,
-      "par_per_dollar": 0.14,
+      "par_per_dollar": 0.26,
       "player": "Sean Tucker",
-      "points_above_replacement": 11.57,
-      "points_per_dollar": 0.25,
-      "points_started": 21.3,
+      "points_above_replacement": 22.16,
+      "points_per_dollar": 0.49,
+      "points_started": 41.7,
       "pos": "RB",
       "season": "2026",
       "week": 14,
-      "weeks_started": 1
+      "weeks_started": 2
      },
      "paid_claims": 1,
-     "par_per_dollar": 0.14,
-     "points_above_replacement": 11.57,
+     "par_per_dollar": 0.26,
+     "points_above_replacement": 22.16,
      "points_from_free_claims": 188.2,
-     "points_from_paid_claims": 21.3,
-     "points_per_dollar": 0.25,
+     "points_from_paid_claims": 41.7,
+     "points_per_dollar": 0.49,
      "worst_par_claim": {
       "bid": 85,
-      "par_per_dollar": 0.14,
+      "par_per_dollar": 0.26,
       "player": "Sean Tucker",
-      "points_above_replacement": 11.57,
-      "points_per_dollar": 0.25,
-      "points_started": 21.3,
+      "points_above_replacement": 22.16,
+      "points_per_dollar": 0.49,
+      "points_started": 41.7,
       "pos": "RB",
       "season": "2026",
       "week": 14,
-      "weeks_started": 1
+      "weeks_started": 2
      }
     }
    },
@@ -44786,12 +44958,12 @@
     "weeks_started": 6
    },
    "paid_claims": 63,
-   "par_per_dollar": 0.28,
+   "par_per_dollar": 0.3,
    "par_rank": 2,
-   "points_above_replacement": 150.98,
+   "points_above_replacement": 161.57,
    "points_from_free_claims": 805.78,
-   "points_from_paid_claims": 1099.28,
-   "points_per_dollar": 2.07,
+   "points_from_paid_claims": 1119.68,
+   "points_per_dollar": 2.11,
    "rank": 7,
    "worst_par_claim": {
     "bid": 12,
@@ -45337,9 +45509,9 @@
      },
      "best_value": {
       "bid": 6,
-      "par_per_dollar": -0.85,
+      "par_per_dollar": -0.92,
       "player": "Germie Bernard",
-      "points_above_replacement": -5.08,
+      "points_above_replacement": -5.5,
       "points_per_dollar": 2.22,
       "points_started": 13.3,
       "pos": "WR",
@@ -45366,9 +45538,9 @@
      "hit_rate": 0.667,
      "most_points": {
       "bid": 6,
-      "par_per_dollar": -0.85,
+      "par_per_dollar": -0.92,
       "player": "Germie Bernard",
-      "points_above_replacement": -5.08,
+      "points_above_replacement": -5.5,
       "points_per_dollar": 2.22,
       "points_started": 13.3,
       "pos": "WR",
@@ -45377,16 +45549,16 @@
       "weeks_started": 2
      },
      "paid_claims": 3,
-     "par_per_dollar": -0.27,
-     "points_above_replacement": -16.78,
-     "points_from_free_claims": 66.0,
+     "par_per_dollar": -0.26,
+     "points_above_replacement": -16.68,
+     "points_from_free_claims": 93.0,
      "points_from_paid_claims": 16.1,
      "points_per_dollar": 0.26,
      "worst_par_claim": {
       "bid": 15,
-      "par_per_dollar": -0.78,
+      "par_per_dollar": -0.75,
       "player": "Kenyon Sadiq",
-      "points_above_replacement": -11.7,
+      "points_above_replacement": -11.18,
       "points_per_dollar": 0.19,
       "points_started": 2.8,
       "pos": "TE",
@@ -45416,8 +45588,8 @@
    "paid_claims": 43,
    "par_per_dollar": 0.16,
    "par_rank": 6,
-   "points_above_replacement": 73.25,
-   "points_from_free_claims": 398.44,
+   "points_above_replacement": 73.35,
+   "points_from_free_claims": 425.44,
    "points_from_paid_claims": 1024.26,
    "points_per_dollar": 2.17,
    "rank": 6,
@@ -45975,21 +46147,21 @@
     "2026": {
      "best_par_claim": {
       "bid": 6,
-      "par_per_dollar": 2.57,
+      "par_per_dollar": 4.62,
       "player": "Pat Bryant",
-      "points_above_replacement": 15.42,
-      "points_per_dollar": 5.63,
-      "points_started": 33.8,
+      "points_above_replacement": 27.7,
+      "points_per_dollar": 9.32,
+      "points_started": 55.9,
       "pos": "WR",
       "season": "2026",
       "week": 13,
-      "weeks_started": 2
+      "weeks_started": 3
      },
      "best_value": {
       "bid": 6,
-      "par_per_dollar": 1.51,
+      "par_per_dollar": 1.67,
       "player": "Patrick Mahomes",
-      "points_above_replacement": 9.04,
+      "points_above_replacement": 10.0,
       "points_per_dollar": 17.86,
       "points_started": 107.14,
       "pos": "QB",
@@ -46009,16 +46181,16 @@
       "week": 3,
       "weeks_started": 0
      },
-     "claims_benched_only": 9,
+     "claims_benched_only": 7,
      "claims_dropped_before_playing": 1,
      "dollars_spent": 86,
      "free_claims": 7,
-     "hit_rate": 0.545,
+     "hit_rate": 0.636,
      "most_points": {
       "bid": 6,
-      "par_per_dollar": 1.51,
+      "par_per_dollar": 1.67,
       "player": "Patrick Mahomes",
-      "points_above_replacement": 9.04,
+      "points_above_replacement": 10.0,
       "points_per_dollar": 17.86,
       "points_started": 107.14,
       "pos": "QB",
@@ -46027,16 +46199,16 @@
       "weeks_started": 6
      },
      "paid_claims": 22,
-     "par_per_dollar": 0.26,
-     "points_above_replacement": 22.52,
-     "points_from_free_claims": 55.36,
-     "points_from_paid_claims": 358.94,
-     "points_per_dollar": 4.17,
+     "par_per_dollar": 0.56,
+     "points_above_replacement": 48.53,
+     "points_from_free_claims": 83.7,
+     "points_from_paid_claims": 404.74,
+     "points_per_dollar": 4.71,
      "worst_par_claim": {
       "bid": 4,
-      "par_per_dollar": -3.01,
+      "par_per_dollar": -2.82,
       "player": "Chig Okonkwo",
-      "points_above_replacement": -12.05,
+      "points_above_replacement": -11.27,
       "points_per_dollar": 2.42,
       "points_started": 9.7,
       "pos": "TE",
@@ -46046,11 +46218,11 @@
      }
     }
    },
-   "claims_benched_only": 31,
+   "claims_benched_only": 29,
    "claims_dropped_before_playing": 4,
    "dollars_spent": 690,
    "free_claims": 33,
-   "hit_rate": 0.685,
+   "hit_rate": 0.703,
    "most_points": {
     "bid": 5,
     "par_per_dollar": 2.79,
@@ -46064,13 +46236,13 @@
     "weeks_started": 14
    },
    "paid_claims": 111,
-   "par_per_dollar": 0.17,
-   "par_rank": 5,
-   "points_above_replacement": 117.56,
-   "points_from_free_claims": 246.9,
-   "points_from_paid_claims": 2442.62,
-   "points_per_dollar": 3.54,
-   "rank": 2,
+   "par_per_dollar": 0.21,
+   "par_rank": 4,
+   "points_above_replacement": 143.57,
+   "points_from_free_claims": 275.24,
+   "points_from_paid_claims": 2488.42,
+   "points_per_dollar": 3.61,
+   "rank": 1,
    "worst_par_claim": {
     "bid": 11,
     "par_per_dollar": -1.58,
@@ -46636,27 +46808,27 @@
     "2026": {
      "best_par_claim": {
       "bid": 24,
-      "par_per_dollar": 1.26,
+      "par_per_dollar": 1.66,
       "player": "Braelon Allen",
-      "points_above_replacement": 30.29,
-      "points_per_dollar": 4.1,
-      "points_started": 98.4,
+      "points_above_replacement": 39.74,
+      "points_per_dollar": 4.91,
+      "points_started": 117.9,
       "pos": "RB",
       "season": "2026",
       "week": 3,
-      "weeks_started": 7
+      "weeks_started": 8
      },
      "best_value": {
       "bid": 24,
-      "par_per_dollar": 1.26,
+      "par_per_dollar": 1.66,
       "player": "Braelon Allen",
-      "points_above_replacement": 30.29,
-      "points_per_dollar": 4.1,
-      "points_started": 98.4,
+      "points_above_replacement": 39.74,
+      "points_per_dollar": 4.91,
+      "points_started": 117.9,
       "pos": "RB",
       "season": "2026",
       "week": 3,
-      "weeks_started": 7
+      "weeks_started": 8
      },
      "biggest_bust": {
       "bid": 9,
@@ -46677,27 +46849,27 @@
      "hit_rate": 0.733,
      "most_points": {
       "bid": 24,
-      "par_per_dollar": 1.26,
+      "par_per_dollar": 1.66,
       "player": "Braelon Allen",
-      "points_above_replacement": 30.29,
-      "points_per_dollar": 4.1,
-      "points_started": 98.4,
+      "points_above_replacement": 39.74,
+      "points_per_dollar": 4.91,
+      "points_started": 117.9,
       "pos": "RB",
       "season": "2026",
       "week": 3,
-      "weeks_started": 7
+      "weeks_started": 8
      },
      "paid_claims": 15,
-     "par_per_dollar": -0.15,
-     "points_above_replacement": -12.99,
+     "par_per_dollar": 0.03,
+     "points_above_replacement": 2.94,
      "points_from_free_claims": -1.0,
-     "points_from_paid_claims": 207.16,
-     "points_per_dollar": 2.35,
+     "points_from_paid_claims": 248.96,
+     "points_per_dollar": 2.83,
      "worst_par_claim": {
       "bid": 4,
-      "par_per_dollar": -2.73,
+      "par_per_dollar": -2.75,
       "player": "Kansas City Chiefs",
-      "points_above_replacement": -10.92,
+      "points_above_replacement": -11.01,
       "points_per_dollar": 2.25,
       "points_started": 9.0,
       "pos": "DEF",
@@ -46725,12 +46897,12 @@
     "weeks_started": 7
    },
    "paid_claims": 96,
-   "par_per_dollar": 0.18,
-   "par_rank": 4,
-   "points_above_replacement": 126.61,
+   "par_per_dollar": 0.2,
+   "par_rank": 5,
+   "points_above_replacement": 142.54,
    "points_from_free_claims": 302.82,
-   "points_from_paid_claims": 2002.96,
-   "points_per_dollar": 2.88,
+   "points_from_paid_claims": 2044.76,
+   "points_per_dollar": 2.94,
    "rank": 4,
    "worst_par_claim": {
     "bid": 5,
@@ -46762,7 +46934,7 @@
     "bid": 5,
     "par_per_dollar": 1.47,
     "player": "New York Jets",
-    "points_above_replacement": 7.36,
+    "points_above_replacement": 7.33,
     "points_per_dollar": 2.8,
     "points_started": 14.0,
     "pos": "DEF",
@@ -47244,7 +47416,7 @@
       "bid": 5,
       "par_per_dollar": 1.47,
       "player": "New York Jets",
-      "points_above_replacement": 7.36,
+      "points_above_replacement": 7.33,
       "points_per_dollar": 2.8,
       "points_started": 14.0,
       "pos": "DEF",
@@ -47256,7 +47428,7 @@
       "bid": 5,
       "par_per_dollar": 1.47,
       "player": "New York Jets",
-      "points_above_replacement": 7.36,
+      "points_above_replacement": 7.33,
       "points_per_dollar": 2.8,
       "points_started": 14.0,
       "pos": "DEF",
@@ -47274,7 +47446,7 @@
       "bid": 5,
       "par_per_dollar": 1.47,
       "player": "New York Jets",
-      "points_above_replacement": 7.36,
+      "points_above_replacement": 7.33,
       "points_per_dollar": 2.8,
       "points_started": 14.0,
       "pos": "DEF",
@@ -47283,16 +47455,16 @@
       "weeks_started": 1
      },
      "paid_claims": 7,
-     "par_per_dollar": -0.31,
-     "points_above_replacement": -19.21,
+     "par_per_dollar": -0.28,
+     "points_above_replacement": -17.13,
      "points_from_free_claims": 101.12,
-     "points_from_paid_claims": 37.0,
-     "points_per_dollar": 0.6,
+     "points_from_paid_claims": 46.0,
+     "points_per_dollar": 0.74,
      "worst_par_claim": {
       "bid": 8,
-      "par_per_dollar": -1.41,
+      "par_per_dollar": -1.42,
       "player": "Jacksonville Jaguars",
-      "points_above_replacement": -11.28,
+      "points_above_replacement": -11.34,
       "points_per_dollar": 0.25,
       "points_started": 2.0,
       "pos": "DEF",
@@ -47320,12 +47492,12 @@
     "weeks_started": 8
    },
    "paid_claims": 40,
-   "par_per_dollar": 0.13,
+   "par_per_dollar": 0.14,
    "par_rank": 7,
-   "points_above_replacement": 48.85,
+   "points_above_replacement": 50.93,
    "points_from_free_claims": 497.92,
-   "points_from_paid_claims": 409.98,
-   "points_per_dollar": 1.11,
+   "points_from_paid_claims": 418.98,
+   "points_per_dollar": 1.13,
    "rank": 12,
    "worst_par_claim": {
     "bid": 45,
@@ -47343,15 +47515,15 @@
   "471360899853053952": {
    "best_par_claim": {
     "bid": 25,
-    "par_per_dollar": 2.14,
+    "par_per_dollar": 2.01,
     "player": "Jonah Coleman",
-    "points_above_replacement": 53.59,
-    "points_per_dollar": 4.87,
-    "points_started": 121.7,
+    "points_above_replacement": 50.24,
+    "points_per_dollar": 5.14,
+    "points_started": 128.4,
     "pos": "RB",
     "season": "2026",
     "week": 2,
-    "weeks_started": 7
+    "weeks_started": 8
    },
    "best_value": {
     "bid": 7,
@@ -47892,27 +48064,27 @@
     "2026": {
      "best_par_claim": {
       "bid": 25,
-      "par_per_dollar": 2.14,
+      "par_per_dollar": 2.01,
       "player": "Jonah Coleman",
-      "points_above_replacement": 53.59,
-      "points_per_dollar": 4.87,
-      "points_started": 121.7,
+      "points_above_replacement": 50.24,
+      "points_per_dollar": 5.14,
+      "points_started": 128.4,
       "pos": "RB",
       "season": "2026",
       "week": 2,
-      "weeks_started": 7
+      "weeks_started": 8
      },
      "best_value": {
       "bid": 25,
-      "par_per_dollar": 2.14,
+      "par_per_dollar": 2.01,
       "player": "Jonah Coleman",
-      "points_above_replacement": 53.59,
-      "points_per_dollar": 4.87,
-      "points_started": 121.7,
+      "points_above_replacement": 50.24,
+      "points_per_dollar": 5.14,
+      "points_started": 128.4,
       "pos": "RB",
       "season": "2026",
       "week": 2,
-      "weeks_started": 7
+      "weeks_started": 8
      },
      "biggest_bust": {
       "bid": 8,
@@ -47933,27 +48105,27 @@
      "hit_rate": 0.333,
      "most_points": {
       "bid": 25,
-      "par_per_dollar": 2.14,
+      "par_per_dollar": 2.01,
       "player": "Jonah Coleman",
-      "points_above_replacement": 53.59,
-      "points_per_dollar": 4.87,
-      "points_started": 121.7,
+      "points_above_replacement": 50.24,
+      "points_per_dollar": 5.14,
+      "points_started": 128.4,
       "pos": "RB",
       "season": "2026",
       "week": 2,
-      "weeks_started": 7
+      "weeks_started": 8
      },
      "paid_claims": 6,
-     "par_per_dollar": 0.94,
-     "points_above_replacement": 51.6,
-     "points_from_free_claims": 116.5,
-     "points_from_paid_claims": 128.9,
-     "points_per_dollar": 2.34,
+     "par_per_dollar": 0.87,
+     "points_above_replacement": 48.04,
+     "points_from_free_claims": 128.5,
+     "points_from_paid_claims": 135.6,
+     "points_per_dollar": 2.47,
      "worst_par_claim": {
       "bid": 15,
-      "par_per_dollar": -0.13,
+      "par_per_dollar": -0.15,
       "player": "Keon Coleman",
-      "points_above_replacement": -1.99,
+      "points_above_replacement": -2.2,
       "points_per_dollar": 0.48,
       "points_started": 7.2,
       "pos": "WR",
@@ -47983,10 +48155,10 @@
    "paid_claims": 61,
    "par_per_dollar": 0.06,
    "par_rank": 9,
-   "points_above_replacement": 43.83,
-   "points_from_free_claims": 770.06,
-   "points_from_paid_claims": 1341.92,
-   "points_per_dollar": 1.9,
+   "points_above_replacement": 40.27,
+   "points_from_free_claims": 782.06,
+   "points_from_paid_claims": 1348.62,
+   "points_per_dollar": 1.91,
    "rank": 9,
    "worst_par_claim": {
     "bid": 80,
@@ -48542,9 +48714,9 @@
     "2026": {
      "best_par_claim": {
       "bid": 2,
-      "par_per_dollar": 6.62,
+      "par_per_dollar": 6.3,
       "player": "Khalil Shakir",
-      "points_above_replacement": 13.23,
+      "points_above_replacement": 12.6,
       "points_per_dollar": 20.4,
       "points_started": 40.8,
       "pos": "WR",
@@ -48556,7 +48728,7 @@
       "bid": 5,
       "par_per_dollar": 0.47,
       "player": "Kansas City Chiefs",
-      "points_above_replacement": 2.36,
+      "points_above_replacement": 2.33,
       "points_per_dollar": 1.8,
       "points_started": 9.0,
       "pos": "DEF",
@@ -48576,16 +48748,16 @@
       "week": 14,
       "weeks_started": 0
      },
-     "claims_benched_only": 4,
+     "claims_benched_only": 3,
      "claims_dropped_before_playing": 0,
      "dollars_spent": 60,
      "free_claims": 0,
-     "hit_rate": 0.692,
+     "hit_rate": 0.769,
      "most_points": {
       "bid": 4,
-      "par_per_dollar": -2.75,
+      "par_per_dollar": -2.63,
       "player": "Chase McLaughlin",
-      "points_above_replacement": -11.02,
+      "points_above_replacement": -10.53,
       "points_per_dollar": 11.0,
       "points_started": 44.0,
       "pos": "K",
@@ -48594,16 +48766,16 @@
       "weeks_started": 7
      },
      "paid_claims": 13,
-     "par_per_dollar": -0.05,
-     "points_above_replacement": -2.9,
+     "par_per_dollar": -0.03,
+     "points_above_replacement": -1.67,
      "points_from_free_claims": 0,
-     "points_from_paid_claims": 156.02,
-     "points_per_dollar": 2.6,
+     "points_from_paid_claims": 172.02,
+     "points_per_dollar": 2.87,
      "worst_par_claim": {
       "bid": 4,
-      "par_per_dollar": -2.75,
+      "par_per_dollar": -2.63,
       "player": "Chase McLaughlin",
-      "points_above_replacement": -11.02,
+      "points_above_replacement": -10.53,
       "points_per_dollar": 11.0,
       "points_started": 44.0,
       "pos": "K",
@@ -48613,11 +48785,11 @@
      }
     }
    },
-   "claims_benched_only": 23,
+   "claims_benched_only": 22,
    "claims_dropped_before_playing": 5,
    "dollars_spent": 713,
    "free_claims": 33,
-   "hit_rate": 0.731,
+   "hit_rate": 0.74,
    "most_points": {
     "bid": 33,
     "par_per_dollar": 1.72,
@@ -48633,11 +48805,11 @@
    "paid_claims": 104,
    "par_per_dollar": 0.27,
    "par_rank": 3,
-   "points_above_replacement": 190.27,
+   "points_above_replacement": 191.5,
    "points_from_free_claims": 599.4,
-   "points_from_paid_claims": 2527.04,
-   "points_per_dollar": 3.54,
-   "rank": 1,
+   "points_from_paid_claims": 2543.04,
+   "points_per_dollar": 3.57,
+   "rank": 2,
    "worst_par_claim": {
     "bid": 19,
     "par_per_dollar": -1.05,
@@ -49181,27 +49353,27 @@
     "2026": {
      "best_par_claim": {
       "bid": 17,
-      "par_per_dollar": -1.18,
+      "par_per_dollar": -0.97,
       "player": "Omar Cooper Jr.",
-      "points_above_replacement": -20.04,
-      "points_per_dollar": 2.06,
-      "points_started": 35.1,
+      "points_above_replacement": -16.5,
+      "points_per_dollar": 2.9,
+      "points_started": 49.3,
       "pos": "WR",
       "season": "2026",
       "week": 6,
-      "weeks_started": 6
+      "weeks_started": 7
      },
      "best_value": {
       "bid": 17,
-      "par_per_dollar": -1.18,
+      "par_per_dollar": -0.97,
       "player": "Omar Cooper Jr.",
-      "points_above_replacement": -20.04,
-      "points_per_dollar": 2.06,
-      "points_started": 35.1,
+      "points_above_replacement": -16.5,
+      "points_per_dollar": 2.9,
+      "points_started": 49.3,
       "pos": "WR",
       "season": "2026",
       "week": 6,
-      "weeks_started": 6
+      "weeks_started": 7
      },
      "biggest_bust": null,
      "claims_benched_only": 0,
@@ -49211,33 +49383,33 @@
      "hit_rate": 1.0,
      "most_points": {
       "bid": 17,
-      "par_per_dollar": -1.18,
+      "par_per_dollar": -0.97,
       "player": "Omar Cooper Jr.",
-      "points_above_replacement": -20.04,
-      "points_per_dollar": 2.06,
-      "points_started": 35.1,
+      "points_above_replacement": -16.5,
+      "points_per_dollar": 2.9,
+      "points_started": 49.3,
       "pos": "WR",
       "season": "2026",
       "week": 6,
-      "weeks_started": 6
+      "weeks_started": 7
      },
      "paid_claims": 1,
-     "par_per_dollar": -1.18,
-     "points_above_replacement": -20.04,
+     "par_per_dollar": -0.97,
+     "points_above_replacement": -16.5,
      "points_from_free_claims": 0,
-     "points_from_paid_claims": 35.1,
-     "points_per_dollar": 2.06,
+     "points_from_paid_claims": 49.3,
+     "points_per_dollar": 2.9,
      "worst_par_claim": {
       "bid": 17,
-      "par_per_dollar": -1.18,
+      "par_per_dollar": -0.97,
       "player": "Omar Cooper Jr.",
-      "points_above_replacement": -20.04,
-      "points_per_dollar": 2.06,
-      "points_started": 35.1,
+      "points_above_replacement": -16.5,
+      "points_per_dollar": 2.9,
+      "points_started": 49.3,
       "pos": "WR",
       "season": "2026",
       "week": 6,
-      "weeks_started": 6
+      "weeks_started": 7
      }
     }
    },
@@ -49259,12 +49431,12 @@
     "weeks_started": 5
    },
    "paid_claims": 32,
-   "par_per_dollar": -0.19,
-   "par_rank": 12,
-   "points_above_replacement": -63.41,
+   "par_per_dollar": -0.18,
+   "par_rank": 11,
+   "points_above_replacement": -59.87,
    "points_from_free_claims": 211.2,
-   "points_from_paid_claims": 430.12,
-   "points_per_dollar": 1.28,
+   "points_from_paid_claims": 444.32,
+   "points_per_dollar": 1.33,
    "rank": 11,
    "worst_par_claim": {
     "bid": 26,
@@ -49819,22 +49991,22 @@
     },
     "2026": {
      "best_par_claim": {
-      "bid": 1,
-      "par_per_dollar": 21.22,
-      "player": "Cam Ward",
-      "points_above_replacement": 21.22,
-      "points_per_dollar": 86.62,
-      "points_started": 86.62,
+      "bid": 12,
+      "par_per_dollar": 1.6,
+      "player": "Jared Goff",
+      "points_above_replacement": 19.21,
+      "points_per_dollar": 5.65,
+      "points_started": 67.78,
       "pos": "QB",
       "season": "2026",
-      "week": 10,
-      "weeks_started": 4
+      "week": 2,
+      "weeks_started": 3
      },
      "best_value": {
       "bid": 5,
-      "par_per_dollar": 1.96,
+      "par_per_dollar": 1.93,
       "player": "Jacksonville Jaguars",
-      "points_above_replacement": 9.8,
+      "points_above_replacement": 9.65,
       "points_per_dollar": 8.6,
       "points_started": 43.0,
       "pos": "DEF",
@@ -49861,27 +50033,27 @@
      "hit_rate": 0.867,
      "most_points": {
       "bid": 1,
-      "par_per_dollar": 21.22,
+      "par_per_dollar": 12.17,
       "player": "Cam Ward",
-      "points_above_replacement": 21.22,
-      "points_per_dollar": 86.62,
-      "points_started": 86.62,
+      "points_above_replacement": 12.17,
+      "points_per_dollar": 93.12,
+      "points_started": 93.12,
       "pos": "QB",
       "season": "2026",
       "week": 10,
-      "weeks_started": 4
+      "weeks_started": 5
      },
      "paid_claims": 15,
-     "par_per_dollar": 0.39,
-     "points_above_replacement": 33.42,
+     "par_per_dollar": 0.43,
+     "points_above_replacement": 36.39,
      "points_from_free_claims": 0.0,
-     "points_from_paid_claims": 350.6,
-     "points_per_dollar": 4.12,
+     "points_from_paid_claims": 379.1,
+     "points_per_dollar": 4.46,
      "worst_par_claim": {
       "bid": 9,
-      "par_per_dollar": -0.96,
+      "par_per_dollar": -1.01,
       "player": "Germie Bernard",
-      "points_above_replacement": -8.68,
+      "points_above_replacement": -9.1,
       "points_per_dollar": 1.08,
       "points_started": 9.7,
       "pos": "WR",
@@ -49911,10 +50083,10 @@
    "paid_claims": 96,
    "par_per_dollar": 0.49,
    "par_rank": 1,
-   "points_above_replacement": 332.56,
+   "points_above_replacement": 335.53,
    "points_from_free_claims": 50.1,
-   "points_from_paid_claims": 2223.82,
-   "points_per_dollar": 3.27,
+   "points_from_paid_claims": 2252.32,
+   "points_per_dollar": 3.31,
    "rank": 3,
    "worst_par_claim": {
     "bid": 6,
@@ -49988,12 +50160,12 @@
    "WR": 9.52
   },
   "2026": {
-   "DEF": 6.64,
-   "K": 7.86,
-   "QB": 16.35,
-   "RB": 9.73,
-   "TE": 7.25,
-   "WR": 9.19
+   "DEF": 6.67,
+   "K": 7.79,
+   "QB": 16.19,
+   "RB": 9.77,
+   "TE": 6.99,
+   "WR": 9.4
   }
  }
 }

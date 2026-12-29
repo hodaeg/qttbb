@@ -335,34 +335,34 @@
    },
    "side_by_side": {
     "a": {
-     "all_time_record": "75-52",
+     "all_time_record": "75-53",
      "championships": 0,
      "display_name": "Hodaeg",
-     "faab_par_per_dollar": -0.02,
+     "faab_par_per_dollar": -0.01,
      "first_name": "Levi",
      "luck": 8.1,
      "owner_id": "383681356686950400",
-     "points_for": 13452.58,
+     "points_for": 13556.58,
      "sackos": 0,
      "team_name": "Hodag Forest Lurkers",
      "tegridy_factor": 6.0,
      "tegridy_rank": 3,
-     "win_pct": 0.5906
+     "win_pct": 0.5859
     },
     "b": {
-     "all_time_record": "63-64",
+     "all_time_record": "63-65",
      "championships": 0,
      "display_name": "gabroni",
      "faab_par_per_dollar": 0.49,
      "first_name": "Gabe",
      "luck": -5.28,
      "owner_id": "79761560662589440",
-     "points_for": 13574.1,
+     "points_for": 13651.3,
      "sackos": 0,
      "team_name": "G H O S T\u2122",
      "tegridy_factor": 10,
      "tegridy_rank": 6,
-     "win_pct": 0.4961
+     "win_pct": 0.4922
     }
    },
    "trades": [],
@@ -732,34 +732,34 @@
    },
    "side_by_side": {
     "a": {
-     "all_time_record": "58-67",
+     "all_time_record": "58-68",
      "championships": 0,
      "display_name": "MrSeeYou",
      "faab_par_per_dollar": -0.18,
      "first_name": "Max",
      "luck": 1.04,
      "owner_id": "423560331814510592",
-     "points_for": 12632.48,
+     "points_for": 12747.12,
      "sackos": 1,
      "team_name": "Gotham Rogues",
      "tegridy_factor": 5,
      "tegridy_rank": 2,
-     "win_pct": 0.464
+     "win_pct": 0.4603
     },
     "b": {
-     "all_time_record": "56-71",
+     "all_time_record": "57-71",
      "championships": 1,
      "display_name": "BigDogsRevenge",
      "faab_par_per_dollar": 0.16,
      "first_name": "Jon",
      "luck": -4.68,
      "owner_id": "471083964757438464",
-     "points_for": 12998.96,
+     "points_for": 13114.36,
      "sackos": 1,
      "team_name": "Big Dog\u2019s Revenge",
      "tegridy_factor": 35.5,
      "tegridy_rank": 9,
-     "win_pct": 0.4409
+     "win_pct": 0.4453
     }
    },
    "trades": [],
@@ -885,15 +885,15 @@
      "ties": 0
     },
     "2026": {
-     "a_avg": 141.34,
-     "a_points": 141.34,
-     "a_win_pct": 1.0,
+     "a_avg": 120.0,
+     "a_points": 240.0,
+     "a_win_pct": 0.5,
      "a_wins": 1,
-     "b_avg": 85.38,
-     "b_points": 85.38,
-     "b_wins": 0,
-     "games": 1,
-     "series_winner": "471074114505797632",
+     "b_avg": 97.08,
+     "b_points": 194.16,
+     "b_wins": 1,
+     "games": 2,
+     "series_winner": null,
      "ties": 0
     }
    },
@@ -908,12 +908,12 @@
     "winner": "471074114505797632"
    },
    "current_streak": {
-    "display_name": "JSusee",
-    "first_name": "Suze",
-    "length": 2,
-    "owner_id": "471074114505797632",
+    "display_name": "TheBoarHouse",
+    "first_name": "Zaid",
+    "length": 1,
+    "owner_id": "471359672478068736",
     "since": {
-     "season": "2025",
+     "season": "2026",
      "week": 16
     }
    },
@@ -1047,9 +1047,19 @@
      "season": "2026",
      "week": 14,
      "winner": "471074114505797632"
+    },
+    {
+     "a_points": 98.66,
+     "b_points": 108.78,
+     "bracket_game": "Fifth-place game",
+     "margin": 10.12,
+     "playoff": true,
+     "season": "2026",
+     "week": 16,
+     "winner": "471359672478068736"
     }
    ],
-   "headline": "Suze leads the series 8-5",
+   "headline": "Suze leads the series 8-6",
    "highest_scoring_game": {
     "a_points": 136.0,
     "b_points": 125.4,
@@ -1061,22 +1071,22 @@
     "winner": "471074114505797632"
    },
    "last_5": [
-    "W",
     "L",
     "L",
     "W",
-    "W"
+    "W",
+    "L"
    ],
    "last_5_note": "From the first-listed owner's point of view (oldest to newest).",
    "last_meeting": {
-    "a_points": 141.34,
-    "b_points": 85.38,
-    "bracket_game": null,
-    "margin": 55.96,
-    "playoff": false,
+    "a_points": 98.66,
+    "b_points": 108.78,
+    "bracket_game": "Fifth-place game",
+    "margin": 10.12,
+    "playoff": true,
     "season": "2026",
-    "week": 14,
-    "winner": "471074114505797632"
+    "week": 16,
+    "winner": "471359672478068736"
    },
    "longest_streaks": {
     "a": 4,
@@ -1105,35 +1115,46 @@
      "season": "2025",
      "week": 16,
      "winner": "471074114505797632"
+    },
+    {
+     "a_points": 98.66,
+     "b_points": 108.78,
+     "bracket_game": "Fifth-place game",
+     "margin": 10.12,
+     "playoff": true,
+     "playoff_round": 2,
+     "season": "2026",
+     "week": 16,
+     "winner": "471359672478068736"
     }
    ],
    "seasons_won": {
-    "a": 4,
+    "a": 3,
     "b": 2,
-    "split": 2
+    "split": 3
    },
    "series": {
     "all_time": {
-     "a_avg": 117.19,
-     "a_points": 1523.52,
-     "a_win_pct": 0.615,
+     "a_avg": 115.87,
+     "a_points": 1622.18,
+     "a_win_pct": 0.571,
      "a_wins": 8,
-     "b_avg": 108.27,
-     "b_points": 1407.5,
-     "b_wins": 5,
-     "games": 13,
+     "b_avg": 108.31,
+     "b_points": 1516.28,
+     "b_wins": 6,
+     "games": 14,
      "ties": 0
     },
     "leader_owner_id": "471074114505797632",
     "playoffs": {
-     "a_avg": 108.52,
-     "a_points": 217.04,
-     "a_win_pct": 1.0,
+     "a_avg": 105.23,
+     "a_points": 315.7,
+     "a_win_pct": 0.667,
      "a_wins": 2,
-     "b_avg": 102.54,
-     "b_points": 205.08,
-     "b_wins": 0,
-     "games": 2,
+     "b_avg": 104.62,
+     "b_points": 313.86,
+     "b_wins": 1,
+     "games": 3,
      "ties": 0
     },
     "regular_season": {
@@ -1150,34 +1171,34 @@
    },
    "side_by_side": {
     "a": {
-     "all_time_record": "68-58",
+     "all_time_record": "68-59",
      "championships": 2,
      "display_name": "JSusee",
-     "faab_par_per_dollar": 0.28,
+     "faab_par_per_dollar": 0.3,
      "first_name": "Suze",
      "luck": -2.38,
      "owner_id": "471074114505797632",
-     "points_for": 13509.02,
+     "points_for": 13607.68,
      "sackos": 0,
      "team_name": "Amazing Fantasy #15",
      "tegridy_factor": 6.0,
      "tegridy_rank": 3,
-     "win_pct": 0.5397
+     "win_pct": 0.5354
     },
     "b": {
-     "all_time_record": "58-72",
+     "all_time_record": "59-72",
      "championships": 0,
      "display_name": "TheBoarHouse",
-     "faab_par_per_dollar": 0.13,
+     "faab_par_per_dollar": 0.14,
      "first_name": "Zaid",
      "luck": 2.56,
      "owner_id": "471359672478068736",
-     "points_for": 13065.9,
+     "points_for": 13174.68,
      "sackos": 2,
      "team_name": "Lil Kings",
      "tegridy_factor": 67.0,
      "tegridy_rank": 12,
-     "win_pct": 0.4462
+     "win_pct": 0.4504
     }
    },
    "trades": [],
@@ -1568,34 +1589,34 @@
    },
    "side_by_side": {
     "a": {
-     "all_time_record": "61-67",
+     "all_time_record": "62-67",
      "championships": 0,
      "display_name": "Gingivitis",
-     "faab_par_per_dollar": 0.17,
+     "faab_par_per_dollar": 0.21,
      "first_name": "Ging",
      "luck": 5.28,
      "owner_id": "471345530597797888",
-     "points_for": 12887.2,
+     "points_for": 13036.74,
      "sackos": 1,
      "team_name": "Angry Beavers",
      "tegridy_factor": 14.0,
      "tegridy_rank": 8,
-     "win_pct": 0.4766
+     "win_pct": 0.4806
     },
     "b": {
-     "all_time_record": "53-74",
+     "all_time_record": "54-74",
      "championships": 0,
      "display_name": "ChinaKing",
      "faab_par_per_dollar": 0.06,
      "first_name": "Adam",
      "luck": -0.52,
      "owner_id": "471360899853053952",
-     "points_for": 12495.52,
+     "points_for": 12600.16,
      "sackos": 1,
      "team_name": "China King",
      "tegridy_factor": 37.0,
      "tegridy_rank": 10,
-     "win_pct": 0.4173
+     "win_pct": 0.4219
     }
    },
    "trades": [],
@@ -1955,34 +1976,34 @@
    },
    "side_by_side": {
     "a": {
-     "all_time_record": "68-59",
+     "all_time_record": "69-59",
      "championships": 2,
      "display_name": "WhiskeyDicknCo",
-     "faab_par_per_dollar": 0.07,
+     "faab_par_per_dollar": 0.08,
      "first_name": "Mike",
      "luck": -4.87,
      "owner_id": "422102738889867264",
-     "points_for": 13718.68,
+     "points_for": 13844.66,
      "sackos": 0,
      "team_name": "Whiskey Dick & Co",
      "tegridy_factor": 9.5,
      "tegridy_rank": 5,
-     "win_pct": 0.5354
+     "win_pct": 0.5391
     },
     "b": {
-     "all_time_record": "70-56",
+     "all_time_record": "71-56",
      "championships": 1,
      "display_name": "ToadLicker",
-     "faab_par_per_dollar": 0.18,
+     "faab_par_per_dollar": 0.2,
      "first_name": "Kyle",
      "luck": -0.84,
      "owner_id": "471359444949659648",
-     "points_for": 13756.42,
+     "points_for": 13834.76,
      "sackos": 0,
      "team_name": "Grin & Bear It",
      "tegridy_factor": 10,
      "tegridy_rank": 6,
-     "win_pct": 0.5556
+     "win_pct": 0.5591
     }
    },
    "trades": [
@@ -2368,34 +2389,34 @@
    },
    "side_by_side": {
     "a": {
-     "all_time_record": "69-58",
+     "all_time_record": "69-59",
      "championships": 0,
      "display_name": "DangerDave678",
      "faab_par_per_dollar": 0.27,
      "first_name": "Dave",
      "luck": 6.01,
      "owner_id": "471366618241298432",
-     "points_for": 13149.8,
+     "points_for": 13222.84,
      "sackos": 1,
      "team_name": "Always A Bridesmaid",
      "tegridy_factor": 0,
      "tegridy_rank": 1,
-     "win_pct": 0.5433
+     "win_pct": 0.5391
     },
     "b": {
-     "all_time_record": "63-64",
+     "all_time_record": "63-65",
      "championships": 1,
      "display_name": "therealGandB",
-     "faab_par_per_dollar": -0.19,
+     "faab_par_per_dollar": -0.18,
      "first_name": "Jordan",
      "luck": -4.45,
      "owner_id": "471368473092550656",
-     "points_for": 13369.64,
+     "points_for": 13433.76,
      "sackos": 0,
      "team_name": "Green and Bowled",
      "tegridy_factor": 59.75,
      "tegridy_rank": 11,
-     "win_pct": 0.4961
+     "win_pct": 0.4922
     }
    },
    "trades": [

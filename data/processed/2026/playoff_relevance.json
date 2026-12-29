@@ -1,13 +1,13 @@
 {
  "1": {
   "bracket": "winners",
-  "last_week": null,
-  "reason": "still in contention"
+  "last_week": 16,
+  "reason": "eliminated from the title race (lost in the winners bracket)"
  },
  "2": {
   "bracket": "winners",
-  "last_week": null,
-  "reason": "still in contention"
+  "last_week": 16,
+  "reason": "eliminated from the title race (lost in the winners bracket)"
  },
  "3": {
   "bracket": "winners",
@@ -21,8 +21,8 @@
  },
  "5": {
   "bracket": "losers",
-  "last_week": null,
-  "reason": "still in contention"
+  "last_week": 16,
+  "reason": "safe from last place (won in the losers bracket)"
  },
  "6": {
   "bracket": "winners",
@@ -41,8 +41,8 @@
  },
  "9": {
   "bracket": "losers",
-  "last_week": null,
-  "reason": "still in contention"
+  "last_week": 16,
+  "reason": "safe from last place (won in the losers bracket)"
  },
  "10": {
   "bracket": "losers",

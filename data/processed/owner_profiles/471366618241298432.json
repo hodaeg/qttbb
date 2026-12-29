@@ -16,7 +16,7 @@
    "wins": 7
   },
   "record": {
-   "losses": 90,
+   "losses": 91,
    "ties": 0,
    "wins": 121
   },
@@ -25,7 +25,7 @@
   "scoring_bonuses": [
    15
   ],
-  "win_pct": 0.5735
+  "win_pct": 0.5708
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -47,12 +47,12 @@
  "current_team_name": "Always A Bridesmaid",
  "display_name": "DangerDave678",
  "efficiency": {
-  "efficiency": 0.8833,
+  "efficiency": 0.8819,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 14887.8,
-  "points": 13149.8,
-  "points_left_on_bench": 1738.0,
-  "weeks": 127
+  "optimal_points": 14993.74,
+  "points": 13222.84,
+  "points_left_on_bench": 1770.9,
+  "weeks": 128
  },
  "faab_and_transactions": {
   "adds": 247,
@@ -63,7 +63,7 @@
    "week": 8
   },
   "budget_per_season": 100,
-  "drops": 242,
+  "drops": 243,
   "faab_taken_as_penalty": 0,
   "free_agent_adds": 110,
   "most_frequent_trade_partner": {
@@ -633,9 +633,9 @@
    "2026": {
     "best_par_claim": {
      "bid": 2,
-     "par_per_dollar": 6.62,
+     "par_per_dollar": 6.3,
      "player": "Khalil Shakir",
-     "points_above_replacement": 13.23,
+     "points_above_replacement": 12.6,
      "points_per_dollar": 20.4,
      "points_started": 40.8,
      "pos": "WR",
@@ -647,7 +647,7 @@
      "bid": 5,
      "par_per_dollar": 0.47,
      "player": "Kansas City Chiefs",
-     "points_above_replacement": 2.36,
+     "points_above_replacement": 2.33,
      "points_per_dollar": 1.8,
      "points_started": 9.0,
      "pos": "DEF",
@@ -667,16 +667,16 @@
      "week": 14,
      "weeks_started": 0
     },
-    "claims_benched_only": 4,
+    "claims_benched_only": 3,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 60,
     "free_claims": 0,
-    "hit_rate": 0.692,
+    "hit_rate": 0.769,
     "most_points": {
      "bid": 4,
-     "par_per_dollar": -2.75,
+     "par_per_dollar": -2.63,
      "player": "Chase McLaughlin",
-     "points_above_replacement": -11.02,
+     "points_above_replacement": -10.53,
      "points_per_dollar": 11.0,
      "points_started": 44.0,
      "pos": "K",
@@ -685,16 +685,16 @@
      "weeks_started": 7
     },
     "paid_claims": 13,
-    "par_per_dollar": -0.05,
-    "points_above_replacement": -2.9,
+    "par_per_dollar": -0.03,
+    "points_above_replacement": -1.67,
     "points_from_free_claims": 0,
-    "points_from_paid_claims": 156.02,
-    "points_per_dollar": 2.6,
+    "points_from_paid_claims": 172.02,
+    "points_per_dollar": 2.87,
     "worst_par_claim": {
      "bid": 4,
-     "par_per_dollar": -2.75,
+     "par_per_dollar": -2.63,
      "player": "Chase McLaughlin",
-     "points_above_replacement": -11.02,
+     "points_above_replacement": -10.53,
      "points_per_dollar": 11.0,
      "points_started": 44.0,
      "pos": "K",
@@ -704,13 +704,13 @@
     }
    }
   },
-  "claims_benched_only": 23,
+  "claims_benched_only": 22,
   "claims_dropped_before_playing": 5,
   "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
   "dollars_spent": 713,
   "free_claims": 33,
-  "hit_rate": 0.731,
-  "league_points_per_dollar": 2.42,
+  "hit_rate": 0.74,
+  "league_points_per_dollar": 2.45,
   "most_points": {
    "bid": 33,
    "par_per_dollar": 1.72,
@@ -727,11 +727,11 @@
   "paid_claims": 104,
   "par_per_dollar": 0.27,
   "par_rank": 3,
-  "points_above_replacement": 190.27,
+  "points_above_replacement": 191.5,
   "points_from_free_claims": 599.4,
-  "points_from_paid_claims": 2527.04,
-  "points_per_dollar": 3.54,
-  "rank": 1,
+  "points_from_paid_claims": 2543.04,
+  "points_per_dollar": 3.57,
+  "rank": 2,
   "worst_par_claim": {
    "bid": 19,
    "par_per_dollar": -1.05,
@@ -822,10 +822,10 @@
     "wins": 6
    },
    "471360899853053952": {
-    "games": 12,
-    "losses": 5,
-    "points_against": 1233.96,
-    "points_for": 1312.06,
+    "games": 13,
+    "losses": 6,
+    "points_against": 1338.6,
+    "points_for": 1385.1,
     "protected_rivalry": null,
     "ties": 0,
     "wins": 7
@@ -892,7 +892,7 @@
      "wins": 0
     },
     "record": {
-     "losses": 8,
+     "losses": 9,
      "ties": 0,
      "wins": 6
     },
@@ -1059,7 +1059,7 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "6-8",
+     "counted_record": "6-9",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": false,
@@ -1084,14 +1084,14 @@
   "asterisk": "*",
   "note": "2019 and later only; the legacy-inclusive all-time record is in `all_time`. Postseason includes every playoff-week game (consolation and third-place included). Points come from the weekly matchups (commissioner-adjusted where set). Sleeper's own season standings totals differ slightly in a few seasons; each season object carries sleeper_standings_reported for comparison. Win-loss records match Sleeper exactly.",
   "postseason": {
-   "avg_points_against": 107.63,
-   "avg_points_for": 107.3,
-   "games": 17,
-   "losses": 9,
-   "points_against": 1829.64,
-   "points_for": 1824.18,
+   "avg_points_against": 107.46,
+   "avg_points_for": 105.4,
+   "games": 18,
+   "losses": 10,
+   "points_against": 1934.28,
+   "points_for": 1897.22,
    "ties": 0,
-   "win_pct": 0.4706,
+   "win_pct": 0.4444,
    "wins": 8
   },
   "regular_season": {
@@ -1106,14 +1106,14 @@
    "wins": 61
   },
   "total": {
-   "avg_points_against": 103.09,
-   "avg_points_for": 103.54,
-   "games": 127,
-   "losses": 58,
-   "points_against": 13092.82,
-   "points_for": 13149.8,
+   "avg_points_against": 103.11,
+   "avg_points_for": 103.3,
+   "games": 128,
+   "losses": 59,
+   "points_against": 13197.46,
+   "points_for": 13222.84,
    "ties": 0,
-   "win_pct": 0.5433,
+   "win_pct": 0.5391,
    "wins": 69
   }
  },
@@ -2078,11 +2078,11 @@
   "2026": {
    "complete": false,
    "division": "The Graveyard",
-   "efficiency": 0.8379,
+   "efficiency": 0.8285,
    "faab": {
     "adds": 20,
     "budget": 100,
-    "drops": 18,
+    "drops": 19,
     "faab_taken_as_penalty": 0,
     "free_agent_adds": 7,
     "refunded": 0,
@@ -2099,9 +2099,9 @@
    "faab_efficiency": {
     "best_par_claim": {
      "bid": 2,
-     "par_per_dollar": 6.62,
+     "par_per_dollar": 6.3,
      "player": "Khalil Shakir",
-     "points_above_replacement": 13.23,
+     "points_above_replacement": 12.6,
      "points_per_dollar": 20.4,
      "points_started": 40.8,
      "pos": "WR",
@@ -2113,7 +2113,7 @@
      "bid": 5,
      "par_per_dollar": 0.47,
      "player": "Kansas City Chiefs",
-     "points_above_replacement": 2.36,
+     "points_above_replacement": 2.33,
      "points_per_dollar": 1.8,
      "points_started": 9.0,
      "pos": "DEF",
@@ -2133,16 +2133,16 @@
      "week": 14,
      "weeks_started": 0
     },
-    "claims_benched_only": 4,
+    "claims_benched_only": 3,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 60,
     "free_claims": 0,
-    "hit_rate": 0.692,
+    "hit_rate": 0.769,
     "most_points": {
      "bid": 4,
-     "par_per_dollar": -2.75,
+     "par_per_dollar": -2.63,
      "player": "Chase McLaughlin",
-     "points_above_replacement": -11.02,
+     "points_above_replacement": -10.53,
      "points_per_dollar": 11.0,
      "points_started": 44.0,
      "pos": "K",
@@ -2151,16 +2151,16 @@
      "weeks_started": 7
     },
     "paid_claims": 13,
-    "par_per_dollar": -0.05,
-    "points_above_replacement": -2.9,
+    "par_per_dollar": -0.03,
+    "points_above_replacement": -1.67,
     "points_from_free_claims": 0,
-    "points_from_paid_claims": 156.02,
-    "points_per_dollar": 2.6,
+    "points_from_paid_claims": 172.02,
+    "points_per_dollar": 2.87,
     "worst_par_claim": {
      "bid": 4,
-     "par_per_dollar": -2.75,
+     "par_per_dollar": -2.63,
      "player": "Chase McLaughlin",
-     "points_above_replacement": -11.02,
+     "points_above_replacement": -10.53,
      "points_per_dollar": 11.0,
      "points_started": 44.0,
      "pos": "K",
@@ -2179,14 +2179,14 @@
    "made_playoffs": false,
    "playoff_result": null,
    "postseason": {
-    "avg_points_against": null,
-    "avg_points_for": null,
-    "games": 0,
-    "losses": 0,
-    "points_against": 0.0,
-    "points_for": 0.0,
+    "avg_points_against": 104.64,
+    "avg_points_for": 73.04,
+    "games": 1,
+    "losses": 1,
+    "points_against": 104.64,
+    "points_for": 73.04,
     "ties": 0,
-    "win_pct": null,
+    "win_pct": 0.0,
     "wins": 0
    },
    "regular_season": {

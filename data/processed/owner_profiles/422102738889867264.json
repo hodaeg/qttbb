@@ -13,12 +13,12 @@
   "playoff_record": {
    "losses": 4,
    "ties": 0,
-   "wins": 11
+   "wins": 12
   },
   "record": {
    "losses": 95,
    "ties": 0,
-   "wins": 115
+   "wins": 116
   },
   "sackos": 0,
   "scope": "ESPN era + Sleeper era (published through 2025, plus Sleeper since)",
@@ -28,7 +28,7 @@
    15,
    15
   ],
-  "win_pct": 0.5476
+  "win_pct": 0.5498
  },
  "asterisk_legend": {
   "*": "2019 and later only (Sleeper-era data). There is no ESPN-era data for these."
@@ -50,12 +50,12 @@
  "current_team_name": "Whiskey Dick & Co",
  "display_name": "WhiskeyDicknCo",
  "efficiency": {
-  "efficiency": 0.8989,
+  "efficiency": 0.8997,
   "note": "A skill stat. Deliberately NOT part of Tegridy Factor.",
-  "optimal_points": 15261.46,
-  "points": 13718.68,
-  "points_left_on_bench": 1542.78,
-  "weeks": 127
+  "optimal_points": 15388.04,
+  "points": 13844.66,
+  "points_left_on_bench": 1543.38,
+  "weeks": 128
  },
  "faab_and_transactions": {
   "adds": 367,
@@ -121,15 +121,15 @@
    "weeks_started": 8
   },
   "biggest_bust": {
-   "bid": 47,
+   "bid": 34,
    "par_per_dollar": 0.0,
-   "player": "Los Angeles Chargers",
+   "player": "Patrick Taylor",
    "points_above_replacement": 0.0,
    "points_per_dollar": 0.0,
    "points_started": 0.0,
-   "pos": "DEF",
-   "season": "2026",
-   "week": 15,
+   "pos": "RB",
+   "season": "2024",
+   "week": 14,
    "weeks_started": 0
   },
   "by_season": {
@@ -646,22 +646,22 @@
    },
    "2026": {
     "best_par_claim": {
-     "bid": 2,
-     "par_per_dollar": 1.18,
-     "player": "Cincinnati Bengals",
-     "points_above_replacement": 2.36,
-     "points_per_dollar": 4.5,
-     "points_started": 9.0,
+     "bid": 47,
+     "par_per_dollar": 0.09,
+     "player": "Los Angeles Chargers",
+     "points_above_replacement": 4.33,
+     "points_per_dollar": 0.23,
+     "points_started": 11.0,
      "pos": "DEF",
      "season": "2026",
-     "week": 4,
+     "week": 15,
      "weeks_started": 1
     },
     "best_value": {
      "bid": 7,
-     "par_per_dollar": -0.29,
+     "par_per_dollar": -0.31,
      "player": "Emanuel Wilson",
-     "points_above_replacement": -2.06,
+     "points_above_replacement": -2.14,
      "points_per_dollar": 2.49,
      "points_started": 17.4,
      "pos": "RB",
@@ -670,27 +670,27 @@
      "weeks_started": 2
     },
     "biggest_bust": {
-     "bid": 47,
+     "bid": 2,
      "par_per_dollar": 0.0,
-     "player": "Los Angeles Chargers",
+     "player": "Wan'Dale Robinson",
      "points_above_replacement": 0.0,
      "points_per_dollar": 0.0,
      "points_started": 0.0,
-     "pos": "DEF",
+     "pos": "WR",
      "season": "2026",
-     "week": 15,
+     "week": 5,
      "weeks_started": 0
     },
-    "claims_benched_only": 4,
+    "claims_benched_only": 2,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 84,
     "free_claims": 9,
-    "hit_rate": 0.429,
+    "hit_rate": 0.714,
     "most_points": {
      "bid": 7,
-     "par_per_dollar": -0.29,
+     "par_per_dollar": -0.31,
      "player": "Emanuel Wilson",
-     "points_above_replacement": -2.06,
+     "points_above_replacement": -2.14,
      "points_per_dollar": 2.49,
      "points_started": 17.4,
      "pos": "RB",
@@ -699,16 +699,16 @@
      "weeks_started": 2
     },
     "paid_claims": 7,
-    "par_per_dollar": -0.16,
-    "points_above_replacement": -13.34,
-    "points_from_free_claims": 79.3,
-    "points_from_paid_claims": 19.4,
-    "points_per_dollar": 0.23,
+    "par_per_dollar": -0.14,
+    "points_above_replacement": -11.55,
+    "points_from_free_claims": 93.3,
+    "points_from_paid_claims": 37.4,
+    "points_per_dollar": 0.45,
     "worst_par_claim": {
      "bid": 2,
-     "par_per_dollar": -6.82,
+     "par_per_dollar": -6.83,
      "player": "Green Bay Packers",
-     "points_above_replacement": -13.64,
+     "points_above_replacement": -13.67,
      "points_per_dollar": -3.5,
      "points_started": -7.0,
      "pos": "DEF",
@@ -718,13 +718,13 @@
     }
    }
   },
-  "claims_benched_only": 22,
+  "claims_benched_only": 20,
   "claims_dropped_before_playing": 17,
   "definition": "Starting-lineup points a FAAB-acquired player scored for the owner, divided by the dollars bid. Only claims of $1+ count as paid; $0 claims are tracked separately. Bench points don't count. Claims the commissioner undid are ignored. Claims dropped before the player ever shows on a roster for a game week count as dollars spent with no return (outcome 'dropped_before_playing'). points_above_replacement (PAR) subtracts the position's replacement level for each week he started: the points per game of the (N+1)th best player at that position over the season, where N is the average number started league-wide per week (see replacement_levels). Bench stashes bought on purpose (handcuffs, injury stashes) still look like busts.",
   "dollars_spent": 695,
   "free_claims": 68,
-  "hit_rate": 0.585,
-  "league_points_per_dollar": 2.42,
+  "hit_rate": 0.606,
+  "league_points_per_dollar": 2.45,
   "most_points": {
    "bid": 2,
    "par_per_dollar": 6.1,
@@ -739,12 +739,12 @@
   },
   "name": "Bang for Buck",
   "paid_claims": 94,
-  "par_per_dollar": 0.07,
+  "par_per_dollar": 0.08,
   "par_rank": 8,
-  "points_above_replacement": 50.94,
-  "points_from_free_claims": 466.3,
-  "points_from_paid_claims": 1330.26,
-  "points_per_dollar": 1.91,
+  "points_above_replacement": 52.73,
+  "points_from_free_claims": 480.3,
+  "points_from_paid_claims": 1348.26,
+  "points_per_dollar": 1.94,
   "rank": 8,
   "worst_par_claim": {
    "bid": 2,
@@ -764,13 +764,13 @@
  "head_to_head": {
   "by_opponent": {
    "383681356686950400": {
-    "games": 11,
+    "games": 12,
     "losses": 8,
-    "points_against": 1282.32,
-    "points_for": 1130.36,
+    "points_against": 1386.32,
+    "points_for": 1256.34,
     "protected_rivalry": null,
     "ties": 0,
-    "wins": 3
+    "wins": 4
    },
    "423560331814510592": {
     "games": 12,
@@ -903,12 +903,12 @@
     "playoff_record": {
      "losses": 0,
      "ties": 0,
-     "wins": 1
+     "wins": 2
     },
     "record": {
      "losses": 6,
      "ties": 0,
-     "wins": 9
+     "wins": 10
     },
     "sackos": 0,
     "scoring_bonuses": [
@@ -949,18 +949,18 @@
    "division_titles": 45,
    "perfect_seasons": 0,
    "playoff_appearances": 45,
-   "playoff_wins": 110,
+   "playoff_wins": 120,
    "record_bonus": 20,
    "sackos": 0,
    "scoring_bonuses": 60
   },
-  "points": 680,
+  "points": 690,
   "points_ahead_of_next_rank_down": {
    "first_name": "Kyle",
    "owner_id": "471359444949659648",
-   "points": 175
+   "points": 185
   },
-  "points_since_snapshot": 30,
+  "points_since_snapshot": 40,
   "points_to_next_rank_up": null,
   "published_points": 650,
   "published_rank_change": 0,
@@ -1073,13 +1073,13 @@
      "after_published_snapshot": true,
      "bria_bowl_appearance": false,
      "championship": false,
-     "counted_record": "9-6",
+     "counted_record": "10-6",
      "division_title": false,
      "last_in_league_in_scoring": false,
      "led_league_in_scoring": true,
-     "legacy_points_from_events": 30,
+     "legacy_points_from_events": 40,
      "playoff_appearance": true,
-     "playoff_wins": 1,
+     "playoff_wins": 2,
      "sacko": false,
      "season_complete": false
     }
@@ -1098,15 +1098,15 @@
   "asterisk": "*",
   "note": "2019 and later only; the legacy-inclusive all-time record is in `all_time`. Postseason includes every playoff-week game (consolation and third-place included). Points come from the weekly matchups (commissioner-adjusted where set). Sleeper's own season standings totals differ slightly in a few seasons; each season object carries sleeper_standings_reported for comparison. Win-loss records match Sleeper exactly.",
   "postseason": {
-   "avg_points_against": 98.99,
-   "avg_points_for": 110.38,
-   "games": 17,
+   "avg_points_against": 99.26,
+   "avg_points_for": 111.24,
+   "games": 18,
    "losses": 4,
-   "points_against": 1682.76,
-   "points_for": 1876.4,
+   "points_against": 1786.76,
+   "points_for": 2002.38,
    "ties": 0,
-   "win_pct": 0.7647,
-   "wins": 13
+   "win_pct": 0.7778,
+   "wins": 14
   },
   "regular_season": {
    "avg_points_against": 104.73,
@@ -1121,14 +1121,14 @@
   },
   "total": {
    "avg_points_against": 103.96,
-   "avg_points_for": 108.02,
-   "games": 127,
+   "avg_points_for": 108.16,
+   "games": 128,
    "losses": 59,
-   "points_against": 13202.84,
-   "points_for": 13718.68,
+   "points_against": 13306.84,
+   "points_for": 13844.66,
    "ties": 0,
-   "win_pct": 0.5354,
-   "wins": 68
+   "win_pct": 0.5391,
+   "wins": 69
   }
  },
  "scoring": {
@@ -2103,7 +2103,7 @@
   "2026": {
    "complete": false,
    "division": "The Graveyard",
-   "efficiency": 0.9081,
+   "efficiency": 0.9132,
    "faab": {
     "adds": 40,
     "budget": 100,
@@ -2123,22 +2123,22 @@
    },
    "faab_efficiency": {
     "best_par_claim": {
-     "bid": 2,
-     "par_per_dollar": 1.18,
-     "player": "Cincinnati Bengals",
-     "points_above_replacement": 2.36,
-     "points_per_dollar": 4.5,
-     "points_started": 9.0,
+     "bid": 47,
+     "par_per_dollar": 0.09,
+     "player": "Los Angeles Chargers",
+     "points_above_replacement": 4.33,
+     "points_per_dollar": 0.23,
+     "points_started": 11.0,
      "pos": "DEF",
      "season": "2026",
-     "week": 4,
+     "week": 15,
      "weeks_started": 1
     },
     "best_value": {
      "bid": 7,
-     "par_per_dollar": -0.29,
+     "par_per_dollar": -0.31,
      "player": "Emanuel Wilson",
-     "points_above_replacement": -2.06,
+     "points_above_replacement": -2.14,
      "points_per_dollar": 2.49,
      "points_started": 17.4,
      "pos": "RB",
@@ -2147,27 +2147,27 @@
      "weeks_started": 2
     },
     "biggest_bust": {
-     "bid": 47,
+     "bid": 2,
      "par_per_dollar": 0.0,
-     "player": "Los Angeles Chargers",
+     "player": "Wan'Dale Robinson",
      "points_above_replacement": 0.0,
      "points_per_dollar": 0.0,
      "points_started": 0.0,
-     "pos": "DEF",
+     "pos": "WR",
      "season": "2026",
-     "week": 15,
+     "week": 5,
      "weeks_started": 0
     },
-    "claims_benched_only": 4,
+    "claims_benched_only": 2,
     "claims_dropped_before_playing": 0,
     "dollars_spent": 84,
     "free_claims": 9,
-    "hit_rate": 0.429,
+    "hit_rate": 0.714,
     "most_points": {
      "bid": 7,
-     "par_per_dollar": -0.29,
+     "par_per_dollar": -0.31,
      "player": "Emanuel Wilson",
-     "points_above_replacement": -2.06,
+     "points_above_replacement": -2.14,
      "points_per_dollar": 2.49,
      "points_started": 17.4,
      "pos": "RB",
@@ -2176,16 +2176,16 @@
      "weeks_started": 2
     },
     "paid_claims": 7,
-    "par_per_dollar": -0.16,
-    "points_above_replacement": -13.34,
-    "points_from_free_claims": 79.3,
-    "points_from_paid_claims": 19.4,
-    "points_per_dollar": 0.23,
+    "par_per_dollar": -0.14,
+    "points_above_replacement": -11.55,
+    "points_from_free_claims": 93.3,
+    "points_from_paid_claims": 37.4,
+    "points_per_dollar": 0.45,
     "worst_par_claim": {
      "bid": 2,
-     "par_per_dollar": -6.82,
+     "par_per_dollar": -6.83,
      "player": "Green Bay Packers",
-     "points_above_replacement": -13.64,
+     "points_above_replacement": -13.67,
      "points_per_dollar": -3.5,
      "points_started": -7.0,
      "pos": "DEF",
@@ -2204,15 +2204,15 @@
    "made_playoffs": true,
    "playoff_result": null,
    "postseason": {
-    "avg_points_against": 119.28,
-    "avg_points_for": 149.74,
-    "games": 1,
+    "avg_points_against": 111.64,
+    "avg_points_for": 137.86,
+    "games": 2,
     "losses": 0,
-    "points_against": 119.28,
-    "points_for": 149.74,
+    "points_against": 223.28,
+    "points_for": 275.72,
     "ties": 0,
     "win_pct": 1.0,
-    "wins": 1
+    "wins": 2
    },
    "regular_season": {
     "avg_points_against": 104.07,
